@@ -56,10 +56,6 @@ document.getElementById('run').onclick=()=>{document.getElementById('msg').textC
     n => n.toString(16).padStart(2, '0')).join('');
   let pending;
   function launch() {
-    if (!/^https?:$/.test(location.protocol)) {
-      status.textContent = '웹사이트에서 실행해 주세요.';
-      return;
-    }
     try {
       // 현재 페이지와 같은 디렉터리의 K1QC만 요청합니다.
       const page = new URL(location.href);
