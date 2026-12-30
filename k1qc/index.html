@@ -59,10 +59,10 @@ document.getElementById('run').onclick=()=>{document.getElementById('msg').textC
     try {
       // 현재 페이지와 같은 디렉터리의 K1QC만 요청합니다.
       const page = new URL(location.href);
+      if (!/^https?:$/.test(page.protocol) || page.username || page.password) throw new Error('Invalid launch URL');
       page.search = '?app=k1qc';
+      if (page.href.length > 16384) throw new Error('Launch URL too long');
       history.replaceState(history.state, '', page.href);
-      const payload = btoa(String.fromCharCode(...new TextEncoder().encode(page.href)))
-        .replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
       const id = randomId(), proof = randomId();
       if (pending) pending.remove();
       const ack = document.createElement('input');
@@ -73,7 +73,7 @@ document.getElementById('run').onclick=()=>{document.getElementById('msg').textC
       ack.setAttribute('aria-label','PC 실행 확인');
       ack.style.cssText = 'position:fixed;left:0;bottom:0;width:4px;height:4px;border:0;padding:0;background:transparent;color:transparent;caret-color:transparent;pointer-events:none';
       function verify() {
-        if (pending !== ack || ack.value !== proof || location.href !== page.href) return;
+        if (pending !== ack || !ack.isConnected || ack.value !== proof || location.href !== page.href) return;
         ack.remove();
         pending = null;
         status.textContent = 'PC에서 K1QC가 열렸습니다.';
@@ -82,7 +82,9 @@ document.getElementById('run').onclick=()=>{document.getElementById('msg').textC
       ack.addEventListener('change', verify);
       document.body.append(ack);
       const link = document.createElement('a');
-      link.href = 'zayapp://open/v1/' + id + '/' + proof + '/' + payload;
+      // 공유 링크는 호스트와 경로만으로 실행된다. 웹에서만 현재 탭의 실행 확인 정보를 끝에 붙인다.
+      link.href = 'zayapp://' + page.href.slice(page.protocol.length + 2)
+        + '#zayapp-ack=' + page.protocol.slice(0, -1) + '.' + id + '.' + proof;
       status.textContent = '앱 열기를 허용하세요. 반응이 없으면 K1QC 실행을 누르세요.';
       link.click();
     } catch {
