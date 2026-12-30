@@ -25,6 +25,402 @@
 		}
 	],
 	"labels": {
+		"stress_ui_auto_count": {
+			"ko": "자동 실행 ",
+			"en": "Auto ",
+			"ja": "自動実行 ",
+			"zh": "自动执行 "
+		},
+		"stress_ui_orders_count": {
+			"ko": "    주문 ",
+			"en": "    Orders ",
+			"ja": "    注文 ",
+			"zh": "    下单 "
+		},
+		"stress_ui_reads_count": {
+			"ko": "    조회 ",
+			"en": "    Reads ",
+			"ja": "    照会 ",
+			"zh": "    查询 "
+		},
+		"stress_ui_outside": {
+			"ko": "    ·    현재 필터 밖 ",
+			"en": "    ·    Filtered out ",
+			"ja": "    ·    絞込対象外 ",
+			"zh": "    ·    筛选范围外 "
+		},
+		"stress_ui_no_send": {
+			"ko": "선택한 항목은 서버로 전송하지 않습니다.",
+			"en": "These items will not be sent to the server.",
+			"ja": "選択した項目はサーバーに送信されません。",
+			"zh": "所选项目不会发送到服务器。"
+		},
+		"stress_ui_ct_count": {
+			"ko": "CT 관측 ",
+			"en": "CT monitor ",
+			"ja": "CT 観測 ",
+			"zh": "CT 观测 "
+		},
+		"stress_ui_review_count": {
+			"ko": "    자료 대조 ",
+			"en": "    Review ",
+			"ja": "    資料照合 ",
+			"zh": "    资料核对 "
+		},
+		"stress_ui_hold_count": {
+			"ko": "    경로 보류 ",
+			"en": "    On hold ",
+			"ja": "    経路保留 ",
+			"zh": "    路径待定 "
+		},
+		"stress_ui_excluded": {
+			"ko": "관측·대조·보류 항목은 자동 실행 결과에서 제외됩니다.",
+			"en": "Automatic results exclude monitoring, review and held items.",
+			"ja": "観測・照合・保留項目は自動実行の結果に含まれません。",
+			"zh": "自动执行结果不包含观测、核对和待定项目。"
+		},
+		"stress_ui_warning": {
+			"ko": "실제 주문이 저장됩니다. 복제 DB와 모의 장치를 확인하세요.",
+			"en": "Real orders will be saved. Check the test DB copy and mock devices.",
+			"ja": "実際の注文が保存されます。複製DBと模擬機器を確認してください。",
+			"zh": "将保存真实订单。请确认正在使用数据库副本和模拟设备。"
+		},
+		"stress_ui_compare": {
+			"ko": "PHP 모의 입력과 관측 자료는 선택 파일로 대조할 수 있습니다.",
+			"en": "Compare PHP test inputs and observations using the selection file.",
+			"ja": "選択ファイルでPHPの模擬入力と観測データを照合できます。",
+			"zh": "可通过所选文件核对 PHP 模拟输入和观测数据。"
+		},
+		"stress_ui_table": {
+			"ko": "시험 테이블 선택",
+			"en": "Select test table",
+			"ja": "試験卓を選択",
+			"zh": "选择测试餐桌"
+		},
+		"stress_ui_run_auto": {
+			"ko": "시험 시작 · 자동 ",
+			"en": "Start · Auto ",
+			"ja": "試験開始・自動 ",
+			"zh": "开始测试 · 自动 "
+		},
+		"stress_ui_run": {
+			"ko": "시험 시작",
+			"en": "Start test",
+			"ja": "試験開始",
+			"zh": "开始测试"
+		},
+		"stress_ui_setup": {
+			"ko": "실행 설정",
+			"en": "Run settings",
+			"ja": "実行設定",
+			"zh": "运行设置"
+		},
+		"stress_ui_o01": {
+			"ko": "시험 시나리오를 선택하세요. O01 조회 반복은 테이블 없이 바로 시작할 수 있습니다.",
+			"en": "Select a test. O01 repeated reads do not need a table.",
+			"ja": "試験を選択してください。O01の繰り返し照会はテーブル不要です。",
+			"zh": "请选择测试场景。O01 重复查询无需餐桌即可启动。"
+		},
+		"stress_ui_no_auto": {
+			"ko": "자동 통신 시험이 없습니다. 관측 또는 자료 대조를 열거나 필터에서 자동을 선택하세요.",
+			"en": "No automatic tests. Open monitoring or review, or filter by Auto.",
+			"ja": "自動試験がありません。観測・照合を開くか、自動で絞り込んでください。",
+			"zh": "没有自动测试。请打开观测或资料核对，或筛选自动测试。"
+		},
+		"stress_ui_picked": {
+			"ko": "선택 ",
+			"en": "Selected ",
+			"ja": "選択 ",
+			"zh": "已选 "
+		},
+		"stress_ui_auto_mid": {
+			"ko": "개 · 자동 실행 ",
+			"en": " · Auto ",
+			"ja": "件・自動実行 ",
+			"zh": "项 · 自动执行 "
+		},
+		"stress_ui_skip_summary": {
+			"ko": "개 · O12 제외(주문 가능 상품 2개 필요) · 나머지는 관측·자료·보류",
+			"en": " · O12 skipped (needs two items) · Others monitored, reviewed or held",
+			"ja": "件・O12除外（商品2点が必要）・残りは観測、照合、保留",
+			"zh": "项 · 跳过 O12（需两种商品）· 其他为观测、核对或待定"
+		},
+		"stress_ui_empty_table": {
+			"ko": "주문 시험에는 빈 시험 테이블이 필요합니다. 시험 시작을 누르면 테이블 목록이 열립니다.",
+			"en": "Orders need an empty test table. Select Start test to choose one.",
+			"ja": "注文試験には空き卓が必要です。試験開始を押して選択してください。",
+			"zh": "订单测试需要空闲的测试餐桌。点击开始测试以选择餐桌。"
+		},
+		"stress_ui_orders_mid": {
+			"ko": "개   (주문 ",
+			"en": "   (Orders ",
+			"ja": "件   (注文 ",
+			"zh": "项   (下单 "
+		},
+		"stress_ui_reads_mid": {
+			"ko": " · 조회 ",
+			"en": " · Reads ",
+			"ja": " · 照会 ",
+			"zh": " · 查询 "
+		},
+		"stress_ui_confirm": {
+			"ko": "실주문 시험을 시작할까요?",
+			"en": "Start a live order test?",
+			"ja": "実注文テストを開始しますか？",
+			"zh": "开始真实订单测试？"
+		},
+		"stress_ui_random": {
+			"ko": "매장 메뉴 랜덤   ·   주문 가능 ",
+			"en": "Random menu   ·   Available ",
+			"ja": "店内商品をランダムに選択   ·   注文可能 ",
+			"zh": "随机选择商品   ·   可下单 "
+		},
+		"stress_ui_unit": {
+			"ko": "개",
+			"en": " items",
+			"ja": "点",
+			"zh": "种"
+		},
+		"stress_ui_item": {
+			"ko": "상품   ",
+			"en": "Product   ",
+			"ja": "商品   ",
+			"zh": "商品   "
+		},
+		"stress_ui_time": {
+			"ko": "시험당 설정 시간 ",
+			"en": "Time per test ",
+			"ja": "試験ごとの時間 ",
+			"zh": "单项时长 "
+		},
+		"stress_ui_interval": {
+			"ko": "초   ·   조회 간격 ",
+			"en": "s   ·   Read interval ",
+			"ja": "秒   ·   照会間隔 ",
+			"zh": "秒   ·   查询间隔 "
+		},
+		"stress_ui_skip": {
+			"ko": "O12 제외   ·   서로 다른 메뉴 2개가 필요합니다.",
+			"en": "O12 skipped   ·   Two different items are required.",
+			"ja": "O12除外   ·   異なる商品が2点必要です。",
+			"zh": "跳过 O12   ·   需要两种不同商品。"
+		},
+		"stress_ui_retry": {
+			"ko": "재전송 시에는 처음 선택한 상품을 유지합니다.",
+			"en": "Retries use the original item.",
+			"ja": "再送時も最初に選択した商品を使います。",
+			"zh": "重发时仍使用最初选择的商品。"
+		},
+		"stress_ui_real": {
+			"ko": "주문이 실제로 저장됩니다.",
+			"en": "Real orders will be saved.",
+			"ja": "実際の注文が保存されます。",
+			"zh": "将保存真实订单。"
+		},
+		"stress_ui_verify_mock": {
+			"ko": "복제 DB와 모의 장치를 사용하는지 확인하세요.",
+			"en": "Check that you are using a test DB copy and mock devices.",
+			"ja": "複製DBと模擬機器を使用していることを確認してください。",
+			"zh": "请确认正在使用数据库副本和模拟设备。"
+		},
+		"stress_ui_cancel": {
+			"ko": "취소",
+			"en": "Cancel",
+			"ja": "キャンセル",
+			"zh": "取消"
+		},
+		"stress_ui_run_live": {
+			"ko": "실주문 시작",
+			"en": "Start live orders",
+			"ja": "実注文を開始",
+			"zh": "开始真实下单"
+		},
+		"stress_ui_confirm_small": {
+			"ko": "실주문 시험 확인",
+			"en": "Confirm live test",
+			"ja": "実注文テスト確認",
+			"zh": "确认真实订单测试"
+		},
+		"stress_ui_skip_small": {
+			"ko": "O12 제외 · 상품 2개 필요",
+			"en": "Skip O12 · Need 2 items",
+			"ja": "O12除外・商品2点必要",
+			"zh": "跳过 O12 · 需两种商品"
+		},
+		"stress_ui_real_small": {
+			"ko": "실제 주문이 저장됩니다.",
+			"en": "Real orders will be saved.",
+			"ja": "実際の注文が保存されます。",
+			"zh": "将保存真实订单。"
+		},
+		"stress_ui_verify_small": {
+			"ko": "복제 DB와 모의 장치를 확인하세요.",
+			"en": "Check DB copy and mock devices.",
+			"ja": "複製DBと模擬機器を確認してください。",
+			"zh": "请检查数据库副本和模拟设备。"
+		},
+		"stress_ui_pick_item": {
+			"ko": "상품 선택",
+			"en": "Select product",
+			"ja": "商品を選択",
+			"zh": "选择商品"
+		},
+		"stress_ui_pick_table": {
+			"ko": "테이블 선택",
+			"en": "Select table",
+			"ja": "テーブル選択",
+			"zh": "选择餐桌"
+		},
+		"stress_ui_running": {
+			"ko": "실행 중",
+			"en": "Running",
+			"ja": "実行中",
+			"zh": "运行中"
+		},
+		"stress_ui_pick_all": {
+			"ko": "선택 항목 모두 보기",
+			"en": "Show selected",
+			"ja": "選択項目を表示",
+			"zh": "查看全部已选项"
+		},
+		"stress_ui_watch": {
+			"ko": "CT 관측 시작",
+			"en": "Monitor CT",
+			"ja": "CT観測開始",
+			"zh": "开始 CT 观测"
+		},
+		"stress_ui_pick_first": {
+			"ko": "시험 시작 · 테이블 선택",
+			"en": "Start · Select table",
+			"ja": "開始・卓を選択",
+			"zh": "开始 · 选择餐桌"
+		},
+		"stress_ui_mock": {
+			"ko": "모의 입력",
+			"en": "Mock input",
+			"ja": "模擬入力",
+			"zh": "模拟输入"
+		},
+		"stress_ui_path": {
+			"ko": "경로 보류",
+			"en": "Path on hold",
+			"ja": "経路保留",
+			"zh": "路径待定"
+		},
+		"stress_ui_compare_data": {
+			"ko": "자료 대조",
+			"en": "Review",
+			"ja": "資料照合",
+			"zh": "资料核对"
+		},
+		"stress_ui_ct": {
+			"ko": "CT 관측",
+			"en": "CT monitor",
+			"ja": "CT観測",
+			"zh": "CT 观测"
+		},
+		"stress_ui_auto_order": {
+			"ko": "자동 주문",
+			"en": "Auto orders",
+			"ja": "自動注文",
+			"zh": "自动下单"
+		},
+		"stress_ui_field_check": {
+			"ko": "필드 확인",
+			"en": "Check fields",
+			"ja": "項目確認",
+			"zh": "字段检查"
+		},
+		"stress_ui_auto_t": {
+			"ko": "T 자동 조회",
+			"en": "T auto read",
+			"ja": "T自動照会",
+			"zh": "T 自动查询"
+		},
+		"stress_ui_auto_read": {
+			"ko": "자동 조회",
+			"en": "Auto read",
+			"ja": "自動照会",
+			"zh": "自动查询"
+		},
+		"stress_ui_pre": {
+			"ko": "조건",
+			"en": "Setup",
+			"ja": "条件",
+			"zh": "条件"
+		},
+		"stress_ui_step": {
+			"ko": "절차",
+			"en": "Steps",
+			"ja": "手順",
+			"zh": "步骤"
+		},
+		"stress_ui_expect": {
+			"ko": "판정",
+			"en": "Check",
+			"ja": "判定",
+			"zh": "判定"
+		},
+		"stress_ui_record": {
+			"ko": "기록",
+			"en": "Log",
+			"ja": "記録",
+			"zh": "记录"
+		},
+		"stress_ui_route": {
+			"ko": "경로",
+			"en": "Path",
+			"ja": "経路",
+			"zh": "路径"
+		},
+		"stress_ui_how": {
+			"ko": "방식",
+			"en": "Mode",
+			"ja": "方式",
+			"zh": "方式"
+		},
+		"stress_ui_field": {
+			"ko": "필드",
+			"en": "Field",
+			"ja": "項目",
+			"zh": "字段"
+		},
+		"stress_ui_reply": {
+			"ko": "응답",
+			"en": "Reply",
+			"ja": "応答",
+			"zh": "响应"
+		},
+		"stress_ui_scope": {
+			"ko": "범위",
+			"en": "Scope",
+			"ja": "範囲",
+			"zh": "范围"
+		},
+		"stress_ui_case": {
+			"ko": "보드람",
+			"en": "Bodram",
+			"ja": "ボドラム",
+			"zh": "Bodram"
+		},
+		"stress_ui_commit": {
+			"ko": "커밋",
+			"en": "Commit",
+			"ja": "確定",
+			"zh": "提交"
+		},
+		"stress_ui_price": {
+			"ko": "금액",
+			"en": "Total",
+			"ja": "金額",
+			"zh": "金额"
+		},
+		"stress_ui_product": {
+			"ko": "상품",
+			"en": "Item",
+			"ja": "商品",
+			"zh": "商品"
+		},
 		"place_err": {
 			"ko": "등록 실패",
 			"en": "Rejected",
@@ -2820,28 +3216,28 @@
 			"zh": "中国"
 		},
 		"ready": {
-			"ko": "메뉴 번역 완료",
-			"en": "Menu translations ready",
-			"ja": "メニューの翻訳が完了しました",
-			"zh": "菜单已翻译"
+			"ko": "화면 번역 완료",
+			"en": "Screen translated",
+			"ja": "画面の翻訳が完了しました",
+			"zh": "当前画面已翻译"
 		},
 		"original": {
-			"ko": "한국어는 원문으로 표시합니다",
-			"en": "Korean shows the original menu",
-			"ja": "韓国語では原文を表示します",
-			"zh": "韩语显示原文"
+			"ko": "한국어 원문을 표시합니다",
+			"en": "Showing the original Korean",
+			"ja": "韓国語の原文を表示しています",
+			"zh": "正在显示韩语原文"
 		},
 		"loading": {
-			"ko": "메뉴 번역 중…",
-			"en": "Translating menu…",
-			"ja": "メニューを翻訳中…",
-			"zh": "正在翻译菜单…"
+			"ko": "화면 번역 중…",
+			"en": "Translating screen…",
+			"ja": "画面を翻訳中…",
+			"zh": "正在翻译当前画面…"
 		},
 		"failed": {
-			"ko": "저장된 번역 또는 원문을 표시합니다",
-			"en": "Showing cached or original names",
-			"ja": "保存済みの訳または原文を表示中",
-			"zh": "正在显示缓存译文或原文"
+			"ko": "이전 문구 유지 · 번역을 확인하세요",
+			"en": "Showing previous text. Check translation.",
+			"ja": "直前の表示を維持しています",
+			"zh": "保留上次显示的文字，请检查翻译"
 		},
 		"retry": {
 			"ko": "다시 시도",
@@ -2854,6 +3250,12 @@
 			"en": "Test only · localhost request logs may contain the store password.",
 			"ja": "開発用 · localhost のログに店舗パスワードが残る場合があります。",
 			"zh": "仅供开发 · localhost 请求日志可能会记录门店密码。"
+		},
+		"refresh": {
+			"ko": "번역 갱신",
+			"en": "Refresh",
+			"ja": "再取得",
+			"zh": "刷新翻译"
 		}
 	}
 }

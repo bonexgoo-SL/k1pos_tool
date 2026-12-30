@@ -917,10 +917,10 @@
 			"zh": "请在设置中使用门店账号重新登录以加载翻译"
 		},
 		"tr_partial": {
-			"ko": "일부 메뉴는 원래 이름으로 표시돼요",
-			"en": "Some items use their original names",
-			"ja": "一部のメニューは元の名前で表示します",
-			"zh": "部分菜品暂时显示原名称"
+			"ko": "일부 문구는 이전 언어로 표시돼요",
+			"en": "Some text is still in the previous language.",
+			"ja": "一部は切り替え前の言語で表示されます",
+			"zh": "部分内容仍以切换前的语言显示"
 		},
 		"kd_detail": {
 			"ko": "상세 알림",
@@ -1047,7 +1047,7 @@
 		"id": "k1order",
 		"brand": "K1POS",
 		"subtitle": "ORDER",
-		"version": "1.0.10",
+		"version": "1.0.11",
 		"mode": "menu"
 	},
 	"network": {

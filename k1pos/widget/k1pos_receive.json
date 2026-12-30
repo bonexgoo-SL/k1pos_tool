@@ -24,47 +24,56 @@
 		"title": {
 			"ko": "서버 주문",
 			"en": "Server orders",
-			"ja": "サーバー注文"
+			"ja": "サーバー注文",
+			"zh": "服务器订单"
 		},
 		"items": {
 			"ko": "품목",
 			"en": "Items",
-			"ja": "品目"
+			"ja": "品目",
+			"zh": "商品"
 		},
 		"total": {
 			"ko": "기본 메뉴 합계",
 			"en": "Base menu total",
-			"ja": "基本メニュー合計"
+			"ja": "基本メニュー合計",
+			"zh": "基础菜单合计"
 		},
 		"tables": {
 			"ko": "테이블",
 			"en": "Tables",
-			"ja": "テーブル"
+			"ja": "テーブル",
+			"zh": "餐桌"
 		},
 		"all": {
 			"ko": "전체",
 			"en": "All",
-			"ja": "すべて"
+			"ja": "すべて",
+			"zh": "全部"
 		},
 		"local": {
 			"ko": "로컬 주문",
 			"en": "Local order",
-			"ja": "ローカル注文"
+			"ja": "ローカル注文",
+			"zh": "本机订单"
 		},
 		"empty": {
 			"ko": "서버 주문 없음",
 			"en": "No server orders",
-			"ja": "サーバー注文なし"
+			"ja": "サーバー注文なし",
+			"zh": "暂无服务器订单"
 		},
 		"prev": {
 			"ko": "이전",
 			"en": "Previous",
-			"ja": "前へ"
+			"ja": "前へ",
+			"zh": "上一页"
 		},
 		"next": {
 			"ko": "다음",
 			"en": "Next",
-			"ja": "次へ"
+			"ja": "次へ",
+			"zh": "下一页"
 		}
 	},
 	"telemetry": {
