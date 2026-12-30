@@ -36,16 +36,70 @@ h1{font-size:clamp(37px,4vw,57px)}.product{display:flex;align-items:center;gap:1
 <path d="M-10 16v-26h26M349-10h26v26M375 225v26h-26M16 251h-26v-26" fill="none" stroke="#2458ee" stroke-width="4"/></g></svg>
 </section>
 <footer id="setup">
-<!-- MSI 배포 시 아래 data-msi에 다운로드 주소를 입력하세요. -->
-<button id="install" type="button" data-msi=""><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>앱브라우저 설치</button>
+<button id="install" type="button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg><span id="install-version">앱브라우저 설치</span></button>
 <div class="note" id="note" role="status"></div>
 </footer>
 </main>
 <script>
-document.getElementById('install').onclick = function () {
-  const url = this.dataset.msi.trim();
-  if (url) location.assign(url);
-  else document.getElementById('note').textContent = '설치 파일을 준비 중입니다.';
-};
+(() => {
+  const button = document.getElementById('install');
+  const label = document.getElementById('install-version');
+  const note = document.getElementById('note');
+  const releases = 'https://github.com/BonexGoo/zayapp/releases';
+  const api = 'https://api.github.com/repos/BonexGoo/zayapp/releases';
+  let pending;
+
+  async function latestInstaller() {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    try {
+      for (let page = 1; ; page++) {
+        const response = await fetch(api + '?per_page=30&page=' + page, {
+          cache: 'no-store', signal: controller.signal
+        });
+        if (!response.ok) break;
+        const list = await response.json();
+        for (const release of list) {
+          if (release.draft || release.prerelease) continue;
+          const files = release.assets.filter(file =>
+            /\.msi$/i.test(file.name) && file.browser_download_url &&
+            !/(?:^|[._-])(?:arm64|aarch64|x86(?!_64)|win32|ia32)(?:[._-]|$)/i.test(file.name)
+          );
+          const installer = files.find(file => /x64|amd64|x86_64/i.test(file.name)) ||
+            (files.length === 1 ? files[0] : null);
+          if (!installer) continue;
+          const version = release.tag_name.replace(/^v(?=\d)/i, '');
+          label.textContent = '앱브라우저 설치 (v' + version + ')';
+          note.textContent = '';
+          return installer.browser_download_url;
+        }
+        if (list.length < 30) break;
+      }
+    } catch (error) {
+      console.warn('MSI 조회 실패', error);
+    } finally {
+      clearTimeout(timeout);
+    }
+    label.textContent = '앱브라우저 설치';
+    note.textContent = '자동 조회에 실패했습니다. 버튼을 누르면 GitHub 릴리스 목록이 열립니다.';
+    return releases;
+  }
+
+  function refresh() {
+    if (!pending) pending = latestInstaller().finally(() => { pending = null; });
+    return pending;
+  }
+
+  button.onclick = async () => {
+    button.disabled = true;
+    try {
+      location.assign(await refresh());
+    } finally {
+      button.disabled = false;
+    }
+  };
+  refresh();
+  window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
+})();
 </script>
 </body></html>
