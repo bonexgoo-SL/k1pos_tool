@@ -1,0 +1,90 @@
+﻿{
+	"node_detail_enabled": 0,
+	"atomic_edit_enabled": 0,
+	"min_gap_ms": 500,
+	"followup_ms": 1500,
+	"poll_ms": 10000,
+	"timeout_ms": 30000,
+	"order": {
+		"path": "/get_menu_order_net.php",
+		"fields": "menuorder,order_no,table_no,last_order_num,person_num,item_status,order_sum,order_time,order_time2,order_status,status,sd_status,device_id_from,device_type_from,print_agent,sub_order,delivery_type,memo,option_info,menu_order_item_cal_seq,menu_order_item_no,menu_order_item_cnt,menu_order_item_memo,item1,name1,price1,print_option1,item2,name2,price2,print_option2,item3,name3,price3,print_option3,item4,name4,price4,print_option4,item5,name5,price5,print_option5,item6,name6,price6,print_option6,item7,name7,price7,print_option7,item8,name8,price8,print_option8,item9,name9,price9,print_option9,item10,name10,price10,print_option10,option_no1,namegroup1,option_cnt1,option_no2,namegroup2,option_cnt2,option_no3,namegroup3,option_cnt3,option_no4,namegroup4,option_cnt4,option_no5,namegroup5,option_cnt5,option_no6,namegroup6,option_cnt6,option_no7,namegroup7,option_cnt7,option_no8,namegroup8,option_cnt8,option_no9,namegroup9,option_cnt9,option_no10,namegroup10,option_cnt10,option_no11,namegroup11,option_cnt11,option_no12,namegroup12,option_cnt12",
+		"form_key": "ttoscopyright-fjed34",
+		"form_value": "menuorder"
+	},
+	"print": {
+		"enabled": 0,
+		"device": "MM",
+		"agent": "CT",
+		"ack_path": "/sub_devices_status_update.php",
+		"ack_body": "order_no={order_no}&sd_status=10000&ttoscopyright-fjed34=1",
+		"ack_headers": "Content-Type: application/x-www-form-urlencoded; charset=UTF-8\nMessage-Type: application/json",
+		"retry_ms": 10000
+	},
+	"labels": {
+		"title": {
+			"ko": "서버 주문",
+			"en": "Server orders",
+			"ja": "サーバー注文"
+		},
+		"items": {
+			"ko": "품목",
+			"en": "Items",
+			"ja": "品目"
+		},
+		"total": {
+			"ko": "기본 메뉴 합계",
+			"en": "Base menu total",
+			"ja": "基本メニュー合計"
+		},
+		"tables": {
+			"ko": "테이블",
+			"en": "Tables",
+			"ja": "テーブル"
+		},
+		"all": {
+			"ko": "전체",
+			"en": "All",
+			"ja": "すべて"
+		},
+		"local": {
+			"ko": "로컬 주문",
+			"en": "Local order",
+			"ja": "ローカル注文"
+		},
+		"empty": {
+			"ko": "서버 주문 없음",
+			"en": "No server orders",
+			"ja": "サーバー注文なし"
+		},
+		"prev": {
+			"ko": "이전",
+			"en": "Previous",
+			"ja": "前へ"
+		},
+		"next": {
+			"ko": "다음",
+			"en": "Next",
+			"ja": "次へ"
+		}
+	},
+	"telemetry": {
+		"version": 1,
+		"role": "CT",
+		"row_status": "|O|C|D|T|",
+		"cause_codes": [
+			"other",
+			"initial",
+			"manual",
+			"poll",
+			"fallback",
+			"followup",
+			"recovery",
+			"retry",
+			"printer",
+			"detail"
+		],
+		"event_limit": 512,
+		"expected_detail_reads": 0,
+		"exclude_payloads": 1
+	}
+}

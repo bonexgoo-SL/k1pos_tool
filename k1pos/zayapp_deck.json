@@ -1,0 +1,12 @@
+{
+	"list" :
+	[
+		{
+			"title" : "K1Pos",
+			"script" : "k1pos.zay",
+			"dom" : "k1pos"
+		}
+	],
+	"focus" : -1,
+	"version" : "zayapp_deck_v1"
+}

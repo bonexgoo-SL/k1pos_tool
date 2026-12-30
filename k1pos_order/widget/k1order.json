@@ -1,0 +1,1069 @@
+{
+	"atlas": [
+		{
+			"path": "ko_material_default.png"
+		},
+		{
+			"path": "ko_material_dark.png"
+		},
+		{
+			"path": "ko_material_pink.png"
+		},
+		{
+			"path": "ko_material_fixed.png"
+		},
+		{
+			"path": "ko_language_flags.png"
+		}
+	],
+	"fonts": [
+		{
+			"path": "font/Pretendard-SemiBold.otf"
+		},
+		{
+			"path": "font/Pretendard-Bold.otf"
+		},
+		{
+			"path": "font/NotoSansCJKjp-Bold.otf"
+		}
+	],
+	"labels": {
+		"mn_title": {
+			"ko": "노드 알람 정보",
+			"en": "Node notifications",
+			"ja": "ノード通知情報",
+			"zh": "节点通知信息"
+		},
+		"mn_store": {
+			"ko": "매장",
+			"en": "Branch",
+			"ja": "店舗",
+			"zh": "门店"
+		},
+		"mn_login": {
+			"ko": "로그인 옵션",
+			"en": "Login options",
+			"ja": "ログイン設定",
+			"zh": "登录选项"
+		},
+		"mn_detail": {
+			"ko": "상세알람 신청",
+			"en": "Order details requested",
+			"ja": "詳細通知のリクエスト",
+			"zh": "详情通知申请"
+		},
+		"mn_legacy": {
+			"ko": "기본 알람 + REST 조회",
+			"en": "Standard alerts + REST",
+			"ja": "通常通知 + REST照会",
+			"zh": "基础通知 + REST 查询"
+		},
+		"mn_na": {
+			"ko": "대상 아님",
+			"en": "Not available",
+			"ja": "対象外",
+			"zh": "不适用"
+		},
+		"mn_connection": {
+			"ko": "수신 상태",
+			"en": "Connection",
+			"ja": "受信状態",
+			"zh": "接收状态"
+		},
+		"mn_wait": {
+			"ko": "상세 대기",
+			"en": "Waiting for details",
+			"ja": "詳細待ち",
+			"zh": "等待详情"
+		},
+		"mn_apply": {
+			"ko": "상세 반영",
+			"en": "Details applied",
+			"ja": "詳細を反映",
+			"zh": "已应用详情"
+		},
+		"mn_fallback": {
+			"ko": "REST 보완 조회",
+			"en": "REST fallback",
+			"ja": "RESTで再取得",
+			"zh": "REST 补充查询"
+		},
+		"mn_requests": {
+			"ko": "REST 조회 합계",
+			"en": "Total REST reads",
+			"ja": "REST照会の合計",
+			"zh": "REST 查询总数"
+		},
+		"mn_permit": {
+			"ko": "상세알람 허용",
+			"en": "Details enabled",
+			"ja": "詳細通知を許可",
+			"zh": "允许详情通知"
+		},
+		"mn_choose": {
+			"ko": "테이블 선택 대기",
+			"en": "Select a table",
+			"ja": "テーブル未選択",
+			"zh": "等待选择餐桌"
+		},
+		"mn_pending": {
+			"ko": "등록된 테이블을 선택하면 상세알람을 신청합니다.",
+			"en": "Select the assigned table to request its order details.",
+			"ja": "登録済みのテーブルを選択すると詳細通知をリクエストします。",
+			"zh": "选择已登记的餐桌后，将申请接收订单详情通知。"
+		},
+		"mn_total": {
+			"ko": "전체 알람",
+			"en": "Events",
+			"ja": "通知数",
+			"zh": "全部通知"
+		},
+		"mn_revision": {
+			"ko": "최근 순번",
+			"en": "Last revision",
+			"ja": "最終番号",
+			"zh": "最新序号"
+		},
+		"mn_quick": {
+			"ko": "자동 로그인은 기본 알람을 사용합니다. 상세알람은 비밀번호로 로그인해 주세요.",
+			"en": "Sign in with a password to request details after quick login.",
+			"ja": "自動ログイン時は通常通知です。詳細はパスワードでログインしてください。",
+			"zh": "自动登录使用基础通知。接收详情通知请用密码登录。"
+		},
+		"mn_match": {
+			"ko": "상세알람은 서버에 등록한 기기와 테이블이 일치할 때 사용할 수 있습니다.",
+			"en": "Details require a device and table assignment that match the server.",
+			"ja": "端末とテーブルがサーバー登録と一致すると詳細を受信できます。",
+			"zh": "设备和餐桌须与服务器登记信息一致，才能接收详情通知。"
+		},
+		"mn_help": {
+			"ko": "보라색은 상세알람 반영, 초록색은 기본 연결을 뜻합니다.",
+			"en": "Purple indicates an applied snapshot. Green indicates a normal connection.",
+			"ja": "紫は詳細の反映、緑は通常の接続を示します。",
+			"zh": "紫色表示已应用详情，绿色表示连接正常。"
+		},
+		"mn_off": {
+			"ko": "연결 끊김",
+			"en": "Offline",
+			"ja": "未接続",
+			"zh": "连接已断开"
+		},
+		"welcome": {
+			"ko": "맛있는 순간, 가볍게 주문해요",
+			"en": "Good food. Easy ordering.",
+			"ja": "おいしい時間を、かんたんに。",
+			"zh": "美味时刻，轻松点餐"
+		},
+		"welcome_sub": {
+			"ko": "메뉴를 고르고, 담고, 주문하면 끝!",
+			"en": "Choose it. Add it. Enjoy it.",
+			"ja": "選んで、カートに入れて、注文！",
+			"zh": "选好菜品，加入购物车，轻松下单！"
+		},
+		"all_menu": {
+			"ko": "전체 메뉴",
+			"en": "All menus",
+			"ja": "すべてのメニュー",
+			"zh": "全部菜品"
+		},
+		"menu": {
+			"ko": "메뉴",
+			"en": "Menu",
+			"ja": "メニュー",
+			"zh": "菜单"
+		},
+		"cart": {
+			"ko": "장바구니",
+			"en": "Cart",
+			"ja": "カート",
+			"zh": "购物车"
+		},
+		"cart_empty": {
+			"ko": "아직 담은 메뉴가 없어요",
+			"en": "Your cart is empty",
+			"ja": "カートは空です",
+			"zh": "购物车还是空的"
+		},
+		"cart_empty_sub": {
+			"ko": "마음에 드는 메뉴를 담아보세요",
+			"en": "Add something delicious",
+			"ja": "お好きなメニューを選びましょう",
+			"zh": "选些喜欢的菜品吧"
+		},
+		"browse": {
+			"ko": "메뉴 더 보기",
+			"en": "Browse menu",
+			"ja": "メニューを見る",
+			"zh": "继续选菜"
+		},
+		"add": {
+			"ko": "장바구니에 담기",
+			"en": "Add to cart",
+			"ja": "カートに追加",
+			"zh": "加入购物车"
+		},
+		"cart_sub": {
+			"ko": "수량을 확인하고 주문해 주세요",
+			"en": "Check quantities before ordering",
+			"ja": "数量を確認してご注文ください",
+			"zh": "请确认数量后下单"
+		},
+		"drag_hint": {
+			"ko": "사진을 장바구니로 끌어 담을 수도 있어요",
+			"en": "Drag a photo to the cart to add it",
+			"ja": "写真をカートにドラッグして追加できます",
+			"zh": "也可以将图片拖入购物车"
+		},
+		"drag_cart": {
+			"ko": "여기에 놓으면 장바구니에 담겨요",
+			"en": "Drop here to add to cart",
+			"ja": "ここにドロップして追加",
+			"zh": "拖到这里，加入购物车"
+		},
+		"reorder_hint": {
+			"ko": "왼쪽 손잡이를 끌어 순서를 바꿀 수 있어요",
+			"en": "Drag the handle to reorder",
+			"ja": "左のハンドルで並べ替えできます",
+			"zh": "拖动左侧把手可调整顺序"
+		},
+		"options": {
+			"ko": "원하는 옵션을 선택하세요",
+			"en": "Make it yours",
+			"ja": "オプションを選んでください",
+			"zh": "请选择所需选项"
+		},
+		"quantity": {
+			"ko": "수량",
+			"en": "Quantity",
+			"ja": "数量",
+			"zh": "数量"
+		},
+		"sold_out": {
+			"ko": "품절",
+			"en": "Sold out",
+			"ja": "売り切れ",
+			"zh": "已售罄"
+		},
+		"required": {
+			"ko": "필수 선택",
+			"en": "Required",
+			"ja": "必須",
+			"zh": "必选"
+		},
+		"selected": {
+			"ko": "선택됨",
+			"en": "Selected",
+			"ja": "選択済み",
+			"zh": "已选"
+		},
+		"select": {
+			"ko": "선택",
+			"en": "Select",
+			"ja": "選択",
+			"zh": "选择"
+		},
+		"subtotal": {
+			"ko": "주문 금액",
+			"en": "Subtotal",
+			"ja": "注文金額",
+			"zh": "订单金额"
+		},
+		"total": {
+			"ko": "총 주문 금액",
+			"en": "Order total",
+			"ja": "注文合計",
+			"zh": "订单总额"
+		},
+		"review": {
+			"ko": "주문 확인",
+			"en": "Review order",
+			"ja": "注文内容の確認",
+			"zh": "确认订单"
+		},
+		"review_sub": {
+			"ko": "테이블 번호와 주문 내용을 확인해 주세요",
+			"en": "Check your table and items",
+			"ja": "テーブル番号と内容をご確認ください",
+			"zh": "请确认桌号和订单内容"
+		},
+		"confirm": {
+			"ko": "주문 확정",
+			"en": "Place order",
+			"ja": "注文を確定",
+			"zh": "提交订单"
+		},
+		"confirm_note": {
+			"ko": "확정한 주문은 바로 매장으로 전달돼요",
+			"en": "Your order will be sent to the restaurant",
+			"ja": "確定した注文はお店に送信されます",
+			"zh": "提交后，订单将立即发送到门店"
+		},
+		"table": {
+			"ko": "테이블",
+			"en": "Table",
+			"ja": "テーブル",
+			"zh": "餐桌"
+		},
+		"change": {
+			"ko": "변경",
+			"en": "Change",
+			"ja": "変更",
+			"zh": "更改"
+		},
+		"history": {
+			"ko": "주문 내역",
+			"en": "Order history",
+			"ja": "注文履歴",
+			"zh": "订单记录"
+		},
+		"history_short": {
+			"ko": "주문 내역",
+			"en": "History",
+			"ja": "注文履歴",
+			"zh": "订单记录"
+		},
+		"history_sub": {
+			"ko": "이 테이블에서 주문한 메뉴를 확인하세요",
+			"en": "Orders placed at this table",
+			"ja": "このテーブルの注文内容",
+			"zh": "查看本桌已点菜品"
+		},
+		"history_empty": {
+			"ko": "아직 주문 내역이 없어요",
+			"en": "No orders yet",
+			"ja": "注文履歴はありません",
+			"zh": "暂无订单记录"
+		},
+		"refresh": {
+			"ko": "새로고침",
+			"en": "Refresh",
+			"ja": "更新",
+			"zh": "刷新"
+		},
+		"more": {
+			"ko": "자세히",
+			"en": "Details",
+			"ja": "詳細",
+			"zh": "详情"
+		},
+		"settings": {
+			"ko": "설정",
+			"en": "Settings",
+			"ja": "設定",
+			"zh": "设置"
+		},
+		"settings_sub": {
+			"ko": "우리 매장에 맞게 바꿔보세요",
+			"en": "Make this table feel right",
+			"ja": "お店に合わせて設定できます",
+			"zh": "按门店需求调整设置"
+		},
+		"language": {
+			"ko": "언어 선택",
+			"en": "Language",
+			"ja": "言語",
+			"zh": "选择语言"
+		},
+		"volume": {
+			"ko": "버튼 사운드",
+			"en": "Button sound",
+			"ja": "ボタンサウンド",
+			"zh": "按键音效"
+		},
+		"volume_sub": {
+			"ko": "소리 크기를 조절해 주세요",
+			"en": "Adjust the button sound volume",
+			"ja": "ボタン音の音量を調整します",
+			"zh": "调节按键音量"
+		},
+		"sound_preview": {
+			"ko": "미리 듣기",
+			"en": "Play sound",
+			"ja": "試聴",
+			"zh": "试听"
+		},
+		"skin": {
+			"ko": "화면 스타일",
+			"en": "Appearance",
+			"ja": "画面スタイル",
+			"zh": "界面风格"
+		},
+		"default": {
+			"ko": "기본",
+			"en": "Default",
+			"ja": "基本",
+			"zh": "默认"
+		},
+		"dark": {
+			"ko": "다크",
+			"en": "Dark",
+			"ja": "ダーク",
+			"zh": "深色"
+		},
+		"pink": {
+			"ko": "핑크",
+			"en": "Pink",
+			"ja": "ピンク",
+			"zh": "粉色"
+		},
+		"animation": {
+			"ko": "애니메이션",
+			"en": "Animations",
+			"ja": "アニメーション",
+			"zh": "动画效果"
+		},
+		"animation_sub": {
+			"ko": "화면 전환과 움직임 효과",
+			"en": "Motion and screen transitions",
+			"ja": "画面切り替えと動きの効果",
+			"zh": "页面切换与动态效果"
+		},
+		"on": {
+			"ko": "켜짐",
+			"en": "On",
+			"ja": "オン",
+			"zh": "开启"
+		},
+		"off": {
+			"ko": "꺼짐",
+			"en": "Off",
+			"ja": "オフ",
+			"zh": "关闭"
+		},
+		"done": {
+			"ko": "설정 완료",
+			"en": "Done",
+			"ja": "完了",
+			"zh": "完成设置"
+		},
+		"logout": {
+			"ko": "로그아웃",
+			"en": "Sign out",
+			"ja": "ログアウト",
+			"zh": "退出登录"
+		},
+		"connection": {
+			"ko": "연결 상태",
+			"en": "Connection",
+			"ja": "接続状態",
+			"zh": "连接状态"
+		},
+		"connected": {
+			"ko": "연결됨",
+			"en": "Connected",
+			"ja": "接続済み",
+			"zh": "已连接"
+		},
+		"connecting": {
+			"ko": "연결 확인 중",
+			"en": "Connecting",
+			"ja": "接続確認中",
+			"zh": "正在检查连接"
+		},
+		"login_title": {
+			"ko": "우리 테이블의\n주문을 시작해요",
+			"en": "Set up your\ntable ordering",
+			"ja": "テーブル注文を\nはじめましょう",
+			"zh": "开启本桌\n点餐服务"
+		},
+		"login_heading": {
+			"ko": "매장 로그인",
+			"en": "Store sign-in",
+			"ja": "店舗ログイン",
+			"zh": "门店登录"
+		},
+		"login_sub": {
+			"ko": "매장 계정으로 로그인해 주세요",
+			"en": "Sign in with your store account",
+			"ja": "店舗アカウントでログインしてください",
+			"zh": "请使用门店账号登录"
+		},
+		"user": {
+			"ko": "아이디",
+			"en": "User ID",
+			"ja": "ユーザーID",
+			"zh": "账号"
+		},
+		"password": {
+			"ko": "비밀번호",
+			"en": "Password",
+			"ja": "パスワード",
+			"zh": "密码"
+		},
+		"user_placeholder": {
+			"ko": "매장 아이디 입력",
+			"en": "Enter store user ID",
+			"ja": "店舗のユーザーID",
+			"zh": "输入门店账号"
+		},
+		"password_placeholder": {
+			"ko": "비밀번호 입력",
+			"en": "Enter password",
+			"ja": "パスワードを入力",
+			"zh": "输入密码"
+		},
+		"sign_in": {
+			"ko": "로그인",
+			"en": "Sign in",
+			"ja": "ログイン",
+			"zh": "登录"
+		},
+		"choose_table": {
+			"ko": "사용할 테이블을 선택해 주세요",
+			"en": "Select a table",
+			"ja": "使用するテーブルを選択",
+			"zh": "请选择要使用的餐桌"
+		},
+		"choose_table_sub": {
+			"ko": "선택한 테이블로 주문이 전달됩니다",
+			"en": "Orders go to the selected table",
+			"ja": "選択したテーブルで注文します",
+			"zh": "订单将归入所选餐桌"
+		},
+		"save_auto": {
+			"ko": "설정은 자동으로 저장돼요",
+			"en": "Changes are saved automatically",
+			"ja": "設定は自動的に保存されます",
+			"zh": "设置会自动保存"
+		},
+		"login_required": {
+			"ko": "매장 계정으로 로그인해 주세요",
+			"en": "Please sign in",
+			"ja": "ログインしてください",
+			"zh": "请使用门店账号登录"
+		},
+		"login_busy": {
+			"ko": "로그인 정보를 확인하고 있어요",
+			"en": "Checking your account",
+			"ja": "アカウントを確認中です",
+			"zh": "正在验证登录信息"
+		},
+		"login_failed": {
+			"ko": "로그인 정보를 다시 확인해 주세요",
+			"en": "Check your sign-in details",
+			"ja": "ログイン情報をご確認ください",
+			"zh": "请重新确认登录信息"
+		},
+		"login_runtime_missing": {
+			"ko": "공통 런타임 업데이트가 필요합니다",
+			"en": "The shared runtime needs an update",
+			"ja": "共通ランタイムの更新が必要です",
+			"zh": "需要更新公共运行时"
+		},
+		"login_server_invalid": {
+			"ko": "로그인 서버 주소를 확인해 주세요",
+			"en": "Check the sign-in server address",
+			"ja": "ログインサーバーのアドレスをご確認ください",
+			"zh": "请检查登录服务器地址"
+		},
+		"login_input_required": {
+			"ko": "아이디와 비밀번호를 입력해 주세요",
+			"en": "Enter your user ID and password",
+			"ja": "IDとパスワードを入力してください",
+			"zh": "请输入账号和密码"
+		},
+		"login_http_error": {
+			"ko": "서버가 오류를 응답했습니다",
+			"en": "The server returned an error",
+			"ja": "サーバーからエラーが返されました",
+			"zh": "服务器返回了错误"
+		},
+		"login_response_invalid": {
+			"ko": "로그인 응답을 확인할 수 없습니다",
+			"en": "Could not validate the sign-in response",
+			"ja": "ログイン応答を確認できませんでした",
+			"zh": "无法验证登录响应"
+		},
+		"login_user_rejected": {
+			"ko": "서버가 아이디를 확인하지 못했습니다",
+			"en": "The server could not verify this user ID",
+			"ja": "サーバーがユーザーIDを確認できませんでした",
+			"zh": "服务器未能验证此账号"
+		},
+		"login_php_error": {
+			"ko": "서버 응답에 오류 문구가 섞여 있습니다",
+			"en": "The server response contains error messages",
+			"ja": "サーバーの応答にエラーメッセージが含まれています",
+			"zh": "服务器响应中包含错误信息"
+		},
+		"login_html_response": {
+			"ko": "로그인 데이터 대신 웹 문서가 응답되었습니다",
+			"en": "The server returned a web page instead of sign-in data",
+			"ja": "ログイン情報の代わりにWebページが返されました",
+			"zh": "服务器返回了网页，而非登录数据"
+		},
+		"login_empty_response": {
+			"ko": "응답 본문을 읽지 못했습니다",
+			"en": "The response body could not be read",
+			"ja": "応答の本文を読み取れませんでした",
+			"zh": "无法读取响应正文"
+		},
+		"login_database_error": {
+			"ko": "서버에서 데이터베이스 오류가 발생했습니다",
+			"en": "The server reported a database error",
+			"ja": "サーバーでデータベースエラーが発生しました",
+			"zh": "服务器发生数据库错误"
+		},
+		"login_device_length": {
+			"ko": "서버가 기기 ID 길이를 허용하지 않습니다",
+			"en": "The server rejected the device ID length",
+			"ja": "サーバーが端末IDの長さを受け付けませんでした",
+			"zh": "服务器不接受当前设备 ID 长度"
+		},
+		"login_version_length": {
+			"ko": "서버가 앱 버전 길이를 허용하지 않습니다",
+			"en": "The server rejected the app version length",
+			"ja": "サーバーがアプリバージョンの長さを受け付けませんでした",
+			"zh": "服务器不接受当前版本号长度"
+		},
+		"login_server_hint": {
+			"ko": "이 안내 화면을 관리자에게 보여 주세요",
+			"en": "Show this message to your administrator",
+			"ja": "この画面を管理者にお見せください",
+			"zh": "请向管理员出示此提示"
+		},
+		"login_user_hint": {
+			"ko": "아이디와 로그인 서버를 확인해 주세요",
+			"en": "Check your user ID and the sign-in server",
+			"ja": "IDとログイン先のサーバーをご確認ください",
+			"zh": "请检查账号和登录服务器"
+		},
+		"login_response_meta": {
+			"ko": "응답",
+			"en": "Response",
+			"ja": "応答",
+			"zh": "响应"
+		},
+		"login_waiting": {
+			"ko": "서버의 응답을 기다리고 있습니다",
+			"en": "Waiting for the server response",
+			"ja": "サーバーの応答を待っています",
+			"zh": "正在等待服务器响应"
+		},
+		"login_retry_hint": {
+			"ko": "확인 후 로그인 버튼을 다시 눌러 주세요",
+			"en": "Check the issue, then sign in again",
+			"ja": "確認後、再度ログインしてください",
+			"zh": "确认后请再次点击登录"
+		},
+		"login_runtime_hint": {
+			"ko": "실행 프로그램의 공통 통신 기능을 확인해 주세요",
+			"en": "Check the runtime’s shared networking support",
+			"ja": "実行プログラムの共通通信機能をご確認ください",
+			"zh": "请检查程序的公共网络通信功能"
+		},
+		"login_target": {
+			"ko": "로그인 서버",
+			"en": "Sign-in server",
+			"ja": "ログインサーバー",
+			"zh": "登录服务器"
+		},
+		"login_t_server": {
+			"ko": "T  테스트",
+			"en": "T  Test",
+			"ja": "T  テスト",
+			"zh": "T  测试"
+		},
+		"login_lb03_server": {
+			"ko": "LB03  운영",
+			"en": "LB03  Live",
+			"ja": "LB03  本番",
+			"zh": "LB03  正式"
+		},
+		"session_expired": {
+			"ko": "로그인이 만료되었어요. 다시 로그인해 주세요",
+			"en": "Your session expired. Please sign in",
+			"ja": "期限が切れました。再度ログインしてください",
+			"zh": "登录已过期，请重新登录"
+		},
+		"network_error": {
+			"ko": "연결을 확인한 뒤 다시 시도해 주세요",
+			"en": "Check your connection and try again",
+			"ja": "接続を確認して再試行してください",
+			"zh": "请检查网络连接后重试"
+		},
+		"loading": {
+			"ko": "메뉴를 불러오고 있어요",
+			"en": "Loading your menu",
+			"ja": "メニューを読み込み中です",
+			"zh": "正在加载菜单"
+		},
+		"empty_cart": {
+			"ko": "주문할 메뉴를 먼저 담아주세요",
+			"en": "Add items before ordering",
+			"ja": "メニューをカートに追加してください",
+			"zh": "请先添加要点的菜品"
+		},
+		"cart_not_empty": {
+			"ko": "장바구니를 비운 뒤 테이블을 변경해 주세요",
+			"en": "Empty the cart before changing tables",
+			"ja": "カートを空にしてから変更してください",
+			"zh": "请清空购物车后再更换餐桌"
+		},
+		"table_required": {
+			"ko": "테이블을 먼저 선택해 주세요",
+			"en": "Select a table first",
+			"ja": "先にテーブルを選択してください",
+			"zh": "请先选择餐桌"
+		},
+		"options_required": {
+			"ko": "필수 옵션을 선택해 주세요",
+			"en": "Choose the required options",
+			"ja": "必須オプションを選択してください",
+			"zh": "请选择必选项"
+		},
+		"option_limit": {
+			"ko": "옵션의 선택 수량을 확인해 주세요",
+			"en": "Check the option quantity",
+			"ja": "オプションの数量をご確認ください",
+			"zh": "请检查选项数量"
+		},
+		"unavailable_item": {
+			"ko": "현재 주문할 수 없는 메뉴예요",
+			"en": "This item is unavailable",
+			"ja": "現在注文できないメニューです",
+			"zh": "此菜品暂时无法下单"
+		},
+		"order_pending": {
+			"ko": "주문 결과 확인 중",
+			"en": "Confirming order",
+			"ja": "注文結果を確認中",
+			"zh": "正在确认订单结果"
+		},
+		"order_success": {
+			"ko": "주문이 성공하였습니다",
+			"en": "Your order was successful",
+			"ja": "注文が完了しました",
+			"zh": "下单成功"
+		},
+		"order_unknown": {
+			"ko": "주문결과 확인에 실패하였습니다.",
+			"en": "Could not confirm the order result.",
+			"ja": "注文結果を確認できませんでした。",
+			"zh": "未能确认订单结果。"
+		},
+		"contact_admin": {
+			"ko": "관리자에게 문의하세요.",
+			"en": "Please ask a staff member.",
+			"ja": "スタッフにお問い合わせください。",
+			"zh": "请联系工作人员。"
+		},
+		"order_rejected": {
+			"ko": "주문이 접수되지 않았습니다.",
+			"en": "The order was not accepted.",
+			"ja": "注文は受け付けられませんでした。",
+			"zh": "订单未被受理。"
+		},
+		"saved": {
+			"ko": "설정을 저장했어요",
+			"en": "Settings saved",
+			"ja": "設定を保存しました",
+			"zh": "设置已保存"
+		},
+		"added": {
+			"ko": "장바구니에 담았어요",
+			"en": "Added to cart",
+			"ja": "カートに追加しました",
+			"zh": "已加入购物车"
+		},
+		"invalid_selection": {
+			"ko": "선택 내용을 다시 확인해 주세요",
+			"en": "Please check your selection",
+			"ja": "選択内容をご確認ください",
+			"zh": "请重新确认所选内容"
+		},
+		"save_failed": {
+			"ko": "설정을 저장하지 못했어요",
+			"en": "Could not save settings",
+			"ja": "設定を保存できませんでした",
+			"zh": "未能保存设置"
+		},
+		"catalog_failed": {
+			"ko": "메뉴를 불러오지 못했어요",
+			"en": "Could not load the menu",
+			"ja": "メニューを読み込めませんでした",
+			"zh": "未能加载菜单"
+		},
+		"catalog_changed": {
+			"ko": "메뉴가 변경되었어요. 다시 확인해 주세요",
+			"en": "The menu changed. Please check your selection",
+			"ja": "メニューが更新されました。再度ご確認ください",
+			"zh": "菜单已更新，请重新确认"
+		},
+		"store_not_open": {
+			"ko": "아직 주문을 받을 수 없는 시간이에요",
+			"en": "The store is not accepting orders yet",
+			"ja": "現在、注文を受け付けていません",
+			"zh": "当前尚未开放点餐"
+		},
+		"option_config_error": {
+			"ko": "옵션 정보를 확인할 수 없어요. 직원에게 문의해 주세요",
+			"en": "Please ask staff about this item’s options",
+			"ja": "オプションについてスタッフにお問い合わせください",
+			"zh": "无法确认选项信息，请联系工作人员"
+		},
+		"order_limit": {
+			"ko": "주문 수량을 확인해 주세요",
+			"en": "Please check the order quantity",
+			"ja": "注文数量をご確認ください",
+			"zh": "请检查下单数量"
+		},
+		"history_failed": {
+			"ko": "주문 내역을 확인하지 못했어요",
+			"en": "Could not load order history",
+			"ja": "注文履歴を確認できませんでした",
+			"zh": "未能获取订单记录"
+		},
+		"runtime_required": {
+			"ko": "앱 업데이트 후 다시 실행해 주세요",
+			"en": "Update the app, then try again",
+			"ja": "アプリを更新して再起動してください",
+			"zh": "请更新应用后重新启动"
+		},
+		"pending_short": {
+			"ko": "확인 중",
+			"en": "Pending",
+			"ja": "確認中",
+			"zh": "确认中"
+		},
+		"dismiss": {
+			"ko": "닫기",
+			"en": "Close",
+			"ja": "閉じる",
+			"zh": "关闭"
+		},
+		"setup": {
+			"ko": "테이블 주문 설정",
+			"en": "Table ordering setup",
+			"ja": "テーブル注文の設定",
+			"zh": "餐桌点餐设置"
+		},
+		"menu_empty": {
+			"ko": "표시할 메뉴가 없어요",
+			"en": "No menu items to show",
+			"ja": "表示するメニューがありません",
+			"zh": "暂无可显示的菜品"
+		},
+		"tr_title": {
+			"ko": "언어 선택",
+			"en": "Choose language",
+			"ja": "言語を選択",
+			"zh": "选择语言"
+		},
+		"tr_hint": {
+			"ko": "메뉴와 주문 화면에 적용돼요",
+			"en": "For your menu and order screens",
+			"ja": "メニューと注文画面に適用します",
+			"zh": "应用于菜单和点单页面"
+		},
+		"tr_saved": {
+			"ko": "선택한 언어는 자동으로 저장돼요",
+			"en": "Your choice is saved automatically",
+			"ja": "選択した言語は自動保存されます",
+			"zh": "所选语言会自动保存"
+		},
+		"tr_country_ko": {
+			"ko": "대한민국",
+			"en": "South Korea",
+			"ja": "韓国",
+			"zh": "韩国"
+		},
+		"tr_country_en": {
+			"ko": "미국",
+			"en": "United States",
+			"ja": "アメリカ",
+			"zh": "美国"
+		},
+		"tr_country_ja": {
+			"ko": "일본",
+			"en": "Japan",
+			"ja": "日本",
+			"zh": "日本"
+		},
+		"tr_country_zh": {
+			"ko": "중국",
+			"en": "China",
+			"ja": "中国",
+			"zh": "中国"
+		},
+		"tr_selected": {
+			"ko": "선택됨",
+			"en": "Selected",
+			"ja": "選択中",
+			"zh": "已选择"
+		},
+		"tr_retry": {
+			"ko": "다시 시도",
+			"en": "Try again",
+			"ja": "再試行",
+			"zh": "重试"
+		},
+		"tr_loading": {
+			"ko": "메뉴 번역을 불러오는 중이에요",
+			"en": "Loading menu translations",
+			"ja": "メニューの翻訳を読み込み中です",
+			"zh": "正在加载菜单翻译"
+		},
+		"tr_offline": {
+			"ko": "번역 서버 주소와 매장 인증을 확인해 주세요",
+			"en": "Check the translation server and store login",
+			"ja": "接続と店舗の認証を確認してください",
+			"zh": "请检查翻译服务和门店登录信息"
+		},
+		"tr_login": {
+			"ko": "번역을 받으려면 설정에서 매장 계정으로 다시 로그인해 주세요",
+			"en": "To load translations, sign in again with the store account in Settings.",
+			"ja": "設定から店舗アカウントで再ログインしてください",
+			"zh": "请在设置中使用门店账号重新登录以加载翻译"
+		},
+		"tr_partial": {
+			"ko": "일부 메뉴는 원래 이름으로 표시돼요",
+			"en": "Some items use their original names",
+			"ja": "一部のメニューは元の名前で表示します",
+			"zh": "部分菜品暂时显示原名称"
+		},
+		"kd_detail": {
+			"ko": "상세 알림",
+			"en": "Details",
+			"ja": "詳細通知",
+			"zh": "详情通知"
+		},
+		"kd_atomic": {
+			"ko": "아토믹",
+			"en": "Atomic",
+			"ja": "アトミック",
+			"zh": "原子操作"
+		},
+		"kd_off": {
+			"ko": "상세 알림 꺼짐",
+			"en": "Details off",
+			"ja": "詳細通知オフ",
+			"zh": "详情通知已关闭"
+		},
+		"kd_none": {
+			"ko": "상세 권한 없음",
+			"en": "No detail ticket",
+			"ja": "詳細権限なし",
+			"zh": "无详情权限"
+		},
+		"kd_table": {
+			"ko": "상세 · 테이블 확인 필요",
+			"en": "Check assigned table",
+			"ja": "登録テーブルを確認",
+			"zh": "请核对已登记的餐桌"
+		},
+		"kd_ready": {
+			"ko": "상세 권한 유효 · 대기",
+			"en": "Detail ticket ready",
+			"ja": "詳細許可済み・待機中",
+			"zh": "详情已授权 · 等待中"
+		},
+		"kd_active": {
+			"ko": "상세 알림 사용 중",
+			"en": "Details active",
+			"ja": "詳細通知を利用中",
+			"zh": "详情通知已启用"
+		},
+		"kd_expired": {
+			"ko": "상세 권한 만료",
+			"en": "Detail ticket expired",
+			"ja": "詳細権限の期限切れ",
+			"zh": "详情权限已过期"
+		},
+		"kd_rest": {
+			"ko": "상세 · REST 보완 조회",
+			"en": "Details via REST",
+			"ja": "RESTで詳細を照会",
+			"zh": "通过 REST 查询详情"
+		},
+		"kd_resume": {
+			"ko": "상세 · 재로그인 필요",
+			"en": "Sign in for details",
+			"ja": "詳細は再ログイン後",
+			"zh": "请重新登录以获取详情"
+		},
+		"kd_atomic_off": {
+			"ko": "아토믹 꺼짐",
+			"en": "Atomic off",
+			"ja": "アトミックオフ",
+			"zh": "原子操作已关闭"
+		},
+		"kd_atomic_none": {
+			"ko": "아토믹 권한 없음",
+			"en": "No atomic ticket",
+			"ja": "アトミック権限なし",
+			"zh": "无原子操作权限"
+		},
+		"kd_atomic_seen": {
+			"ko": "아토믹 권한 수신 · 미사용",
+			"en": "Atomic ticket unused",
+			"ja": "アトミック許可・未使用",
+			"zh": "已获原子操作权限 · 未使用"
+		},
+		"kd_role": {
+			"ko": "아토믹은 POS 주문 수정 전용입니다. 이 기기에서는 주문을 추가합니다.",
+			"en": "Atomic edits are for POS only. This device adds orders.",
+			"ja": "アトミック更新はPOSの注文編集専用です。この端末では注文を追加します。",
+			"zh": "原子更新仅用于 POS 修改订单。本设备只追加订单。"
+		},
+		"kd_accepted": {
+			"ko": "최근 주방 등록 완료",
+			"en": "Latest kitchen order accepted",
+			"ja": "直近の厨房登録が完了しました",
+			"zh": "最近一笔厨房订单已登记"
+		},
+		"kd_rejected": {
+			"ko": "최근 주방 등록 거절",
+			"en": "Latest kitchen order rejected",
+			"ja": "直近の厨房登録が拒否されました",
+			"zh": "最近一笔厨房订单被拒绝"
+		},
+		"kd_unknown": {
+			"ko": "최근 주방 등록 결과 미확인",
+			"en": "Latest kitchen order unconfirmed",
+			"ja": "直近の厨房登録の結果は未確認です",
+			"zh": "最近一笔厨房订单结果未确认"
+		},
+		"kd_pending": {
+			"ko": "최근 주방 등록 응답 대기 중",
+			"en": "Waiting for kitchen confirmation",
+			"ja": "厨房登録の応答待ちです",
+			"zh": "正在等待厨房登记结果"
+		},
+		"kd_allocating": {
+			"ko": "주문번호 발급 대기 중",
+			"en": "Waiting for order number",
+			"ja": "注文番号の発行待ちです",
+			"zh": "正在等待订单编号"
+		},
+		"kd_not_sent": {
+			"ko": "주문 미전송 · 주방 등록 전 중단",
+			"en": "Order stopped before submission",
+			"ja": "送信前に注文が中断されました",
+			"zh": "订单在发送前已中断"
+		}
+	},
+	"app": {
+		"id": "k1order",
+		"brand": "K1POS",
+		"subtitle": "ORDER",
+		"version": "1.0.10",
+		"mode": "menu"
+	},
+	"network": {
+		"servers": [
+			{
+				"id": "T",
+				"url": "https://www.ttos-arena.com"
+			},
+			{
+				"id": "LB03",
+				"url": "https://lb03.kmenu.co.kr"
+			}
+		],
+		"tls_verify": true,
+		"confirmation_timeout_ms": 30000,
+		"node_detail_enabled": 0,
+		"atomic_edit_enabled": 0
+	}
+}

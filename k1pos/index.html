@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f5">
+  <meta name="description" content="테이블 주문부터 결제, 주방 출력까지. 매장 운영을 하나의 흐름으로 연결하는 K1POS를 ZayApp에서 만나보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="K1POS — 매장은 바쁘게, 운영은 가볍게">
+  <meta property="og:description" content="테이블 주문부터 결제, 주방 출력까지. K1POS로 이어지는 매장의 하루.">
+  <meta property="og:locale" content="ko_KR">
+  <title>K1POS — 매장은 바쁘게, 운영은 가볍게</title>
+  <link rel="icon" type="image/png" href="./image/icon/k1pos.png">
+  <style>
+    @font-face{font-family:SUIT;src:url('./font/SUIT-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:SUIT;src:url('./font/SUIT-SemiBold.ttf') format('truetype');font-weight:600 900;font-style:normal;font-display:swap}
+    :root{--ink:#182d35;--muted:#5e6f72;--paper:#f8f9f5;--white:#fff;--line:#dfe5df;--yellow:#ffdc51;--green:#dcebe3;--blue:#2268e8;--radius:26px;--wrap:1240px;--ease:cubic-bezier(.22,1,.36,1)}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:104px}
+    body{margin:0;color:var(--ink);background:var(--paper);font-family:SUIT,'Noto Sans KR','Noto Sans JP',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+    button,input,select{font:inherit}
+    button,a,input,select{-webkit-tap-highlight-color:transparent}
+    button{color:inherit;cursor:pointer}
+    a{color:inherit;text-decoration:none}
+    img,svg{display:block;max-width:100%}
+    button{border:0}
+    button:disabled{cursor:default}
+    :focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+    ::selection{color:var(--ink);background:var(--yellow)}
+    h1,h2,h3,p{margin:0}
+    [hidden]{display:none!important}
+    .wrap{width:min(var(--wrap),calc(100% - 80px));margin-inline:auto}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .skip-link{position:fixed;left:20px;top:-80px;padding:12px 20px;background:var(--ink);color:#fff;z-index:100;border-radius:10px}
+    .skip-link:focus{top:12px}
+    .icon{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .icon-sm{width:18px;height:18px}
+    .button{min-height:54px;display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:13px 24px;border:1px solid transparent;border-radius:12px;font-weight:600;font-size:16px;line-height:1.45;transition:background .2s,box-shadow .2s,transform .2s var(--ease)}
+    .button:hover{transform:translateY(-2px)}
+    .button:active{transform:translateY(1px) scale(.98)}
+    .button-yellow{background:var(--yellow);color:var(--ink)}
+    .button-yellow:hover{background:#ffcf2d;box-shadow:0 8px 22px #be980a20}
+    .button-dark{background:var(--ink);color:#fff}
+    .button-dark:hover{background:#2b444c}
+    .button-outline{background:transparent;border-color:#b9c6c1}
+    .button-outline:hover{background:#fff}
+    .text-link{display:inline-flex;align-items:center;gap:10px;font-weight:600;line-height:1.5}
+    .text-link .icon{transition:transform .2s}
+    .text-link:hover .icon{transform:translateX(4px)}
+    .eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.14em;font-weight:600;line-height:1.5}
+    .eyebrow::before{content:'';width:7px;height:7px;background:currentColor;border-radius:50%;flex:none}
+    .site-header{position:sticky;top:0;z-index:40;background:#f8f9f5f0;backdrop-filter:blur(18px);border-bottom:1px solid #182d3510}
+    .header-inner{display:flex;align-items:center;gap:32px;height:88px}
+    .brand{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;font-size:24px;font-weight:800;letter-spacing:-.055em}
+    .brand img{width:36px;height:36px}
+    .brand span{position:relative;top:1px}
+    .header-nav{margin-left:auto;display:flex;align-items:center;gap:32px;font-size:14px;font-weight:600}
+    .header-nav a{padding-block:12px;position:relative}
+    .header-nav a::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+    .header-nav a:hover::after{transform:scaleX(1)}
+    .header-actions{display:flex;align-items:center;gap:22px}
+    .language{display:flex;align-items:center;gap:6px}
+    .language select{border:0;background:transparent;color:var(--ink);font-size:13px;max-width:85px;cursor:pointer;padding:8px 0}
+    .header-cta{font-size:13px;min-height:42px;padding:10px 17px;border-radius:10px;gap:13px}
+    .menu-toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;background:#fff;border:1px solid var(--line);border-radius:10px}
+    .hero{padding:90px 0 46px;position:relative;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:.89fr 1.11fr;align-items:center;gap:40px}
+    .hero .eyebrow{margin-bottom:26px;color:#62716b}
+    h1{font-weight:600;font-size:clamp(44px,4.4vw,64px);line-height:1.23;letter-spacing:-.055em}
+    .hero-title-line{display:block}
+    .hero-title-line:last-child{position:relative;width:fit-content;isolation:isolate}
+    .hero-title-line:last-child::after{content:'';position:absolute;left:-3px;bottom:5px;width:100%;height:20px;background:var(--yellow);border-radius:4px;z-index:-1;transform:rotate(-1.2deg)}
+    .hero-description{margin-top:27px;max-width:465px;color:var(--muted);font-size:18px;line-height:1.85}
+    .hero-ctas{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:34px}
+    .hero-ctas .text-link{font-size:14px}
+    .hero-note{display:flex;gap:15px;align-items:center;margin-top:24px;color:#6c7977;font-size:12px;flex-wrap:wrap}
+    .hero-note span{display:inline-flex;align-items:center;gap:6px}
+    .hero-note span+span::before{content:'';height:10px;width:1px;margin-right:9px;background:#bcc8c3}
+    .hero-art{position:relative;padding:55px 0 78px;min-width:0;isolation:isolate}
+    .hero-art::before{content:'';position:absolute;width:570px;max-width:110%;aspect-ratio:1;left:1%;top:-3%;border-radius:50%;background:radial-gradient(circle at 40% 40%,#e7efe1 0%,#e0e9d8 60%,#e2ead980 74%,transparent 75%);z-index:-1}
+    .art-caption{position:absolute;right:5px;top:6px;display:flex;align-items:center;gap:10px;color:#4b6659;font-size:11px;font-weight:600;letter-spacing:.12em}
+    .art-caption::before{content:'';height:1px;width:40px;background:#8da28e}
+    .device{position:relative;isolation:isolate;background:#1d3037;border:1px solid #405056;padding:9px;border-radius:22px;box-shadow:0 30px 45px -27px #203c4566,0 3px 0 #6a7b7d,inset 0 1px 0 #ffffff4d;transform:perspective(1600px) rotateY(-5deg) rotateX(3deg)}
+    .device::before{content:'';position:absolute;top:100%;left:41%;width:19%;height:53px;background:linear-gradient(90deg,#a4b5b3,#d6ded6 45%,#aebeb9);clip-path:polygon(13% 0,88% 0,100% 100%,0 100%);z-index:-1}
+    .device::after{content:'';position:absolute;top:calc(100% + 43px);left:32%;width:37%;height:16px;border-radius:50% 50% 5px 5px;background:linear-gradient(#cbd7cf,#afbfba);box-shadow:0 10px 12px #1c34361a}
+    .device-screen{border-radius:14px;overflow:hidden;background:#f3f6f7;font-size:11px}
+    .pos-topbar{display:flex;align-items:center;justify-content:space-between;height:42px;background:white;padding:0 16px;border-bottom:1px solid #e6eced}
+    .pos-wordmark{font-weight:800;font-style:italic;font-size:16px;letter-spacing:-.05em;background:var(--yellow);border-radius:5px;padding:0 8px;color:#192d36}
+    .pos-topbar-right{display:flex;gap:12px;align-items:center;color:#829294;font-size:9px}
+    .pos-example{display:flex;align-items:center;gap:5px}
+    .pos-example::before{content:'';width:5px;height:5px;background:#57a687;border-radius:50%}
+    .pos-body{display:grid;grid-template-columns:72px minmax(0,1fr);min-height:300px}
+    .pos-nav{background:#fff;padding:17px 7px;border-right:1px solid #e6eced;display:flex;flex-direction:column;gap:7px}
+    .pos-tab{display:flex;align-items:center;flex-direction:column;gap:5px;border-radius:9px;min-height:56px;justify-content:center;padding:7px 2px;background:transparent;color:#718186;font-size:9px;line-height:1.3;transition:background .2s,color .2s}
+    .pos-tab .icon{width:19px;height:19px}
+    .pos-tab[aria-selected=true]{background:#eaf1fb;color:#2268e8}
+    .pos-tab:hover{background:#f0f3f4}
+    .pos-tab[aria-selected=true]:hover{background:#eaf1fb}
+    .pos-settings{margin-top:auto;display:flex;justify-content:center;padding:10px;color:#8e9c9f}
+    .pos-content{padding:18px 16px;min-width:0}
+    .pos-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;gap:8px;font-size:13px;font-weight:600}
+    .pos-heading .pos-pill{border-radius:20px;background:#fff;border:1px solid #e0e7e7;padding:3px 8px;font-size:9px;color:#6c8183;font-weight:400;white-space:nowrap}
+    .table-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .table-tile{position:relative;border:1px solid #dbe3e6;border-radius:10px;background:#fff;min-height:91px;padding:10px 6px;display:flex;align-items:center;flex-direction:column;justify-content:center;color:#62767c;font-size:9px;transition:background .2s,border-color .2s,box-shadow .2s}
+    .table-tile b{font-size:14px;color:var(--ink);line-height:1.5}
+    .table-tile .table-seats{display:flex;align-items:center;gap:3px;height:18px;margin:2px 0;color:#acb8b9}
+    .table-seats span{display:block;width:15px;height:11px;border:1.4px solid currentColor;border-radius:3px;position:relative}
+    .table-seats span::before,.table-seats span::after{content:'';position:absolute;width:7px;height:3px;left:3px;border:1px solid currentColor;border-radius:2px}
+    .table-seats span::before{top:-5px}.table-seats span::after{bottom:-5px}
+    .table-tile.occupied{background:#fff8df;border-color:#efe0a5;color:#a17920}
+    .table-tile.occupied .table-seats{color:#cfaa41}
+    .table-tile[aria-pressed=true]{border:2px solid #e4bc2b;background:#ffed9d;box-shadow:0 3px 8px #a98d2214}
+    .table-tile:hover{border-color:#a3b8c3}
+    .pos-bottom{margin-top:14px;display:flex;align-items:center;justify-content:space-between;font-size:9px;gap:7px}
+    .pos-bottom span{color:#78908c}
+    .preview-next{background:var(--ink);color:#fff;border-radius:7px;padding:6px 11px;font-size:10px;display:inline-flex;align-items:center;gap:7px}
+    .preview-next .icon{width:13px;height:13px}
+    .floating-ticket{position:absolute;width:185px;right:-20px;bottom:6px;z-index:2;background:white;border:1px solid #edf0e8;border-radius:13px;padding:18px;box-shadow:0 16px 38px #203c4521;transform:rotate(3deg);font-size:10px}
+    .ticket-label{font-size:9px;color:#80918a;letter-spacing:.1em;display:flex;align-items:center;justify-content:space-between}
+    .ticket-heading{margin:7px 0 11px;font-size:14px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+    .ticket-line{display:flex;justify-content:space-between;gap:8px;padding:4px 0;color:#6a7a7d}
+    .ticket-total{border-top:1px dashed #dce3df;padding-top:10px;margin-top:9px;display:flex;justify-content:space-between;font-size:11px;font-weight:600}
+    .ticket-total b{color:#2268e8;font-size:15px;line-height:1.3;white-space:nowrap}
+    .ticket-status{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px;color:#337e62;background:#eff8f2;border-radius:5px;font-size:9px;padding:5px 3px}
+    .ticket-status .icon{width:12px;height:12px}
+    .preview-help{margin-top:29px;font-size:10px;color:#73867b;display:flex;align-items:center;gap:6px}
+    .preview-help .icon{width:13px;height:13px}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+    .menu-product{padding:8px 5px 10px;background:white;border:1px solid #e3e8e8;border-radius:10px;text-align:center;font-size:9px;line-height:1.45}
+    .product-art{display:flex;align-items:center;justify-content:center;height:73px;background:#f3f3ec;border-radius:7px;margin-bottom:9px;color:#72513e}
+    .product-art .icon{width:44px;height:44px;stroke-width:1.1}
+    .menu-product:nth-child(2) .product-art{background:#f8eee1;color:#b98342}
+    .menu-product:nth-child(3) .product-art{background:#f8e7e5;color:#bd7776}
+    .menu-product b{display:block;margin-top:4px;color:#2268e8;font-size:10px}
+    .sample-order-note{margin-top:15px;padding:10px 12px;border-radius:8px;background:#e7f0fb;display:flex;align-items:center;gap:8px;color:#3c6da2;font-size:10px}
+    .payment-summary{display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:10px;background:white;font-size:10px;margin-bottom:12px}
+    .payment-summary strong{font-size:22px;color:#2268e8}
+    .pay-methods{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .pay-method{min-height:87px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;border:1px solid #e3e8e8;border-radius:9px;background:#fff;font-size:11px;font-weight:600}
+    .pay-method:first-child{background:#2268e8;color:#fff;border-color:#2268e8}
+    .pay-method .icon{width:31px;height:31px}
+    .payment-example-note{display:flex;align-items:center;gap:7px;font-size:9px;color:#718583;margin-top:13px}
+    .payment-example-note .icon{width:14px;height:14px}
+    .hero-bottom{margin-top:32px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:25px;color:#6f7d78;font-size:11px;letter-spacing:.06em;gap:16px}
+    .hero-bottom p{display:flex;align-items:center;gap:9px;letter-spacing:0;font-size:12px}
+    .hero-bottom .icon{width:16px;height:16px}
+    .workflow{padding:36px 0 72px}
+    .workflow-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+    .workflow-item{padding:7px 28px;border-right:1px solid var(--line);display:flex;align-items:center;gap:17px}
+    .workflow-item:first-child{padding-left:0}
+    .workflow-item:last-child{border:0;padding-right:0}
+    .workflow-icon{display:flex;align-items:center;justify-content:center;width:47px;height:47px;border:1px solid #e0e6dd;background:#fff;border-radius:13px;flex:none}
+    .workflow-item small{display:block;font-size:10px;letter-spacing:.12em;color:#89958d;line-height:1.5;margin-bottom:3px}
+    .workflow-item strong{display:block;font-size:16px;font-weight:600;line-height:1.5}
+    .section{padding:100px 0}
+    .section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px}
+    .section-heading .eyebrow{color:#78917d;margin-bottom:20px}
+    h2{font-weight:600;font-size:clamp(30px,3.3vw,44px);letter-spacing:-.045em;line-height:1.35}
+    .section-intro{max-width:360px;color:var(--muted);font-size:16px;line-height:1.8}
+    .features{background:#fff}
+    .feature-grid{display:grid;grid-template-columns:1.16fr 1fr;gap:22px}
+    .feature-main{background:#e6eee5;border-radius:var(--radius);padding:38px 38px 0;display:flex;flex-direction:column;min-height:480px;overflow:hidden;position:relative}
+    .feature-number{font-size:11px;letter-spacing:.12em;color:#637e6e;margin-bottom:20px;display:block}
+    h3{font-size:25px;letter-spacing:-.035em;font-weight:600;line-height:1.4}
+    .feature-main p,.feature-small p{font-size:14px;color:#5e756a;line-height:1.85;margin-top:13px;max-width:380px}
+    .table-board{position:relative;margin:33px -2px -48px auto;width:92%;padding:20px 22px 38px;background:#fff;border-radius:18px;box-shadow:0 16px 36px #1a3b3117;transform:rotate(-5deg);border:1px solid #e2e8dd}
+    .board-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e9eeea;padding-bottom:14px;margin-bottom:16px;font-size:11px;font-weight:600}
+    .board-head span:last-child{color:#7a9385;font-size:10px;font-weight:400}
+    .board-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+    .board-table{position:relative;height:69px;background:#f0f4f0;border-radius:9px;padding:11px 10px;display:flex;flex-direction:column;justify-content:space-between;font-size:11px;line-height:1.4}
+    .board-table small{color:#87998d;font-size:9px}
+    .board-table.active{background:#ffde58}
+    .board-table.active small{color:#7d691b}
+    .board-table.pale{background:#fff5cd}
+    .board-table.dot::after{position:absolute;content:'';right:10px;top:14px;width:6px;height:6px;border-radius:50%;background:#5f9c76}
+    .board-callout{position:absolute;right:-16px;bottom:83px;display:flex;align-items:center;gap:8px;padding:11px 15px;background:var(--ink);color:#fff;border-radius:9px;font-size:11px;box-shadow:0 8px 20px #132e351f;transform:rotate(5deg)}
+    .board-callout .icon{width:17px;height:17px;color:var(--yellow)}
+    .feature-stack{display:grid;grid-template-rows:1fr 1fr;gap:22px}
+    .feature-small{border-radius:var(--radius);background:#f6f4ed;min-height:226px;padding:30px 32px;display:grid;grid-template-columns:1fr 88px;align-items:center;gap:24px;overflow:hidden}
+    .feature-small .feature-number{margin-bottom:9px;color:#9e8961}
+    .feature-small h3{font-size:23px}
+    .feature-small p{color:#7b7768;font-size:13px;max-width:325px}
+    .feature-small.dark{background:var(--ink);color:#fff}
+    .feature-small.dark .feature-number{color:#a2bbb5}
+    .feature-small.dark p{color:#adc0bf}
+    .feature-art{display:flex;align-items:center;justify-content:center;width:88px;height:88px;border-radius:23px;background:#fff9e4;transform:rotate(8deg);box-shadow:0 6px 0 #e7e1d140}
+    .feature-art .icon{width:44px;height:44px;stroke-width:1.2;color:#a88b41}
+    .dark .feature-art{background:#ffdc51;box-shadow:0 6px 0 #0002;transform:rotate(-8deg)}
+    .dark .feature-art .icon{color:#20343c}
+    .feature-footnote{display:flex;justify-content:space-between;gap:25px;margin-top:25px;font-size:12px;color:#81908a}
+    .feature-footnote .text-link{color:var(--ink);font-size:12px;flex:none}
+    .adapt-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
+    .adapt-copy .eyebrow{color:#78917d;margin-bottom:22px}
+    .adapt-copy>p{margin-top:22px;max-width:410px;color:var(--muted);font-size:15px;line-height:1.9}
+    .adapt-list{margin:30px 0 0;padding:0;list-style:none}
+    .adapt-list li{display:flex;align-items:flex-start;gap:11px;margin-top:14px;font-size:14px;color:#4f6667}
+    .adapt-list .icon{color:#398166;width:18px;height:18px;margin-top:3px}
+    .adapt-art{position:relative;padding:42px 38px 42px;background:#edf0e8;border-radius:32px;min-height:350px;isolation:isolate}
+    .adapt-art::after{content:'';position:absolute;inset:25px;border:1px dashed #ccd6c8;border-radius:24px;z-index:-1}
+    .wide-device{position:relative;border:6px solid #22373d;border-radius:17px;background:white;aspect-ratio:1.48;max-width:385px;box-shadow:0 18px 20px -18px #152e3766;overflow:hidden}
+    .tiny-header{height:32px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;background:#fff;border-bottom:1px solid #edf1ee;font-size:8px}
+    .tiny-header b{font-style:italic;background:var(--yellow);border-radius:3px;padding:0 5px;letter-spacing:-.04em}
+    .tiny-body{display:grid;grid-template-columns:42px 1fr;height:calc(100% - 32px)}
+    .tiny-sidebar{border-right:1px solid #edf1ee;padding:13px 9px;display:flex;flex-direction:column;gap:17px;align-items:center;color:#8aa198}
+    .tiny-sidebar .icon{width:15px;height:15px}
+    .tiny-sidebar .icon:first-child{color:#2268e8}
+    .tiny-content{background:#f3f6f3;padding:14px}
+    .tiny-content>span{display:block;background:#fff;width:48%;height:7px;border-radius:2px;margin-bottom:14px}
+    .tiny-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .tiny-tiles i{display:flex;align-items:center;justify-content:center;height:52px;background:#fff;border:1px solid #dfe7df;border-radius:7px;font-style:normal;font-size:10px;color:#73887a}
+    .tiny-tiles i:nth-child(2),.tiny-tiles i:nth-child(5){background:#fff0b1;border-color:#f0df9c}
+    .portrait-device{position:absolute;right:25px;bottom:17px;width:131px;height:211px;transform:rotate(7deg);border:5px solid #22373d;border-radius:17px;background:#f5f7f4;box-shadow:0 11px 25px #183d3926;padding:14px 10px 12px}
+    .portrait-camera{width:24px;height:3px;border-radius:4px;background:#6b7f7c;margin:-6px auto 12px}
+    .portrait-brand{font-size:9px;font-weight:600;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+    .portrait-brand span{background:var(--yellow);width:13px;height:13px;border-radius:4px}
+    .portrait-tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+    .portrait-tiles i{height:39px;background:white;border:1px solid #dfe7df;border-radius:6px;font-style:normal;font-size:8px;display:flex;align-items:center;justify-content:center;color:#73887a}
+    .portrait-tiles i:nth-child(2){background:#ffeaa0;border-color:#e8d58c}
+    .portrait-bottom{display:flex;justify-content:space-around;margin-top:16px;color:#7d9389}
+    .portrait-bottom .icon{width:12px;height:12px}
+    .orientation-tag{display:inline-flex;align-items:center;gap:7px;margin-top:20px;font-size:10px;color:#6b8273}
+    .orientation-tag .icon{width:15px;height:15px}
+    .start{background:var(--ink);color:white;position:relative;overflow:hidden}
+    .start::after{content:'K1';position:absolute;right:-30px;top:-86px;font-size:450px;line-height:1;font-weight:800;letter-spacing:-.1em;color:#ffffff03;pointer-events:none}
+    .start .section-heading{position:relative;z-index:1}
+    .start .eyebrow{color:#9bb6a9}
+    .start .section-intro{color:#a9c0bd;max-width:350px;font-size:15px}
+    .start-grid{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}
+    .launch-card{padding:36px;border:1px solid #ffffff24;border-radius:20px;background:#223a41}
+    .launch-heading{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+    .launch-heading img{width:52px;height:52px;flex:none}
+    .launch-heading h3{font-size:23px;letter-spacing:-.03em}
+    .launch-heading span{font-size:12px;color:#99b5b3}
+    .launch-card>p{font-size:14px;color:#b4c9c6;line-height:1.85;max-width:340px;margin-bottom:26px}
+    .launch-card .button{width:100%}
+    .launch-foot{font-size:11px;color:#90aaa7;line-height:1.65;margin-top:13px;display:flex;align-items:flex-start;gap:7px}
+    .launch-foot .icon{width:14px;height:14px;margin-top:2px}
+    .desktop-card{border:1px solid #ffffff24;border-radius:20px;padding:32px 36px;background:#ffffff03}
+    .desktop-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:27px}
+    .desktop-top h3{font-size:19px}
+    .download-link{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--yellow);white-space:nowrap}
+    .start-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px}
+    .start-steps li{display:flex;align-items:flex-start;gap:14px}
+    .step-number{display:flex;align-items:center;justify-content:center;border:1px solid #6d8883;width:24px;height:24px;border-radius:50%;font-size:11px;color:#bfd0c9;flex:none;margin-top:1px}
+    .step-copy{flex:1;min-width:0}
+    .step-copy strong{font-size:13px;font-weight:600;display:block;line-height:1.7}
+    .step-copy p{font-size:12px;color:#96b2ae;margin-top:2px;line-height:1.7}
+    .address-row{display:flex;align-items:stretch;margin-top:11px;max-width:100%;border:1px solid #6d888360;border-radius:8px;overflow:hidden;background:#152c33}
+    .address-row input{flex:1;min-width:0;width:100%;border:0;background:transparent;padding:10px 11px;font-size:11px;color:#d9e5df;outline-offset:-3px;text-overflow:ellipsis}
+    .copy-button{display:flex;align-items:center;justify-content:center;gap:5px;background:#354e54;color:#e6eee9;padding:8px 11px;min-width:63px;flex:none;font-size:11px}
+    .copy-button:hover{background:#486367}
+    .copy-button .icon{width:13px;height:13px}
+    .setup-hint{position:relative;z-index:1;margin:24px 0 0;display:flex;justify-content:space-between;gap:16px;color:#a8bfba;font-size:11px;line-height:1.8}
+    .setup-hint p{max-width:800px}
+    .setup-hint a{color:#fff;flex:none;font-size:12px}
+    .contact{padding:90px 0;background:#f3f0df}
+    .contact-inner{display:flex;justify-content:space-between;align-items:center;gap:36px}
+    .contact .eyebrow{font-size:11px;color:#8c7c45;margin-bottom:17px}
+    .contact h2{font-size:36px}
+    .contact p{margin-top:16px;color:#7c7b69;font-size:14px}
+    .contact-actions{display:flex;align-items:center;gap:28px;flex:none}
+    .contact-phone{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+    .contact-phone small{font-size:11px;color:#7c7b69}
+    .contact-phone strong{font-size:23px;letter-spacing:-.04em;font-weight:600}
+    .site-footer{background:white;padding:48px 0 24px;color:#829089}
+    .footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:26px;padding-bottom:27px}
+    .footer-brand .brand{color:var(--ink);font-size:23px}
+    .footer-brand .brand img{width:30px;height:30px}
+    .footer-brand>p{font-size:11px;margin-top:9px}
+    .footer-links{display:flex;align-items:center;gap:26px;flex-wrap:wrap;font-size:12px;color:#5d7168;padding-top:9px}
+    .company{font-style:normal;font-size:11px;line-height:1.9}
+    .company strong{font-weight:600;color:#5d7168;display:block;margin-bottom:5px;font-size:12px}
+    .company span{display:inline-block;margin-right:15px}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid #edf0e9;margin-top:26px;padding-top:20px;font-size:10px;letter-spacing:.03em}
+    .back-top{display:flex;align-items:center;gap:6px;letter-spacing:0}
+    .back-top .icon{width:14px;height:14px;transform:rotate(-90deg)}
+    .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#182d35;color:#fff;border:1px solid #50656a;border-radius:12px;padding:13px 22px;box-shadow:0 8px 25px #132c3522;z-index:70;max-width:calc(100% - 40px);width:max-content;font-size:13px;text-align:center;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;pointer-events:none}
+    .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+    .reveal-pending{opacity:0;transform:translateY(18px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+    .reveal-pending.visible{opacity:1;transform:none}
+    .preview-panel[data-entering]{animation:panel-in .22s var(--ease)}
+    @keyframes panel-in{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
+    @media(min-width:1500px){.hero{padding-top:105px;padding-bottom:60px}.hero-grid{gap:60px}.hero-art{padding-block:65px 85px}.pos-body{min-height:320px}.table-tile{min-height:98px}.hero-description{max-width:470px}}
+    @media(max-width:1160px){.wrap{width:calc(100% - 56px)}.header-inner{gap:24px}.header-nav{gap:22px}.header-actions{gap:17px}.hero{padding-top:64px}.hero-grid{gap:22px;grid-template-columns:.9fr 1.1fr}h1{font-size:48px}.hero-description{font-size:16px}.hero-ctas{gap:20px}.hero-ctas .button{font-size:14px;padding:13px 18px}.hero-art{padding-top:45px}.floating-ticket{right:-7px;width:174px}.pos-content{padding:14px 12px}.pos-body{grid-template-columns:62px minmax(0,1fr);min-height:285px}.pos-heading{font-size:11px}.table-tile{min-height:85px}.workflow-item{padding-inline:20px;gap:12px}.workflow-item strong{font-size:14px}.workflow-icon{width:42px;height:42px}.adapt-grid{gap:45px}.feature-small{padding:27px;grid-template-columns:1fr 70px;gap:16px}.feature-art{width:70px;height:70px;border-radius:18px}.feature-art .icon{width:37px;height:37px}.feature-main{padding:32px 30px 0}.start-grid{grid-template-columns:.85fr 1.15fr}.desktop-card{padding:30px}.launch-card{padding:30px}}
+    @media(max-width:960px){.header-inner{height:76px;gap:20px}.header-nav{gap:18px;font-size:12px}.header-actions{gap:12px}.header-cta{display:none}.hero{padding-top:55px}.hero-grid{grid-template-columns:1fr;max-width:700px;margin-inline:auto;gap:20px}.hero-copy{text-align:center}.hero .eyebrow{justify-content:center;margin-bottom:22px}h1{font-size:59px}.hero-title-line:last-child{margin-inline:auto}.hero-description{max-width:520px;margin-inline:auto;font-size:17px}.hero-ctas{justify-content:center;margin-top:28px}.hero-note{justify-content:center}.hero-art{width:100%;max-width:600px;margin-inline:auto;padding:55px 24px 85px}.hero-art::before{width:570px;left:3%;top:3%}.art-caption{right:28px;top:20px}.pos-body{min-height:305px;grid-template-columns:70px 1fr}.pos-heading{font-size:13px}.table-tile{min-height:91px}.floating-ticket{right:0;bottom:13px;width:185px}.hero-bottom{margin-top:18px}.preview-help{margin-top:29px}.workflow{padding-top:22px;padding-bottom:55px}.workflow-item{flex-direction:column;align-items:flex-start;padding:5px 22px}.workflow-item strong{font-size:14px}.section{padding:76px 0}.section-heading{align-items:flex-start}.section-intro{max-width:300px;font-size:14px}.feature-grid{grid-template-columns:1fr 1fr;gap:17px}.feature-main{padding:28px 25px 0;min-height:460px}.feature-small{padding:26px 25px;display:block}.feature-art{display:none}.feature-stack{gap:17px}.feature-small h3{font-size:21px}.feature-main h3{font-size:23px}.feature-main p{font-size:13px}.table-board{width:110%;margin-left:0;padding:17px 16px 30px}.board-grid{gap:7px}.board-callout{right:-8px;bottom:73px;font-size:9px}.adapt-grid{gap:32px;grid-template-columns:1fr 1fr}.adapt-art{padding:40px 20px 55px;min-height:305px}.portrait-device{right:12px;bottom:15px;width:112px;height:186px;border-width:4px;padding:12px 8px}.portrait-tiles i{height:31px}.portrait-bottom{margin-top:12px}.tiny-tiles{gap:7px}.tiny-tiles i{height:37px}.tiny-content{padding:12px}.adapt-copy>p{font-size:14px}.adapt-list li{font-size:13px}.launch-card,.desktop-card{padding:28px 25px}.desktop-top{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:22px}.setup-hint{flex-direction:column;gap:7px}.contact h2{font-size:30px}.contact-actions{gap:20px;flex-direction:column;align-items:flex-start}.contact-phone{flex-direction:row;align-items:center;gap:10px}.contact-phone strong{font-size:20px}}
+    @media(max-width:700px){html{scroll-padding-top:88px}.wrap{width:calc(100% - 40px)}.header-inner{height:70px;gap:15px}.brand{font-size:22px}.brand img{width:32px;height:32px}.header-actions{margin-left:auto;gap:13px}.language .icon{width:17px;height:17px}.language select{font-size:12px}.menu-toggle{display:flex;width:38px;height:38px}.header-nav{display:none;position:absolute;left:0;right:0;top:70px;padding:16px 25px 24px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;font-size:15px;gap:3px;box-shadow:0 12px 20px #182d3508}.header-nav[data-open]{display:flex}.header-nav a{padding:12px 7px}.header-nav a::after{display:none}.hero{padding-top:47px;padding-bottom:29px}.hero-grid{gap:17px}.hero .eyebrow{font-size:10px;letter-spacing:.12em;margin-bottom:22px}h1{font-size:clamp(36px,8.5vw,53px);letter-spacing:-.06em;line-height:1.27}.hero-title-line:last-child::after{height:13px;bottom:4px}.hero-description{font-size:14px;line-height:1.85;margin-top:23px;max-width:360px}.hero-ctas{gap:21px;margin-top:27px}.hero-ctas .button{min-height:49px;padding:12px 18px;font-size:13px}.hero-ctas .text-link{font-size:12px}.hero-note{margin-top:19px;gap:10px;font-size:10px}.hero-note span+span::before{margin-right:4px}.hero-art{padding:43px 0 68px;max-width:510px}.hero-art::before{left:0;top:3%;max-width:100%;width:470px}.art-caption{font-size:8px;right:5px;top:11px;gap:7px}.art-caption::before{width:22px}.device{border-radius:18px;padding:7px;transform:none}.device-screen{border-radius:10px}.pos-topbar{padding-inline:12px;height:35px}.pos-wordmark{font-size:13px}.pos-topbar-right{font-size:7px;gap:7px}.pos-body{grid-template-columns:53px minmax(0,1fr);min-height:264px}.pos-nav{padding:12px 5px;gap:5px}.pos-tab{min-height:49px;font-size:8px;gap:5px}.pos-tab .icon{width:17px;height:17px}.pos-content{padding:13px 11px}.pos-heading{font-size:11px;margin-bottom:11px}.pos-heading .pos-pill{font-size:7px;padding:2px 6px}.table-grid{gap:7px}.table-tile{min-height:79px;font-size:8px;border-radius:8px;padding:8px 3px}.table-tile b{font-size:12px}.table-seats{transform:scale(.85)}.pos-bottom{font-size:8px;margin-top:11px}.preview-next{font-size:8px;padding:6px 8px;gap:5px}.preview-next .icon{width:10px;height:10px}.device::before{height:39px}.device::after{top:calc(100% + 30px);height:13px}.floating-ticket{width:145px;bottom:5px;right:0;border-radius:10px;padding:12px;transform:rotate(3deg);font-size:8px}.ticket-label{font-size:7px}.ticket-heading{font-size:11px;margin:5px 0 7px}.ticket-line{padding:3px 0}.ticket-total{font-size:9px;padding-top:7px;margin-top:6px}.ticket-total b{font-size:12px}.ticket-status{font-size:7px;margin-top:8px;padding:4px 2px;gap:4px}.ticket-status .icon{width:9px;height:9px}.preview-help{font-size:8px;gap:4px;margin-top:22px;width:calc(100% - 145px)}.preview-help .icon{width:11px;height:11px}.hero-bottom{padding-top:19px;align-items:flex-start;font-size:9px;letter-spacing:.03em;margin-top:20px}.hero-bottom p{font-size:10px;gap:5px;max-width:190px;text-align:right;justify-content:flex-end}.hero-bottom .icon{width:13px;height:13px}.menu-grid{gap:5px}.menu-product{font-size:8px;padding:6px 4px 8px}.product-art{height:57px;margin-bottom:7px}.product-art .icon{width:34px;height:34px}.menu-product b{font-size:8px}.sample-order-note{font-size:8px;margin-top:10px;padding:9px}.sample-order-note .icon{width:15px;height:15px}.payment-summary{padding:9px;font-size:9px}.payment-summary strong{font-size:18px}.pay-method{min-height:74px;font-size:10px;gap:6px}.pay-method .icon{width:26px;height:26px}.payment-example-note{font-size:8px;margin-top:12px;gap:5px}.workflow{padding-top:15px;padding-bottom:40px}.workflow-grid{grid-template-columns:repeat(2,1fr);gap:24px 0}.workflow-item{flex-direction:row;align-items:center;padding:0 0 0 24px;gap:11px}.workflow-item:first-child,.workflow-item:nth-child(3){padding-left:0}.workflow-item:nth-child(2){border:0}.workflow-icon{width:39px;height:39px;border-radius:11px}.workflow-icon .icon{width:20px;height:20px}.workflow-item small{font-size:8px;margin-bottom:3px}.workflow-item strong{font-size:13px}.section{padding:60px 0}.section-heading{flex-direction:column;gap:20px;margin-bottom:30px}.section-heading .eyebrow{font-size:10px;margin-bottom:16px}h2{font-size:31px;letter-spacing:-.05em}.section-intro{font-size:14px;max-width:400px}.feature-grid{grid-template-columns:1fr;gap:16px}.feature-main{min-height:425px;padding:29px 26px 0}.feature-number{font-size:10px;margin-bottom:14px}.feature-main h3{font-size:25px}.feature-main p{font-size:13px;max-width:340px}.table-board{width:90%;margin:30px -2px -49px auto;max-width:350px;padding:18px 20px 35px}.board-grid{gap:10px}.board-callout{right:-20px;bottom:80px;font-size:10px}.feature-stack{gap:16px}.feature-small{padding:29px 26px;display:grid;grid-template-columns:1fr 70px;gap:20px;min-height:190px}.feature-small h3{font-size:22px}.feature-art{display:flex}.feature-small p{font-size:13px}.feature-footnote{flex-direction:column;font-size:10px;gap:12px;margin-top:20px}.feature-footnote .text-link{font-size:11px}.adapt-grid{grid-template-columns:1fr;gap:36px}.adapt-copy .eyebrow{font-size:10px;margin-bottom:16px}.adapt-copy>p{max-width:420px;margin-top:18px}.adapt-list{margin-top:23px}.adapt-list li{font-size:13px;margin-top:12px}.adapt-art{max-width:480px;width:100%;margin-inline:auto;padding:32px 30px 52px;min-height:290px;border-radius:24px}.wide-device{max-width:330px}.tiny-tiles i{height:43px}.portrait-device{width:117px;height:193px;right:20px;bottom:15px}.portrait-tiles i{height:33px}.orientation-tag{font-size:9px;margin-top:16px}.start-grid{grid-template-columns:1fr;gap:18px}.start .section-intro{font-size:14px;max-width:390px}.launch-card{padding:28px}.launch-heading img{width:46px;height:46px}.launch-heading{margin-bottom:18px;gap:13px}.launch-card>p{font-size:13px;max-width:100%;margin-bottom:23px}.launch-card .button{font-size:14px;min-height:50px}.launch-foot{font-size:10px}.desktop-card{padding:28px}.desktop-top{flex-direction:row;align-items:center;margin-bottom:26px;gap:15px}.desktop-top h3{font-size:17px}.download-link{font-size:10px}.step-copy strong{font-size:12px}.step-copy p{font-size:11px}.setup-hint{font-size:10px;gap:13px;margin-top:20px}.setup-hint a{font-size:11px}.contact{padding:54px 0}.contact-inner{flex-direction:column;align-items:flex-start;gap:28px}.contact h2{font-size:30px}.contact p{font-size:13px;line-height:1.85;max-width:360px;margin-top:13px}.contact .eyebrow{font-size:10px;margin-bottom:15px}.contact-actions{width:100%;flex-direction:row;align-items:center;gap:23px;flex-wrap:wrap}.contact-actions .button{font-size:13px;min-height:48px;padding:12px 19px}.contact-phone{flex-direction:column;align-items:flex-start;gap:2px}.contact-phone small{font-size:9px}.contact-phone strong{font-size:20px}.site-footer{padding-top:34px}.footer-top{flex-direction:column;gap:19px;padding-bottom:22px}.footer-links{gap:18px;font-size:11px;padding:0}.footer-brand>p{font-size:10px}.company{font-size:10px}.company strong{font-size:11px}.footer-bottom{font-size:8px;margin-top:20px;padding-top:18px;gap:15px}.back-top{font-size:9px}.toast{bottom:20px;font-size:12px;padding:12px 18px}}
+    @media(max-width:380px){.wrap{width:calc(100% - 32px)}.brand{font-size:20px;gap:7px}.header-actions{gap:9px}.header-inner{gap:10px}h1{font-size:35px}.hero-description{font-size:13px}.hero-ctas{gap:16px}.hero-ctas .button{padding:12px 15px;font-size:12px}.hero-ctas .text-link{font-size:11px}.hero-note{font-size:9px;gap:7px}.pos-body{grid-template-columns:46px minmax(0,1fr);min-height:245px}.pos-content{padding:12px 8px}.pos-tab{font-size:7px}.table-tile{min-height:73px;font-size:7px}.pos-heading{font-size:10px}.pos-bottom>span{font-size:7px}.preview-next{font-size:7px;padding:5px 6px}.hero-bottom p{max-width:150px;font-size:9px}.workflow-item{padding-left:15px;gap:9px}.workflow-item strong{font-size:12px}.workflow-icon{width:34px;height:34px}.feature-main,.feature-small{padding-left:23px;padding-right:23px}.feature-small{grid-template-columns:1fr 58px;gap:14px}.feature-art{width:58px;height:58px;border-radius:15px}.feature-small h3{font-size:20px}.feature-art .icon{width:32px;height:32px}.desktop-card,.launch-card{padding:24px}.desktop-top{gap:10px}.desktop-top h3{font-size:16px}.download-link{font-size:9px}.tiny-content{padding:10px}.tiny-tiles i{height:35px}.portrait-device{right:15px}.contact-actions{gap:18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal-pending{opacity:1;transform:none}.button:hover,.button:active{transform:none}}
+    html[lang="ja"] body{word-break:normal;line-break:strict;font-family:SUIT,'Yu Gothic','Hiragino Kaku Gothic ProN',Meiryo,sans-serif}
+    html[lang="ja"] h1{font-size:clamp(35px,3.5vw,50px)}
+    @media(min-width:701px) and (max-width:960px){html[lang="ja"] h1{font-size:51px}}
+    @media(max-width:700px){html[lang="ja"] h1{font-size:clamp(28px,7.4vw,43px)}html[lang="ja"] .hero-description{font-size:13px}}
+    @media print{.site-header,.hero-art,.start,.toast,.back-top,.contact-actions{display:none!important}.hero,.section,.contact{padding:24px 0}.wrap{width:100%}.reveal-pending{opacity:1;transform:none}body{color:#000;background:#fff}.feature-main,.feature-small{break-inside:avoid}.hero-grid,.adapt-grid{display:block}.adapt-art{display:none}a[href^="http"]::after{content:' (' attr(href) ')';font-size:9px;word-break:break-all}}
+    /* App navigation stays relative to this deployment. */
+    .app-switch{position:relative;flex:none}
+    .app-switch summary{cursor:pointer;list-style:none;display:flex;min-height:44px;border-radius:8px}
+    .app-switch summary::-webkit-details-marker{display:none}
+    .app-switch .switch-arrow{width:16px;height:16px;margin-left:1px;transition:transform .2s}
+    .app-switch[open] .switch-arrow{transform:rotate(180deg)}
+    .app-switch nav{position:absolute;top:calc(100% + 10px);left:0;z-index:2;width:min(254px,calc(100vw - 40px));background:#fff;border:1px solid var(--line);border-radius:18px;padding:7px;box-shadow:0 16px 44px #182d3524}
+    .app-switch nav a{display:flex;align-items:center;gap:11px;font-size:15px;line-height:1.4;font-weight:600;min-height:48px;padding:10px;border-radius:11px}
+    .app-switch nav a:hover,.app-switch nav a:focus-visible{background:#f1f5f6}
+    .app-switch nav img{border-radius:6px}
+    .app-switch nav a[aria-current]{background:#fff6cf}
+    .app-switch nav .icon{margin-left:auto;width:19px;height:19px}
+    .app-switch nav .all-apps{border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:6px;font-size:14px}
+    .all-apps span{margin-left:3px}
+    @media(max-width:380px){.app-switch .switch-arrow{width:14px}.header-inner{gap:6px}.header-actions{gap:7px}}
+    @media(max-width:340px){.app-switch summary{font-size:17px;gap:4px}.app-switch summary img{width:25px;height:25px}.app-switch summary small{letter-spacing:0;margin-left:0}.language select{max-width:67px}.header-actions{gap:4px}}
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip">본문으로 바로가기</a>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="10" rx="2"/><path d="M5 20v-4m14 4v-4M9 3h6M9 19h6"/></symbol>
+    <symbol id="i-order" viewBox="0 0 24 24"><path d="M7 3h10l3 3v15l-4-2-4 2-4-2-4 2V6l3-3Z"/><path d="M8 8h8M8 12h8M8 16h4"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M6 17H3V8h18v9h-3"/><path d="M7 14h10v7H7zM16 11h2"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9 3-.6 2.2L6.5 6.3l-2.2-.6-2 3.5L4 10.9v2.2l-1.7 1.7 2 3.5 2.2-.6 1.9 1.1L9 21h6l.6-2.2 1.9-1.1 2.2.6 2-3.5-1.7-1.7v-2.2l1.7-1.7-2-3.5-2.2.6-1.9-1.1L15 3Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8M12 16v5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+    <symbol id="i-mouse" viewBox="0 0 24 24"><path d="M6 3v17l5-5 4 6 3-2-4-6 7-1L6 3Z"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><rect x="7" y="5" width="10" height="14" rx="2"/><path d="M3 12a9 9 0 0 1 3-6M3 6v5h4M21 12a9 9 0 0 1-3 6m3 0v-5h-4"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 48 48"><ellipse cx="21" cy="39" rx="17" ry="3"/><path d="M8 16h27l-3 15c-1 6-20 6-21 0L8 16Z"/><path d="M35 19h5c8 0 5 12-7 12M17 6c-4 3 4 3 0 6M25 4c-4 3 4 4 0 7"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 48 48"><path d="m6 21 28-9 8 9v17H6V21Zm0 0h36M6 29h36"/><path d="M27 14V9"/><path d="M23 7c0-6 8-6 8 0s-8 6-8 0Z"/><ellipse cx="24" cy="41" rx="20" ry="2"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9h.01M18 15h.01"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="m11 4-5 4H3v8h3l5 4V4Zm4 4a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+  </defs></svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <details class="app-switch">
+        <summary class="brand" data-i18n-aria="switchApp" aria-label="K1POS · 앱 전환"><img src="./image/icon/k1pos.png" width="36" height="36" alt=""><span>K1POS</span><svg class="icon switch-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <nav aria-label="앱 선택" data-i18n-aria="chooseApp">
+          <a href="#top" aria-current="page"><img src="./image/icon/k1pos.png" width="28" height="28" alt="">K1POS<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a>
+          <a data-site-link href="../k1pos_order/index.html"><img src="../k1pos_order/image/icon/k1order.png" width="28" height="28" alt="">K1POS ORDER</a>
+          <a class="all-apps" data-site-link href="../index.html"><span data-i18n="allApps">전체 앱 보기</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </nav>
+      </details>
+      <nav class="header-nav" id="main-navigation" aria-label="주요 메뉴" data-i18n-aria="navigation">
+        <a href="#features" data-i18n="navFeatures">주요 기능</a>
+        <a href="#experience" data-i18n="navExperience">사용 환경</a>
+        <a href="#start" data-i18n="navStart">시작하기</a>
+        <a href="#contact" data-i18n="navContact">도입 문의</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-globe"/></svg><label class="sr-only" for="site-language" data-i18n="language">언어</label><select id="site-language"><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option></select></div>
+        <a class="button button-dark header-cta launch-link" href="#start"><span data-i18n="openApp">K1POS 실행</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="메뉴 열기" data-i18n-aria="openMenu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">K1POS · YOUR STORE, CONNECTED</p>
+            <h1 id="hero-heading"><span class="hero-title-line" data-i18n="heroTitle1">매장은 바쁘게.</span><span class="hero-title-line" data-i18n="heroTitle2">운영은 가볍게.</span></h1>
+            <p class="hero-description" data-i18n="heroDescription">주문, 결제, 주방 출력까지.<br>사장님의 하루를 하나의 흐름으로 연결합니다.</p>
+            <div class="hero-ctas">
+              <a class="button button-yellow launch-link" href="#start"><span data-i18n="startApp">K1POS 시작하기</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+              <a class="text-link" href="#features"><span data-i18n="explore">어떤 점이 달라질까요?</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="hero-note"><span data-i18n="heroNote1">ZayApp에서 실행</span><span data-i18n="heroNote2">가로 · 세로 화면</span><span>KO / EN / JA</span></div>
+          </div>
+          <div class="hero-art" id="preview">
+            <p class="art-caption">A BETTER DAY AT YOUR STORE</p>
+            <div class="device" role="group" aria-label="K1POS 화면 구성 예시. 테이블, 주문, 결제 탭을 선택해 보세요." data-i18n-aria="previewLabel">
+              <div class="device-screen">
+                <div class="pos-topbar"><b class="pos-wordmark">K1POS</b><div class="pos-topbar-right"><span data-i18n="previewStore">오늘의 매장</span><span class="pos-example" data-i18n="sample">화면 예시</span></div></div>
+                <div class="pos-body">
+                  <div class="pos-nav" role="tablist" aria-label="화면 예시" aria-orientation="vertical" data-i18n-aria="sample">
+                    <button class="pos-tab" id="tab-tables" type="button" role="tab" aria-selected="true" aria-controls="panel-tables" data-preview="tables"><svg class="icon" aria-hidden="true"><use href="#i-table"/></svg><span data-i18n="tables">테이블</span></button>
+                    <button class="pos-tab" id="tab-orders" type="button" role="tab" aria-selected="false" aria-controls="panel-orders" data-preview="orders" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-order"/></svg><span data-i18n="orders">주문</span></button>
+                    <button class="pos-tab" id="tab-payment" type="button" role="tab" aria-selected="false" aria-controls="panel-payment" data-preview="payment" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span data-i18n="payment">결제</span></button>
+                    <div class="pos-settings" aria-hidden="true"><svg class="icon icon-sm"><use href="#i-settings"/></svg></div>
+                  </div>
+                  <div class="pos-content">
+                    <section class="preview-panel" id="panel-tables" role="tabpanel" aria-labelledby="tab-tables" tabindex="0">
+                      <div class="pos-heading"><span data-i18n="tableStatus">테이블 현황</span><span class="pos-pill" data-i18n="floor">1층 · 홀</span></div>
+                      <div class="table-grid">
+                        <button class="table-tile" type="button" data-table="1" aria-pressed="false"><b>No.1</b><span class="table-seats" aria-hidden="true"><span></span></span><span data-i18n="empty">빈 테이블</span></button>
+                        <button class="table-tile occupied" type="button" data-table="2" aria-pressed="false"><b>No.2</b><span class="table-seats" aria-hidden="true"><span></span></span><span>₩9,000</span></button>
+                        <button class="table-tile occupied" type="button" data-table="3" aria-pressed="true"><b>No.3</b><span class="table-seats" aria-hidden="true"><span></span></span><span>₩20,500</span></button>
+                        <button class="table-tile" type="button" data-table="4" aria-pressed="false"><b>No.4</b><span class="table-seats" aria-hidden="true"><span></span></span><span data-i18n="empty">빈 테이블</span></button>
+                        <button class="table-tile occupied" type="button" data-table="5" aria-pressed="false"><b>No.5</b><span class="table-seats" aria-hidden="true"><span></span></span><span>₩10,000</span></button>
+                        <button class="table-tile" type="button" data-table="6" aria-pressed="false"><b>No.6</b><span class="table-seats" aria-hidden="true"><span></span></span><span data-i18n="empty">빈 테이블</span></button>
+                      </div>
+                      <div class="pos-bottom"><span data-i18n="chooseTable">테이블을 선택해 보세요</span><button class="preview-next" type="button" data-switch="orders"><span data-i18n="viewOrder">주문 화면</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+                    </section>
+                    <section class="preview-panel" id="panel-orders" role="tabpanel" aria-labelledby="tab-orders" tabindex="0" hidden>
+                      <div class="pos-heading"><span data-i18n="menuOrder">메뉴 주문</span><span class="pos-pill selected-table">No.3</span></div>
+                      <div class="menu-grid">
+                        <div class="menu-product"><div class="product-art"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg></div><span data-i18n="americano">아메리카노</span><b>₩4,500</b></div>
+                        <div class="menu-product"><div class="product-art"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg></div><span data-i18n="latte">카페라떼</span><b>₩5,000</b></div>
+                        <div class="menu-product"><div class="product-art"><svg class="icon" aria-hidden="true"><use href="#i-cake"/></svg></div><span data-i18n="cake">딸기케이크</span><b>₩6,500</b></div>
+                      </div>
+                      <div class="sample-order-note"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-order"/></svg><span data-i18n="tableOrderNote">선택한 테이블의 주문을 이어서 확인해요.</span></div>
+                      <div class="pos-bottom"><span data-i18n="sampleData">샘플 메뉴 · 샘플 주문</span><button class="preview-next" type="button" data-switch="payment"><span data-i18n="viewPayment">결제 화면</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+                    </section>
+                    <section class="preview-panel" id="panel-payment" role="tabpanel" aria-labelledby="tab-payment" tabindex="0" hidden>
+                      <div class="pos-heading"><span data-i18n="orderPayment">주문 결제</span><span class="pos-pill selected-table">No.3</span></div>
+                      <div class="payment-summary"><span data-i18n="paymentAmount">결제 금액</span><strong id="preview-payment-total">₩20,500</strong></div>
+                      <div class="pay-methods"><div class="pay-method"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span data-i18n="cardPayment">카드 결제</span></div><div class="pay-method"><svg class="icon" aria-hidden="true"><use href="#i-cash"/></svg><span data-i18n="cashPayment">현금 결제</span></div></div>
+                      <p class="payment-example-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span data-i18n="notRealPayment">소개용 예시이며 실제 결제는 진행되지 않습니다.</span></p>
+                    </section>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-ticket" aria-live="polite" aria-atomic="true">
+              <div class="ticket-label"><span>ORDER SHEET</span><svg class="icon" aria-hidden="true" style="width:13px;height:13px"><use href="#i-order"/></svg></div>
+              <div class="ticket-heading"><span data-i18n="orderSheet">주문서</span><span id="ticket-table">No.3</span></div>
+              <div id="ticket-lines"><div class="ticket-line"><span><span data-i18n="americano">아메리카노</span> ×2</span><span>9,000</span></div><div class="ticket-line"><span><span data-i18n="latte">카페라떼</span> ×1</span><span>5,000</span></div><div class="ticket-line"><span><span data-i18n="cake">딸기케이크</span> ×1</span><span>6,500</span></div></div>
+              <div class="ticket-total"><span data-i18n="total">합계</span><b id="ticket-total">₩20,500</b></div>
+              <div class="ticket-status"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="tableLinked">테이블별로 이어지는 주문</span></div>
+            </div>
+            <p class="preview-help"><svg class="icon" aria-hidden="true"><use href="#i-mouse"/></svg><span data-i18n="tryPreview">테이블과 메뉴 탭을 눌러보세요.</span></p>
+          </div>
+        </div>
+        <div class="hero-bottom"><span>DESIGNED FOR YOUR EVERYDAY</span><p><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="heroBottom">익숙한 업무를, 더 자연스럽게.</span></p></div>
+      </div>
+    </section>
+
+    <section class="workflow" aria-label="K1POS 업무 흐름" data-i18n-aria="workflowLabel">
+      <div class="wrap workflow-grid">
+        <div class="workflow-item"><div class="workflow-icon"><svg class="icon" aria-hidden="true"><use href="#i-table"/></svg></div><div><small>01 · TABLE</small><strong data-i18n="flowTable">테이블 선택</strong></div></div>
+        <div class="workflow-item"><div class="workflow-icon"><svg class="icon" aria-hidden="true"><use href="#i-order"/></svg></div><div><small>02 · ORDER</small><strong data-i18n="flowOrder">메뉴 주문</strong></div></div>
+        <div class="workflow-item"><div class="workflow-icon"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg></div><div><small>03 · PAYMENT</small><strong data-i18n="flowPayment">주문 결제</strong></div></div>
+        <div class="workflow-item"><div class="workflow-icon"><svg class="icon" aria-hidden="true"><use href="#i-print"/></svg></div><div><small>04 · PRINT</small><strong data-i18n="flowPrint">영수증 · 주방 출력</strong></div></div>
+      </div>
+    </section>
+
+    <section class="section features" id="features" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-heading" data-reveal><div><p class="eyebrow">LESS WORK, MORE FLOW</p><h2 id="features-heading" data-i18n="featuresTitle">따로 하던 일들을,<br>하나의 흐름으로.</h2></div><p class="section-intro" data-i18n="featuresIntro">테이블마다 다른 주문도, 바쁘게 이어지는 결제도.<br>필요한 정보를 제자리에서 확인하고<br>다음 업무로 자연스럽게 넘어가세요.</p></div>
+        <div class="feature-grid">
+          <article class="feature-main" data-reveal>
+            <span class="feature-number">01 / TABLE &amp; ORDER</span><h3 data-i18n="feature1Title">주문은 테이블별로.<br>확인은 한눈에.</h3><p data-i18n="feature1Body">선택한 테이블의 메뉴와 수량을 이어서 확인하세요. 테이블을 오가며 주문을 추가해도 각각의 기록을 구분해 관리합니다.</p>
+            <div class="table-board" aria-hidden="true"><div class="board-head"><span data-i18n="tableStatus">테이블 현황</span><span data-i18n="sample">화면 예시</span></div><div class="board-grid"><div class="board-table"><b>No.1</b><small data-i18n="empty">빈 테이블</small></div><div class="board-table pale dot"><b>No.2</b><small>₩9,000</small></div><div class="board-table active dot"><b>No.3</b><small>₩20,500</small></div><div class="board-table"><b>No.4</b><small data-i18n="empty">빈 테이블</small></div><div class="board-table pale dot"><b>No.5</b><small>₩10,000</small></div><div class="board-table"><b>No.6</b><small data-i18n="empty">빈 테이블</small></div></div><div class="board-callout"><svg class="icon"><use href="#i-check"/></svg><span data-i18n="tableSaved">No.3의 주문을 이어서 확인</span></div></div>
+          </article>
+          <div class="feature-stack">
+            <article class="feature-small" data-reveal><div><span class="feature-number">02 / MENU &amp; SERVICE</span><h3 data-i18n="feature2Title">매장 주문도, 포장 주문도.</h3><p data-i18n="feature2Body">상품을 선택하고 수량을 조절하세요. 매장, 포장, 배달의 주문 유형에 맞춰 같은 화면에서 업무를 이어갑니다.</p></div><div class="feature-art" aria-hidden="true"><svg class="icon"><use href="#i-order"/></svg></div></article>
+            <article class="feature-small dark" data-reveal><div><span class="feature-number">03 / PAYMENT &amp; PRINT</span><h3 data-i18n="feature3Title">결제 다음은, 바로 출력.</h3><p data-i18n="feature3Body">주문 금액을 확인하고 결제하세요. 설정한 프린터로 고객 영수증과 주방 주문서를 이어서 출력합니다.</p></div><div class="feature-art" aria-hidden="true"><svg class="icon"><use href="#i-print"/></svg></div></article>
+          </div>
+        </div>
+        <div class="feature-footnote"><p data-i18n="hardwareNote">카드 결제와 프린터 출력은 연결 장치, 에이전트 및 매장 설정에 따라 지원 범위가 달라집니다.</p><a class="text-link" href="https://www.kmenu.co.kr/kmenu/introduce" target="_blank" rel="noopener noreferrer"><span data-i18n="officialService">케이원포스 전체 서비스</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="wrap adapt-grid">
+        <div class="adapt-copy" data-reveal><p class="eyebrow">FITS THE WAY YOU WORK</p><h2 id="experience-heading" data-i18n="experienceTitle">화면이 달라져도,<br>익숙한 매장 그대로.</h2><p data-i18n="experienceBody">카운터의 넓은 화면부터 세로 화면까지. 사용 환경에 맞게 배치를 바꾸고, 나에게 편한 언어와 소리로 설정하세요.</p><ul class="adapt-list"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="experience1">화면 크기와 방향에 맞춰 바뀌는 레이아웃</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="experience2">한국어 · English · 日本語 언어 선택</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="experience3">버튼 피드백과 사운드 볼륨 설정</span></li></ul></div>
+        <div class="adapt-art" data-reveal role="img" aria-label="같은 테이블을 가로 화면과 세로 화면에 배치한 구성 예시" data-i18n-aria="orientationLabel">
+          <div class="wide-device" aria-hidden="true"><div class="tiny-header"><b>K1POS</b><span data-i18n="tableStatus">테이블 현황</span></div><div class="tiny-body"><div class="tiny-sidebar"><svg class="icon"><use href="#i-table"/></svg><svg class="icon"><use href="#i-order"/></svg><svg class="icon"><use href="#i-card"/></svg></div><div class="tiny-content"><span></span><div class="tiny-tiles"><i>No.1</i><i>No.2</i><i>No.3</i><i>No.4</i><i>No.5</i><i>No.6</i></div></div></div></div>
+          <div class="portrait-device" aria-hidden="true"><div class="portrait-camera"></div><div class="portrait-brand">K1POS <span></span></div><div class="portrait-tiles"><i>No.1</i><i>No.2</i><i>No.3</i><i>No.4</i><i>No.5</i><i>No.6</i></div><div class="portrait-bottom"><svg class="icon"><use href="#i-table"/></svg><svg class="icon"><use href="#i-order"/></svg><svg class="icon"><use href="#i-settings"/></svg></div></div>
+          <p class="orientation-tag" aria-hidden="true"><svg class="icon"><use href="#i-rotate"/></svg><span data-i18n="orientationCaption">가로 · 세로 레이아웃 구성 예시</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section start" id="start" aria-labelledby="start-heading">
+      <div class="wrap">
+        <div class="section-heading" data-reveal><div><p class="eyebrow">READY WHEN YOU ARE</p><h2 id="start-heading" data-i18n="startTitle">오늘의 매장,<br>K1POS로 열어보세요.</h2></div><p class="section-intro" data-i18n="startIntro">ZayApp에서 이 앱사이트를 열면 준비 완료.<br>사용 중인 매장 계정으로 로그인해<br>메뉴와 테이블을 불러오세요.</p></div>
+        <div class="start-grid">
+          <div class="launch-card" data-reveal><div class="launch-heading"><img src="./image/icon/k1pos.png" width="52" height="52" alt="" loading="lazy"><div><h3>K1POS</h3><span>STORE OPERATIONS · ZAYAPP</span></div></div><p data-i18n="launchBody">브라우저에서 ZayApp을 열고 K1POS를 시작하세요. 매장 계정으로 로그인하면 메뉴와 테이블을 불러올 수 있어요.</p><a class="button button-yellow launch-link" href="#site-address"><span data-i18n="openWeb">웹에서 K1POS 열기</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a><div class="launch-foot"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span data-i18n="launchNote">새 창에서 ZayApp을 실행합니다.</span></div></div>
+          <div class="desktop-card" data-reveal>
+            <div class="desktop-top"><h3 data-i18n="desktopTitle">PC에서 시작하려면</h3><a class="download-link" href="https://github.com/BonexGoo/zayapp/releases/latest" target="_blank" rel="noopener noreferrer"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="download">ZayApp 다운로드</span></a></div>
+            <ol class="start-steps">
+              <li><span class="step-number">1</span><div class="step-copy"><strong data-i18n="step1Title">ZayApp을 설치하고 실행하세요.</strong><p data-i18n="step1Body">다운로드 페이지에서 배포 파일을 받을 수 있어요.</p></div></li>
+              <li><span class="step-number">2</span><div class="step-copy"><strong data-i18n="step2Title">이 앱사이트 주소를 붙여 넣으세요.</strong><div class="address-row"><label class="sr-only" for="site-address" data-i18n="siteAddress">앱사이트 주소</label><input id="site-address" type="text" readonly placeholder="배포한 앱사이트 주소" data-i18n-placeholder="addressPlaceholder" spellcheck="false" autocomplete="off"><button class="copy-button" id="copy-address" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="copy">복사</span></button></div></div></li>
+              <li><span class="step-number">3</span><div class="step-copy"><strong data-i18n="step3Title">K1POS를 선택하고 로그인하세요.</strong><p data-i18n="step3Body">매장에 등록된 메뉴와 테이블로 업무를 시작해요.</p></div></li>
+            </ol>
+          </div>
+        </div>
+        <div class="setup-hint"><p id="deployment-note" data-i18n="setupNote">카드 단말기와 프린터를 연결하려면 해당 장치를 지원하는 ZayApp 실행 환경과 에이전트 설정이 필요합니다.</p><a class="text-link" href="https://www.kmenu.co.kr/kmenu/guide" target="_blank" rel="noopener noreferrer"><span data-i18n="guide">케이원포스 이용 가이드</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading"><div class="wrap contact-inner"><div data-reveal><p class="eyebrow">LET’S TALK ABOUT YOUR STORE</p><h2 id="contact-heading" data-i18n="contactTitle">우리 매장에도 잘 맞을까요?</h2><p data-i18n="contactBody">매장 환경에 맞는 구성과 도입 방법.<br>케이원포스 공식 상담에서 함께 확인하세요.</p></div><div class="contact-actions" data-reveal><a class="button button-dark" href="https://www.kmenu.co.kr/kmenu/request" target="_blank" rel="noopener noreferrer"><span data-i18n="contactButton">도입 문의하기</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"/></svg></a><a class="contact-phone" href="tel:1577-6737"><small data-i18n="phoneLabel">가입 · 도입 문의</small><strong>1577-6737</strong></a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-top"><div class="footer-brand"><a class="brand" href="#top" aria-label="K1POS"><img src="./image/icon/k1pos.png" width="30" height="30" alt="" loading="lazy"><span>K1POS</span></a><p data-i18n="footerTag">매장은 바쁘게. 운영은 가볍게.</p></div><nav class="footer-links" aria-label="공식 사이트 링크" data-i18n-aria="footerNavigation"><a data-site-link href="../index.html" data-i18n="allApps">전체 앱 보기</a><a href="https://www.kmenu.co.kr/" target="_blank" rel="noopener noreferrer" data-i18n="officialHome">케이원포스 공식 사이트</a><a href="https://www.kmenu.co.kr/kmenu/support" target="_blank" rel="noopener noreferrer" data-i18n="support">고객 지원</a><a href="https://www.kmenu.co.kr/kmenu/policy" target="_blank" rel="noopener noreferrer" data-i18n="privacy">개인정보처리방침</a></nav></div>
+    <address class="company"><strong data-i18n="companyName">주식회사 스마트리더</strong><div><span data-i18n="representative">대표자 : 강현봉</span><span data-i18n="businessNumber">사업자등록번호 : 131-86-65941</span></div><span data-i18n="companyAddress">인천시 남동구 선수촌공원로 1, 테크노밸리 D동 401호</span></address>
+    <div class="footer-bottom"><p>© <span id="copyright-year">2026</span> SMARTLEADER. ALL RIGHTS RESERVED.</p><a class="back-top" href="#top"><span data-i18n="backTop">맨 위로</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </div></footer>
+  <div class="toast" id="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p style="padding:20px;text-align:center;background:#fff0b1;color:#182d35">앱 실행 주소 연결, 언어 변경 및 화면 예시는 JavaScript를 켜면 사용할 수 있습니다. ZayApp에 현재 사이트 주소를 직접 입력해 K1POS를 열 수 있습니다.</p></noscript>
+
+  <script>
+  (() => {
+    'use strict';
+    // This page is portable: the app site is always the directory hosting this index.html.
+    // UI illustrations use sample orders only. They never call payment or store APIs.
+    const LANG_KEY = 'zayapp-site-language';
+    const supportedLanguages = ['ko', 'en', 'ja'];
+    const ko = {};
+    document.querySelectorAll('[data-i18n]').forEach(el => { ko[el.dataset.i18n] = el.innerHTML; });
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => { ko[el.dataset.i18nAria] = el.getAttribute('aria-label'); });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => { ko[el.dataset.i18nPlaceholder] = el.getAttribute('placeholder'); });
+    Object.assign(ko, {
+      title: 'K1POS — 매장은 바쁘게, 운영은 가볍게',
+      description: '테이블 주문부터 결제, 주방 출력까지. 매장 운영을 하나의 흐름으로 연결하는 K1POS를 ZayApp에서 만나보세요.',
+      copySuccess: '앱사이트 주소를 복사했습니다. ZayApp 주소창에 붙여 넣으세요.',
+      copyFallback: '주소를 선택했습니다. 직접 복사해 ZayApp에 붙여 넣으세요.',
+      localFile: '웹 서버에 올린 뒤 해당 주소로 접속하면 앱 실행과 주소 복사가 연결됩니다.',
+      privateHost: '로컬·내부망 주소는 같은 기기 또는 네트워크에서 사용하세요. 웹 실행은 해당 주소에 접근할 수 있어야 합니다.',
+      noOrder: '주문 내역 없음', closeMenu: '메뉴 닫기'
+    });
+    const translations = {
+      ko,
+      en: {
+        skip:'Skip to content',navigation:'Main navigation',navFeatures:'Features',navExperience:'Experience',navStart:'Get started',navContact:'Contact',language:'Language',openApp:'Open K1POS',openMenu:'Open menu',closeMenu:'Close menu',
+        heroTitle1:'Busy store.',heroTitle2:'Simpler days.',heroDescription:'From orders and payments to kitchen printing.<br>Keep your store’s day moving in one connected flow.',startApp:'Get started with K1POS',explore:'Explore the difference',heroNote1:'Runs in ZayApp',heroNote2:'Landscape & portrait',
+        previewLabel:'Illustrative K1POS interface. Choose the Tables, Orders or Payment tab.',previewStore:'Your store',sample:'UI example',tables:'Tables',orders:'Orders',payment:'Payment',tableStatus:'Table overview',floor:'Main floor',empty:'Available',chooseTable:'Try selecting a table',viewOrder:'View orders',menuOrder:'Menu & orders',americano:'Americano',latte:'Caffè latte',cake:'Strawberry cake',tableOrderNote:'Keep track of the selected table’s order.',sampleData:'Sample menu · Sample orders',viewPayment:'View payment',orderPayment:'Order payment',paymentAmount:'Amount due',cardPayment:'Card',cashPayment:'Cash',notRealPayment:'Illustration only. No real payment is processed.',orderSheet:'Order sheet',total:'Total',tableLinked:'Orders stay with their table',tryPreview:'Try the tables and menu tabs.',heroBottom:'Familiar work. A more natural flow.',workflowLabel:'K1POS workflow',flowTable:'Choose a table',flowOrder:'Take an order',flowPayment:'Take payment',flowPrint:'Receipt & kitchen print',
+        featuresTitle:'Separate tasks.<br>One connected flow.',featuresIntro:'Different orders at every table. Payments in between.<br>Find what you need, right where it belongs,<br>and move naturally to the next task.',feature1Title:'Every table’s order.<br>Clearly in view.',feature1Body:'Return to the items and quantities for the table you selected. Add orders as you move between tables, with each table’s record kept separate.',tableSaved:'Back to the order for No.3',feature2Title:'Dine in. Take out. Deliver.',feature2Body:'Choose products and adjust quantities. Continue your workflow for dine-in, takeaway and delivery orders in one interface.',feature3Title:'Payment made. Print next.',feature3Body:'Check the order total and complete payment. Send the customer receipt and kitchen order to the configured printer.',hardwareNote:'Card payment and printing support depend on your connected devices, agent and store settings.',officialService:'Explore the K1POS service range',
+        experienceTitle:'A different screen.<br>The same familiar store.',experienceBody:'From a wide counter display to a portrait screen. Adapt the layout, choose your language and set the sound to suit the way you work.',experience1:'Layouts that adapt to screen size and orientation',experience2:'Choose Korean, English or Japanese',experience3:'Button feedback and adjustable sound volume',orientationLabel:'Illustrative table layouts on landscape and portrait screens',orientationCaption:'Landscape & portrait layout examples',
+        startTitle:'Open your store’s day<br>with K1POS.',startIntro:'Open this app site in ZayApp.<br>Sign in with your store account<br>to load your menu and tables.',launchBody:'Open K1POS in your browser with ZayApp. Sign in with your store account to load your menu and tables.',openWeb:'Open K1POS on the web',launchNote:'Opens ZayApp in a new window.',desktopTitle:'Getting started on PC',download:'Download ZayApp',step1Title:'Install and launch ZayApp.',step1Body:'Get the release files from the download page.',step2Title:'Paste this app site address.',siteAddress:'App site address',addressPlaceholder:'Your hosted app site address',copy:'Copy',step3Title:'Select K1POS and sign in.',step3Body:'Start with the menu and tables registered to your store.',setupNote:'Card readers and printers require a compatible ZayApp environment and the appropriate device agent settings.',guide:'K1POS usage guide',
+        contactTitle:'A good fit for your store?',contactBody:'Find the right setup for your store.<br>Talk to the official K1POS team about getting started.',contactButton:'Contact the team',phoneLabel:'Setup & sales enquiries',footerTag:'Busy store. Simpler days.',footerNavigation:'Official site links',officialHome:'Official K1POS website',support:'Support',privacy:'Privacy policy',companyName:'SmartLeader Co., Ltd.',representative:'Representative: 강현봉',businessNumber:'Business registration: 131-86-65941',companyAddress:'401, Techno Valley D, 1 Seonsuchongongwon-ro, Namdong-gu, Incheon, South Korea',backTop:'Back to top',
+        title:'K1POS — Busy store. Simpler days.',description:'From table orders and payments to kitchen printing. Bring your store’s workflow together with K1POS in ZayApp.',copySuccess:'App site address copied. Paste it into ZayApp’s address bar.',copyFallback:'The address is selected. Copy it and paste it into ZayApp.',localFile:'Host this page on a web server, then open its address to enable app launch and address copying.',privateHost:'Use local or private-network addresses on the same device or network. Web launch requires access to that address.',noOrder:'No items ordered'
+      },
+      ja: {
+        skip:'本文へ移動',navigation:'メインメニュー',navFeatures:'主な機能',navExperience:'利用環境',navStart:'はじめる',navContact:'導入相談',language:'言語',openApp:'K1POSを開く',openMenu:'メニューを開く',closeMenu:'メニューを閉じる',
+        heroTitle1:'お店はにぎやかに。',heroTitle2:'運営は軽やかに。',heroDescription:'注文、決済、キッチンへの印刷まで。<br>お店の一日を、ひとつの流れでつなぎます。',startApp:'K1POSをはじめる',explore:'機能を見てみる',heroNote1:'ZayAppで起動',heroNote2:'横画面・縦画面',
+        previewLabel:'K1POSの画面構成例です。テーブル、注文、決済のタブを選択できます。',previewStore:'今日のお店',sample:'画面イメージ',tables:'テーブル',orders:'注文',payment:'決済',tableStatus:'テーブル状況',floor:'1階・ホール',empty:'空きテーブル',chooseTable:'テーブルを選んでください',viewOrder:'注文画面',menuOrder:'メニュー注文',americano:'アメリカーノ',latte:'カフェラテ',cake:'いちごケーキ',tableOrderNote:'選択したテーブルの注文を確認できます。',sampleData:'サンプルメニュー・注文',viewPayment:'決済画面',orderPayment:'注文の決済',paymentAmount:'お支払い金額',cardPayment:'カード決済',cashPayment:'現金決済',notRealPayment:'紹介用の画面です。実際の決済は行われません。',orderSheet:'注文書',total:'合計',tableLinked:'テーブルごとにつながる注文',tryPreview:'テーブルやタブを押してみてください。',heroBottom:'いつもの業務を、よりスムーズに。',workflowLabel:'K1POSの業務フロー',flowTable:'テーブル選択',flowOrder:'メニュー注文',flowPayment:'注文の決済',flowPrint:'レシート・厨房印刷',
+        featuresTitle:'別々だった業務を、<br>ひとつの流れに。',featuresIntro:'テーブルごとに異なる注文も、続いていくお会計も。<br>必要な情報をその場で確認し、<br>次の業務へスムーズに進めます。',feature1Title:'注文はテーブルごと。<br>確認はひと目で。',feature1Body:'選択したテーブルのメニューと数量を続けて確認できます。テーブルを移動して注文を追加しても、それぞれの記録を分けて管理します。',tableSaved:'No.3の注文を続けて確認',feature2Title:'店内でも、テイクアウトでも。',feature2Body:'商品を選んで数量を調整。店内、テイクアウト、配達など、注文タイプに合わせて同じ画面で業務を続けられます。',feature3Title:'決済の次は、そのまま印刷。',feature3Body:'注文金額を確認して決済。設定したプリンターから、お客様用レシートと厨房注文書を続けて印刷します。',hardwareNote:'カード決済と印刷の対応範囲は、接続機器、エージェント、店舗設定によって異なります。',officialService:'K1POSのサービス全体を見る',
+        experienceTitle:'画面が変わっても、<br>いつものお店のまま。',experienceBody:'カウンターの広い画面から縦画面まで。利用環境に合わせて配置を変え、使いやすい言語と音量を選べます。',experience1:'画面の大きさと向きに合わせたレイアウト',experience2:'韓国語・English・日本語を選択',experience3:'ボタンのフィードバックと音量設定',orientationLabel:'横画面と縦画面のテーブル配置イメージ',orientationCaption:'横画面・縦画面のレイアウト例',
+        startTitle:'今日のお店を、<br>K1POSではじめましょう。',startIntro:'ZayAppでこのアプリサイトを開き、<br>お店のアカウントでログイン。<br>メニューとテーブルを読み込めます。',launchBody:'ブラウザのZayAppでK1POSを開きます。お店のアカウントでログインすると、メニューとテーブルを読み込めます。',openWeb:'WebでK1POSを開く',launchNote:'新しいウィンドウでZayAppを開きます。',desktopTitle:'PCではじめるには',download:'ZayAppをダウンロード',step1Title:'ZayAppをインストールして起動します。',step1Body:'ダウンロードページで配布ファイルを取得できます。',step2Title:'このアプリサイトのアドレスを貼り付けます。',siteAddress:'アプリサイトのアドレス',addressPlaceholder:'公開したアプリサイトのアドレス',copy:'コピー',step3Title:'K1POSを選び、ログインします。',step3Body:'お店に登録したメニューとテーブルで業務を開始します。',setupNote:'カード端末とプリンターの接続には、対応するZayApp環境とエージェントの設定が必要です。',guide:'K1POSご利用ガイド',
+        contactTitle:'うちのお店にも合いますか？',contactBody:'お店に合った構成や導入方法を、<br>K1POSの公式窓口にご相談ください。',contactButton:'導入を相談する',phoneLabel:'お申し込み・導入相談',footerTag:'お店はにぎやかに。運営は軽やかに。',footerNavigation:'公式サイトのリンク',officialHome:'K1POS公式サイト',support:'サポート',privacy:'プライバシーポリシー',companyName:'株式会社スマートリーダー',representative:'代表者：강현봉',businessNumber:'事業者登録番号：131-86-65941',companyAddress:'韓国 仁川市 南洞区 ソンスチョン公園路1 テクノバレーD棟401号',backTop:'ページ上部へ',
+        title:'K1POS — お店はにぎやかに。運営は軽やかに。',description:'テーブル注文から決済、厨房への印刷まで。K1POSとZayAppでお店の業務をひとつの流れに。',copySuccess:'アドレスをコピーしました。ZayAppのアドレス欄に貼り付けてください。',copyFallback:'アドレスを選択しました。コピーしてZayAppに貼り付けてください。',localFile:'Webサーバーに公開してそのアドレスを開くと、アプリの起動とアドレスのコピーが利用できます。',privateHost:'ローカル・内部ネットワークのアドレスは同じ端末やネットワークで利用してください。Webでの起動には、そのアドレスへのアクセスが必要です。',noOrder:'注文はありません'
+      }
+    };
+    Object.assign(translations.en, { chooseApp:'Choose an app', switchApp:'K1POS · Switch apps', allApps:'All apps' });
+    Object.assign(translations.ja, { chooseApp:'アプリを選択', switchApp:'K1POS · アプリを切り替える', allApps:'アプリ一覧' });
+    const normalizeLanguage = value => {
+      const code = String(value || '').toLowerCase().split(/[-_]/)[0];
+      return supportedLanguages.includes(code) ? code : null;
+    };
+    let savedLanguage = null;
+    try { savedLanguage = localStorage.getItem(LANG_KEY); } catch (_) {}
+    const requestedLanguage = new URLSearchParams(location.search).get('lang');
+    let language = normalizeLanguage(requestedLanguage) || normalizeLanguage(savedLanguage) || (navigator.languages || [navigator.language]).map(normalizeLanguage).find(Boolean) || 'ko';
+    const t = key => translations[language][key] ?? ko[key] ?? key;
+    const select = document.getElementById('site-language');
+    const nav = document.getElementById('main-navigation');
+    const appSwitch = document.querySelector('.app-switch');
+    appSwitch.addEventListener('toggle', () => { if (appSwitch.open) setMenu(false); });
+    appSwitch.addEventListener('focusout', event => {
+      if (event.relatedTarget && !appSwitch.contains(event.relatedTarget)) appSwitch.open = false;
+    });
+    document.addEventListener('click', event => {
+      if (!appSwitch.contains(event.target) || event.target.closest('a')) appSwitch.open = false;
+    });
+    appSwitch.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && appSwitch.open) {
+        appSwitch.open = false;
+        appSwitch.querySelector('summary').focus();
+      }
+    });
+    const menuToggle = document.querySelector('.menu-toggle');
+    const addressInput = document.getElementById('site-address');
+    const toast = document.getElementById('site-toast');
+    const isHosted = /^https?:$/.test(location.protocol);
+    const hostname = location.hostname.toLowerCase().replace(/^\[|\]$/g, '');
+    const isPrivateHost = isHosted && (hostname === 'localhost' || hostname.endsWith('.localhost') || hostname.endsWith('.local') || hostname === '::1' || hostname === '0.0.0.0' || /^(127\.|10\.|192\.168\.|169\.254\.)/.test(hostname) || /^172\.(1[6-9]|2\d|3[01])\./.test(hostname) || /^(?:f[cd][0-9a-f]{2}|fe[89ab][0-9a-f]):/.test(hostname) || (!hostname.includes('.') && !hostname.includes(':')));
+    const appSiteUrl = isHosted ? new URL('./', location.href).href : '';
+    let toastTimer;
+    let selectedTable = 3;
+    const sampleOrders = {
+      1: [], 2: [{name:'americano',qty:2,price:4500}],
+      3: [{name:'americano',qty:2,price:4500},{name:'latte',qty:1,price:5000},{name:'cake',qty:1,price:6500}],
+      4: [], 5: [{name:'latte',qty:2,price:5000}], 6: []
+    };
+    const number = value => value.toLocaleString('en-US');
+    function showToast(message) {
+      clearTimeout(toastTimer);
+      toast.textContent = message;
+      toast.classList.add('show');
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 5500);
+    }
+    function renderTicket() {
+      const items = sampleOrders[selectedTable];
+      const lines = document.getElementById('ticket-lines');
+      lines.replaceChildren();
+      if (!items.length) {
+        const empty = document.createElement('div');
+        empty.className = 'ticket-line';
+        empty.textContent = t('noOrder');
+        lines.append(empty);
+      }
+      for (const item of items) {
+        const row = document.createElement('div');
+        row.className = 'ticket-line';
+        const label = document.createElement('span');
+        label.textContent = `${t(item.name)} ×${item.qty}`;
+        const amount = document.createElement('span');
+        amount.textContent = number(item.price * item.qty);
+        row.append(label, amount);
+        lines.append(row);
+      }
+      const total = items.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById('ticket-table').textContent = `No.${selectedTable}`;
+      document.getElementById('ticket-total').textContent = `₩${number(total)}`;
+      document.getElementById('preview-payment-total').textContent = `₩${number(total)}`;
+      document.querySelectorAll('.selected-table').forEach(el => { el.textContent = `No.${selectedTable}`; });
+      document.querySelectorAll('[data-table]').forEach(el => { el.setAttribute('aria-pressed', String(Number(el.dataset.table) === selectedTable)); });
+    }
+    function setMenu(open) {
+      nav.toggleAttribute('data-open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', t(open ? 'closeMenu' : 'openMenu'));
+      menuToggle.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+    }
+    function setLanguage(next, persist) {
+      language = normalizeLanguage(next) || 'ko';
+      document.documentElement.lang = language;
+      select.value = language;
+      // Keep the page language across apps, even when browser storage is unavailable.
+      document.querySelectorAll('[data-site-link]').forEach(link => {
+        const target = new URL(link.href);
+        if (isHosted) target.pathname = target.pathname.replace(/index\.html$/, '');
+        target.searchParams.set('lang', language);
+        link.href = target.href;
+      });
+      document.querySelectorAll('[data-i18n]').forEach(el => { el.innerHTML = t(el.dataset.i18n); });
+      document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => { el.setAttribute('placeholder', t(el.dataset.i18nPlaceholder)); });
+      document.title = t('title');
+      document.querySelector('meta[name="description"]').content = t('description');
+      document.querySelector('meta[property="og:title"]').content = t('title');
+      document.querySelector('meta[property="og:description"]').content = t('description');
+      document.querySelector('meta[property="og:locale"]').content = {ko:'ko_KR',en:'en_US',ja:'ja_JP'}[language];
+      if (!isHosted) document.querySelector('[data-i18n="launchNote"]').textContent = t('localFile');
+      else if (isPrivateHost) document.querySelector('[data-i18n="launchNote"]').textContent = t('privateHost');
+      if (persist) {
+        try { localStorage.setItem(LANG_KEY, language); } catch (_) {}
+        // An explicit language choice also updates an existing ?lang= override.
+        try { const url = new URL(location.href); url.searchParams.set('lang', language); history.replaceState(null, '', url.href); } catch (_) {}
+      }
+      setMenu(nav.hasAttribute('data-open'));
+      renderTicket();
+    }
+    // Keep the existing ZayApp launch protocol, but never send users to another app site.
+    if (isHosted) {
+      addressInput.value = appSiteUrl;
+      const launchUrl = new URL('https://zayapphome.com/');
+      // The app ID follows the deck DOM, independent of the deployment folder.
+      launchUrl.searchParams.set('app', 'k1pos');
+      launchUrl.searchParams.set('url', appSiteUrl);
+      document.querySelectorAll('.launch-link').forEach(link => {
+        link.href = launchUrl.href;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+      });
+      const canonical = document.createElement('link');
+      canonical.rel = 'canonical'; canonical.href = appSiteUrl; document.head.append(canonical);
+      const ogUrl = document.createElement('meta');
+      ogUrl.setAttribute('property', 'og:url'); ogUrl.content = appSiteUrl; document.head.append(ogUrl);
+    }
+    document.querySelectorAll('.launch-link').forEach(link => link.addEventListener('click', event => {
+      if (!isHosted) {
+        event.preventDefault();
+        document.getElementById('start').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+        showToast(t('localFile'));
+        addressInput.focus({preventScroll:true});
+      }
+    }));
+    select.addEventListener('change', event => setLanguage(event.target.value, true));
+    menuToggle.addEventListener('click', () => setMenu(!nav.hasAttribute('data-open')));
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && nav.hasAttribute('data-open')) { setMenu(false); menuToggle.focus(); }
+    });
+    document.addEventListener('click', event => {
+      if (nav.hasAttribute('data-open') && !event.target.closest('.site-header')) setMenu(false);
+    });
+    const mobileQuery = window.matchMedia('(max-width: 700px)');
+    if (mobileQuery.addEventListener) mobileQuery.addEventListener('change', () => setMenu(false));
+    const tabs = [...document.querySelectorAll('[data-preview]')];
+    function setPreview(name, focusTab = false) {
+      tabs.forEach(tab => {
+        const active = tab.dataset.preview === name;
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        panel.hidden = !active;
+        panel.toggleAttribute('data-entering', active);
+        if (active && focusTab) tab.focus();
+      });
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => setPreview(tab.dataset.preview));
+      tab.addEventListener('keydown', event => {
+        let next = index;
+        if (event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowUp') next = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault(); setPreview(tabs[next].dataset.preview, true);
+      });
+    });
+    document.querySelectorAll('[data-switch]').forEach(button => button.addEventListener('click', () => setPreview(button.dataset.switch, true)));
+    document.querySelectorAll('[data-table]').forEach(button => button.addEventListener('click', () => { selectedTable = Number(button.dataset.table); renderTicket(); }));
+    document.getElementById('copy-address').addEventListener('click', async () => {
+      if (!appSiteUrl) { showToast(t('localFile')); return; }
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try { await navigator.clipboard.writeText(appSiteUrl); copied = true; } catch (_) {}
+      }
+      if (!copied) {
+        addressInput.focus(); addressInput.select(); addressInput.setSelectionRange(0, addressInput.value.length);
+        try { copied = document.execCommand('copy'); } catch (_) {}
+      }
+      showToast(t(copied ? 'copySuccess' : 'copyFallback'));
+      if (copied) document.getElementById('copy-address').focus({preventScroll:true});
+    });
+    document.getElementById('copyright-year').textContent = String(new Date().getFullYear());
+    setLanguage(language, false);
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
+      }, {threshold:0.08});
+      document.querySelectorAll('[data-reveal]').forEach(el => { el.classList.add('reveal-pending'); observer.observe(el); });
+    }
+  })();
+  </script>
+</body>
+</html>

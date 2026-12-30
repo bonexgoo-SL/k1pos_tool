@@ -1,0 +1,2859 @@
+﻿{
+	"atlas": [
+		{
+			"path": "k1pos_atlas.png"
+		}
+	],
+	"fonts": [
+		{
+			"path": "font/SUIT-Regular.ttf"
+		},
+		{
+			"path": "font/SUIT-SemiBold.ttf"
+		},
+		{
+			"path": "font/Roboto-Regular.ttf"
+		},
+		{
+			"path": "font/Roboto-SemiBold.ttf"
+		},
+		{
+			"path": "font/NotoSansCJKjp-Regular.otf"
+		},
+		{
+			"path": "font/NotoSansCJKjp-Bold.otf"
+		}
+	],
+	"labels": {
+		"place_err": {
+			"ko": "등록 실패",
+			"en": "Rejected",
+			"ja": "登録失敗",
+			"zh": "提交失败"
+		},
+		"place_logref": {
+			"ko": "예외",
+			"en": "Error",
+			"ja": "例外",
+			"zh": "异常"
+		},
+		"place_api404": {
+			"ko": "API 없음",
+			"en": "API missing",
+			"ja": "APIなし",
+			"zh": "接口不存在"
+		},
+		"place_orderwide": {
+			"ko": "주문번호 5자리 초과",
+			"en": "Order number exceeds 5 digits",
+			"ja": "注文番号が5桁を超えています",
+			"zh": "订单号超过5位"
+		},
+		"place_offlabel": {
+			"ko": "주방 포트 꺼짐",
+			"en": "Kitchen port off",
+			"ja": "厨房ポート無効",
+			"zh": "后厨端口关闭"
+		},
+		"place_badlabel": {
+			"ko": "주방 출력 실패",
+			"en": "Kitchen print failed",
+			"ja": "厨房印刷失敗",
+			"zh": "后厨打印失败"
+		},
+		"place_unklabel": {
+			"ko": "주방 용지 확인",
+			"en": "Check kitchen slip",
+			"ja": "厨房用紙を確認",
+			"zh": "核对后厨单"
+		},
+		"place_oklabel": {
+			"ko": "주방 송신 완료",
+			"en": "Kitchen slip sent",
+			"ja": "厨房送信済み",
+			"zh": "后厨单已发送"
+		},
+		"place_sendinglabel": {
+			"ko": "주방 송신 중",
+			"en": "Sending to kitchen",
+			"ja": "厨房送信中",
+			"zh": "正在发送后厨单"
+		},
+		"place_wait": {
+			"ko": "주문 등록 중",
+			"en": "Sending order",
+			"ja": "注文を登録中",
+			"zh": "正在提交订单"
+		},
+		"place_alloc": {
+			"ko": "주문번호를 발급받고 있습니다",
+			"en": "Requesting an order number",
+			"ja": "注文番号を取得中",
+			"zh": "正在获取订单号"
+		},
+		"place_saving": {
+			"ko": "서버의 등록 결과를 기다리고 있습니다",
+			"en": "Waiting for the order server",
+			"ja": "サーバーの応答を待っています",
+			"zh": "等待服务器确认"
+		},
+		"place_check": {
+			"ko": "주문 결과 확인 중",
+			"en": "Checking order",
+			"ja": "注文を確認中",
+			"zh": "正在核对订单"
+		},
+		"place_invalid": {
+			"ko": "매장, 테이블, 상품을 확인하세요",
+			"en": "Check store, table and items",
+			"ja": "店舗・テーブル・商品を確認してください",
+			"zh": "请检查门店、桌号和商品"
+		},
+		"place_busy": {
+			"ko": "다른 작업이 끝난 후 등록하세요",
+			"en": "Wait for the current task to finish",
+			"ja": "処理が終わってから登録してください",
+			"zh": "请等待当前操作完成"
+		},
+		"place_existing": {
+			"ko": "이 테이블의 서버 주문을 먼저 확인하세요",
+			"en": "Check existing orders for this table",
+			"ja": "このテーブルの注文を確認してください",
+			"zh": "请先核对此桌的现有订单"
+		},
+		"place_saved": {
+			"ko": "서버 등록 완료 · 미결제",
+			"en": "Registered · Unpaid",
+			"ja": "登録済み・未決済",
+			"zh": "已登记 · 未支付"
+		},
+		"place_allocerr": {
+			"ko": "주문번호 발급 실패 · 영업 개시 상태를 확인하세요",
+			"en": "No order number. Check store opening.",
+			"ja": "注文番号を取得できません。営業状態を確認してください",
+			"zh": "未获取订单号，请检查营业状态"
+		},
+		"place_rejected": {
+			"ko": "서버 등록 실패 · 장바구니를 유지했습니다",
+			"en": "Order rejected. Cart kept.",
+			"ja": "登録失敗。カートを保持しました",
+			"zh": "提交失败，购物车已保留"
+		},
+		"place_unknown": {
+			"ko": "등록 결과 미확인 · 주문내역에서 확인하세요",
+			"en": "Unconfirmed. Check order history.",
+			"ja": "登録未確認。注文履歴で確認してください",
+			"zh": "提交结果待确认，请查看订单记录"
+		},
+		"place_waitstate": {
+			"ko": "등록 결과 미확인",
+			"en": "Awaiting confirmation",
+			"ja": "登録未確認",
+			"zh": "提交待确认"
+		},
+		"place_query": {
+			"ko": "등록 결과 확인",
+			"en": "Check order",
+			"ja": "登録結果を確認",
+			"zh": "核对订单"
+		},
+		"place_hold": {
+			"ko": "등록 결과 미확인 · 재전송하지 마세요",
+			"en": "Unconfirmed. Do not resend.",
+			"ja": "結果未確認。再送しないでください",
+			"zh": "结果待确认，请勿重发"
+		},
+		"place_disk": {
+			"ko": "저장 확인 실패 · 등록을 중단했습니다",
+			"en": "Cannot save. Order not sent.",
+			"ja": "保存失敗。未送信です",
+			"zh": "保存失败，订单未发送"
+		},
+		"place_diskafter": {
+			"ko": "서버 등록 완료 · 저장 오류, 재주문 금지",
+			"en": "Registered. Save failed. Do not reorder.",
+			"ja": "登録済み。保存失敗、再注文禁止",
+			"zh": "已提交，保存失败，请勿重下单"
+		},
+		"place_print": {
+			"ko": "서버 등록 완료 · 주방 출력 중",
+			"en": "Registered · Printing kitchen slip",
+			"ja": "登録済み・厨房伝票を印刷中",
+			"zh": "已提交 · 正在打印后厨单"
+		},
+		"place_port": {
+			"ko": "등록 완료 · 주방 프린터 포트를 설정하세요",
+			"en": "Registered. Set kitchen printer port.",
+			"ja": "登録済み。厨房プリンターのポートを設定してください",
+			"zh": "已提交，请设置后厨打印机端口"
+		},
+		"place_printed": {
+			"ko": "주방주문서 송신 완료",
+			"en": "Kitchen slip sent",
+			"ja": "厨房伝票を送信しました",
+			"zh": "已发送后厨单"
+		},
+		"place_uncertain": {
+			"ko": "주방 송신 결과 미확인 · 용지를 확인하세요",
+			"en": "Kitchen slip unconfirmed. Check paper.",
+			"ja": "送信未確認。用紙を確認してください",
+			"zh": "后厨单发送待确认，请检查纸张"
+		},
+		"place_printfail": {
+			"ko": "등록 완료 · 주방 출력 실패, 프린터를 확인하세요",
+			"en": "Registered. Check kitchen printer.",
+			"ja": "登録済み。厨房プリンターを確認してください",
+			"zh": "已提交，后厨打印失败，请检查打印机"
+		},
+		"place_reprint": {
+			"ko": "주방 재출력",
+			"en": "Reprint kitchen slip",
+			"ja": "厨房伝票再印刷",
+			"zh": "重打后厨单"
+		},
+		"place_again": {
+			"ko": "용지를 확인한 후 5초 안에 한 번 더 누르세요",
+			"en": "Check paper. Tap again within 5 seconds.",
+			"ja": "用紙を確認し5秒以内にもう一度押してください",
+			"zh": "请检查纸张，5秒内再按一次"
+		},
+		"place_locked": {
+			"ko": "등록된 주문은 서버에서 취소해야 합니다",
+			"en": "Cancel the registered order on the server",
+			"ja": "登録済みの注文はサーバーで取り消してください",
+			"zh": "请在服务器上取消已提交订单"
+		},
+		"place_mismatch": {
+			"ko": "서버 주문과 일치하지 않아 결제를 보류했습니다",
+			"en": "Payment paused. Check server order.",
+			"ja": "注文不一致のため決済を保留しました",
+			"zh": "订单不一致，已暂停支付"
+		},
+		"place_paywarn": {
+			"ko": "실카드 승인 · 서버 수납은 별도 처리",
+			"en": "Real card charge · Server settlement separate",
+			"ja": "実カード決済・サーバー清算は別途",
+			"zh": "真实刷卡 · 服务器结算需另行处理"
+		},
+		"place_paid": {
+			"ko": "카드 승인 완료 · 서버 수납 별도",
+			"en": "Card approved · Server settlement separate",
+			"ja": "カード承認済み・サーバー清算は別途",
+			"zh": "刷卡已批准 · 服务器结算需另行处理"
+		},
+		"place_dup": {
+			"ko": "이미 등록된 주문입니다",
+			"en": "Order already registered",
+			"ja": "登録済みの注文です",
+			"zh": "订单已登记"
+		},
+		"node_title": {
+			"ko": "노드 알람 정보",
+			"en": "Node notifications",
+			"ja": "ノード通知情報",
+			"zh": "Node 通知详情"
+		},
+		"node_branch": {
+			"ko": "매장",
+			"en": "Store",
+			"ja": "店舗",
+			"zh": "门店"
+		},
+		"node_options": {
+			"ko": "현재 적용 상태",
+			"en": "Active settings",
+			"ja": "現在の設定",
+			"zh": "当前生效设置"
+		},
+		"node_detail": {
+			"ko": "상세 알람",
+			"en": "Order details",
+			"ja": "詳細通知",
+			"zh": "详细通知"
+		},
+		"node_basic": {
+			"ko": "기본 알람 + REST 조회",
+			"en": "Basic alerts + REST",
+			"ja": "標準通知 + REST",
+			"zh": "基本通知 + REST 查询"
+		},
+		"node_edit": {
+			"ko": "아토믹 수정",
+			"en": "Atomic edit",
+			"ja": "一括修正",
+			"zh": "原子修改"
+		},
+		"node_separate": {
+			"ko": "취소 후 재등록",
+			"en": "Cancel and reorder",
+			"ja": "取消後に再登録",
+			"zh": "取消后重新下单"
+		},
+		"node_reception": {
+			"ko": "수신 상태",
+			"en": "Session activity",
+			"ja": "受信状況",
+			"zh": "接收状态"
+		},
+		"node_total": {
+			"ko": "전체 알람",
+			"en": "All events",
+			"ja": "全通知",
+			"zh": "全部通知"
+		},
+		"node_applied": {
+			"ko": "상세 반영",
+			"en": "Details applied",
+			"ja": "詳細反映",
+			"zh": "已应用详情"
+		},
+		"node_fallback": {
+			"ko": "REST 전환 알람",
+			"en": "REST alerts",
+			"ja": "REST通知",
+			"zh": "转为 REST 查询的通知"
+		},
+		"node_sent": {
+			"ko": "주문 조회 횟수",
+			"en": "Order queries",
+			"ja": "注文の照会回数",
+			"zh": "订单查询次数"
+		},
+		"node_dup": {
+			"ko": "중복·역순 제외",
+			"en": "Stale alerts skipped",
+			"ja": "重複・逆順の除外",
+			"zh": "已跳过重复或乱序通知"
+		},
+		"node_latest": {
+			"ko": "최근 상세 순번",
+			"en": "Last detail revision",
+			"ja": "最新の詳細番号",
+			"zh": "最新详情序号"
+		},
+		"node_no_ticket": {
+			"ko": "티켓 미발급",
+			"en": "No ticket",
+			"ja": "未発行",
+			"zh": "未签发"
+		},
+		"node_ticket_expired": {
+			"ko": "만료",
+			"en": "Expired",
+			"ja": "期限切れ",
+			"zh": "已过期"
+		},
+		"node_grant_note": {
+			"ko": "신청한 티켓이 없습니다. 서버 설정과 로그인 응답을 확인하세요.",
+			"en": "Ticket unavailable. Check server settings and the login response.",
+			"ja": "チケット未発行です。サーバー設定とログイン応答を確認してください。",
+			"zh": "未收到所需凭证。请检查服务器设置和登录响应。"
+		},
+		"node_note": {
+			"ko": "보라색은 주문 상세 반영을 뜻합니다. 새로고침은 서버에 직접 조회합니다.",
+			"en": "Purple indicates applied details. Refresh always queries the server.",
+			"ja": "紫色は詳細の反映を示します。手動更新時はサーバーに照会します。",
+			"zh": "紫色表示已应用订单详情。手动刷新时会直接查询服务器。"
+		},
+		"node_expire": {
+			"ko": "인증이 만료되어 기본 방식으로 전환했습니다. 다시 로그인해 주세요.",
+			"en": "Authorization expired. Sign in again to restore these options.",
+			"ja": "認証期限が切れたため標準方式に戻りました。再ログインしてください。",
+			"zh": "授权已过期，已切回基本模式。请重新登录。"
+		},
+		"node_offline": {
+			"ko": "연결 대기",
+			"en": "Connecting",
+			"ja": "接続待ち",
+			"zh": "等待连接"
+		},
+		"node_wait": {
+			"ko": "상세 대기",
+			"en": "Awaiting details",
+			"ja": "詳細待ち",
+			"zh": "等待详情"
+		},
+		"node_rest": {
+			"ko": "REST 조회",
+			"en": "REST query",
+			"ja": "REST照会",
+			"zh": "REST 查询"
+		},
+		"node_close": {
+			"ko": "닫기",
+			"en": "Close",
+			"ja": "閉じる",
+			"zh": "关闭"
+		},
+		"node_short": {
+			"ko": "상세",
+			"en": "Detail",
+			"ja": "詳細",
+			"zh": "详情"
+		},
+		"node_standby": {
+			"ko": "기본",
+			"en": "Basic",
+			"ja": "標準",
+			"zh": "基本"
+		},
+		"server_t": {
+			"ko": "T  테스트",
+			"en": "T  Test",
+			"ja": "T  テスト",
+			"zh": "T  测试"
+		},
+		"server_lb03": {
+			"ko": "LB03  운영",
+			"en": "LB03  Live",
+			"ja": "LB03  本番",
+			"zh": "LB03  正式"
+		},
+		"lb03_local_notice": {
+			"ko": "LB03 · 로컬 VAN 결제 비활성",
+			"en": "LB03 · Local VAN payment unavailable",
+			"ja": "LB03 · ローカルVAN決済は無効",
+			"zh": "LB03 · 本地 VAN 支付已禁用"
+		},
+		"dash": {
+			"ko": "대시보드",
+			"en": "Overview",
+			"ja": "概要",
+			"zh": "概览"
+		},
+		"tables": {
+			"ko": "테이블",
+			"en": "Tables",
+			"ja": "テーブル",
+			"zh": "餐桌"
+		},
+		"menu": {
+			"ko": "메뉴",
+			"en": "Menu",
+			"ja": "メニュー",
+			"zh": "菜单"
+		},
+		"orders": {
+			"ko": "주문",
+			"en": "Orders",
+			"ja": "注文",
+			"zh": "订单"
+		},
+		"payments": {
+			"ko": "결제",
+			"en": "Payments",
+			"ja": "決済",
+			"zh": "收款"
+		},
+		"sales": {
+			"ko": "매출",
+			"en": "Sales",
+			"ja": "売上",
+			"zh": "销售额"
+		},
+		"logs": {
+			"ko": "API 로그",
+			"en": "API log",
+			"ja": "API ログ",
+			"zh": "API 日志"
+		},
+		"settings": {
+			"ko": "설정",
+			"en": "Settings",
+			"ja": "設定",
+			"zh": "设置"
+		},
+		"brand": {
+			"ko": "K1POS",
+			"en": "K1POS",
+			"ja": "K1POS",
+			"zh": "K1POS"
+		},
+		"tag": {
+			"ko": "매장 운영 인사이트",
+			"en": "Store operations",
+			"ja": "店舗運営インサイト",
+			"zh": "门店经营分析"
+		},
+		"demo": {
+			"ko": "미리보기 · 샘플 데이터",
+			"en": "PREVIEW · SAMPLE DATA",
+			"ja": "プレビュー・サンプル",
+			"zh": "预览 · 示例数据"
+		},
+		"offline": {
+			"ko": "연결 대기",
+			"en": "Not connected",
+			"ja": "接続待ち",
+			"zh": "等待连接"
+		},
+		"refresh": {
+			"ko": "새로고침",
+			"en": "Refresh",
+			"ja": "更新",
+			"zh": "刷新"
+		},
+		"exit": {
+			"ko": "로그아웃",
+			"en": "Sign out",
+			"ja": "ログアウト",
+			"zh": "退出登录"
+		},
+		"welcome": {
+			"ko": "매장 운영의 모든 정보",
+			"en": "Your store at a glance",
+			"ja": "店舗情報をひと目で",
+			"zh": "门店经营一览"
+		},
+		"intro": {
+			"ko": "메뉴 · 주문 · 결제 · 매출을 한 화면에서",
+			"en": "Menu, orders, payments and sales in one place",
+			"ja": "メニュー・注文・決済・売上を一画面に",
+			"zh": "在一个界面查看菜单、订单、收款和销售额"
+		},
+		"login": {
+			"ko": "계정 로그인",
+			"en": "Account sign-in",
+			"ja": "アカウントログイン",
+			"zh": "账号登录"
+		},
+		"id": {
+			"ko": "사용자 ID",
+			"en": "User ID",
+			"ja": "ユーザー ID",
+			"zh": "用户 ID"
+		},
+		"password": {
+			"ko": "비밀번호",
+			"en": "Password",
+			"ja": "パスワード",
+			"zh": "密码"
+		},
+		"pending": {
+			"ko": "ID 입력",
+			"en": "Enter user ID",
+			"ja": "ID を入力",
+			"zh": "请输入用户 ID"
+		},
+		"preview": {
+			"ko": "로그인",
+			"en": "Sign in",
+			"ja": "ログイン",
+			"zh": "登录"
+		},
+		"connectnote": {
+			"ko": "HTTPS 연결 · 계정 정보 미저장",
+			"en": "HTTPS · Credentials not saved",
+			"ja": "HTTPS・認証情報を保存しない",
+			"zh": "HTTPS 连接 · 不保存账号信息"
+		},
+		"sales_today": {
+			"ko": "오늘 매출",
+			"en": "Sales today",
+			"ja": "本日の売上",
+			"zh": "今日销售额"
+		},
+		"order_count": {
+			"ko": "주문 건수",
+			"en": "Orders",
+			"ja": "注文数",
+			"zh": "订单数"
+		},
+		"active_tables": {
+			"ko": "이용 테이블",
+			"en": "Active tables",
+			"ja": "利用テーブル",
+			"zh": "使用中的餐桌"
+		},
+		"pay_count": {
+			"ko": "결제 건수",
+			"en": "Payments",
+			"ja": "決済件数",
+			"zh": "收款笔数"
+		},
+		"trend": {
+			"ko": "시간대별 매출",
+			"en": "Sales by hour",
+			"ja": "時間帯別売上",
+			"zh": "分时段销售额"
+		},
+		"recent": {
+			"ko": "최근 주문",
+			"en": "Recent orders",
+			"ja": "最近の注文",
+			"zh": "最近订单"
+		},
+		"storeinfo": {
+			"ko": "로그인 매장 정보",
+			"en": "Signed-in store",
+			"ja": "ログイン店舗情報",
+			"zh": "当前登录门店"
+		},
+		"store": {
+			"ko": "샘플 매장",
+			"en": "Sample store",
+			"ja": "サンプル店舗",
+			"zh": "示例门店"
+		},
+		"status": {
+			"ko": "상태",
+			"en": "Status",
+			"ja": "状態",
+			"zh": "状态"
+		},
+		"name": {
+			"ko": "이름",
+			"en": "Name",
+			"ja": "名称",
+			"zh": "名称"
+		},
+		"item": {
+			"ko": "메뉴명",
+			"en": "Item",
+			"ja": "商品名",
+			"zh": "商品名称"
+		},
+		"category": {
+			"ko": "분류",
+			"en": "Category",
+			"ja": "分類",
+			"zh": "分类"
+		},
+		"price": {
+			"ko": "단가",
+			"en": "Price",
+			"ja": "単価",
+			"zh": "单价"
+		},
+		"amount": {
+			"ko": "금액",
+			"en": "Amount",
+			"ja": "金額",
+			"zh": "金额"
+		},
+		"time": {
+			"ko": "시간",
+			"en": "Time",
+			"ja": "時刻",
+			"zh": "时间"
+		},
+		"method": {
+			"ko": "결제수단",
+			"en": "Method",
+			"ja": "決済方法",
+			"zh": "支付方式"
+		},
+		"httpmethod": {
+			"ko": "방식",
+			"en": "Method",
+			"ja": "方式",
+			"zh": "请求方式"
+		},
+		"payment_id": {
+			"ko": "결제번호",
+			"en": "Payment ID",
+			"ja": "決済番号",
+			"zh": "支付单号"
+		},
+		"total": {
+			"ko": "합계",
+			"en": "Total",
+			"ja": "合計",
+			"zh": "合计"
+		},
+		"endpoint": {
+			"ko": "엔드포인트",
+			"en": "Endpoint",
+			"ja": "エンドポイント",
+			"zh": "接口地址"
+		},
+		"result": {
+			"ko": "결과",
+			"en": "Result",
+			"ja": "結果",
+			"zh": "结果"
+		},
+		"language": {
+			"ko": "언어",
+			"en": "Language",
+			"ja": "言語",
+			"zh": "语言"
+		},
+		"local": {
+			"ko": "현재 앱의 표시 언어를 선택합니다.",
+			"en": "Choose the display language for this app.",
+			"ja": "表示言語を選択してください。",
+			"zh": "请选择应用的显示语言。"
+		},
+		"none": {
+			"ko": "실제 요청 없음",
+			"en": "No live requests",
+			"ja": "実リクエストなし",
+			"zh": "无实际请求"
+		},
+		"notice": {
+			"ko": "알림",
+			"en": "Notice",
+			"ja": "お知らせ",
+			"zh": "通知"
+		},
+		"table_id": {
+			"ko": "테이블",
+			"en": "Table",
+			"ja": "テーブル",
+			"zh": "餐桌"
+		},
+		"order_id": {
+			"ko": "주문번호",
+			"en": "Order ID",
+			"ja": "注文番号",
+			"zh": "订单号"
+		},
+		"summary": {
+			"ko": "매출 요약",
+			"en": "Sales summary",
+			"ja": "売上概要",
+			"zh": "销售汇总"
+		},
+		"refresh_ok": {
+			"ko": "조회 요청을 보냈습니다",
+			"en": "Refresh requested",
+			"ja": "更新リクエスト送信",
+			"zh": "已发送刷新请求"
+		},
+		"auth_note": {
+			"ko": "서버 조회 및 VAN 실결제 지원 · K1 결제 원장 미등록",
+			"en": "Server queries and local VAN payment; K1 ledger not linked.",
+			"ja": "サーバー参照・VAN実決済対応。K1決済台帳未登録。",
+			"zh": "支持服务器查询及 VAN 实际扣款，交易不计入 K1 支付账簿。"
+		},
+		"sample": {
+			"ko": "예시",
+			"en": "Sample",
+			"ja": "例",
+			"zh": "示例"
+		},
+		"live": {
+			"ko": "서버 연결",
+			"en": "CONNECTED",
+			"ja": "接続済み",
+			"zh": "已连接服务器"
+		},
+		"pw_hint": {
+			"ko": "비밀번호 입력",
+			"en": "Enter password",
+			"ja": "パスワードを入力",
+			"zh": "请输入密码"
+		},
+		"login_wait": {
+			"ko": "로그인 요청 중…",
+			"en": "Signing in…",
+			"ja": "ログイン中…",
+			"zh": "正在登录…"
+		},
+		"login_empty": {
+			"ko": "ID와 비밀번호를 입력하세요",
+			"en": "Enter ID and password",
+			"ja": "ID とパスワードを入力",
+			"zh": "请输入用户 ID 和密码"
+		},
+		"login_failed": {
+			"ko": "로그인 실패",
+			"en": "Sign-in failed",
+			"ja": "ログイン失敗",
+			"zh": "登录失败"
+		},
+		"login_ok": {
+			"ko": "로그인 완료",
+			"en": "Signed in",
+			"ja": "ログイン完了",
+			"zh": "登录成功"
+		},
+		"server": {
+			"ko": "서버",
+			"en": "Server",
+			"ja": "サーバー",
+			"zh": "服务器"
+		},
+		"menu_count": {
+			"ko": "메뉴 수",
+			"en": "Menu items",
+			"ja": "メニュー数",
+			"zh": "商品数"
+		},
+		"table_groups": {
+			"ko": "테이블 그룹",
+			"en": "Table groups",
+			"ja": "テーブルグループ",
+			"zh": "餐桌分组"
+		},
+		"current_orders": {
+			"ko": "조회 주문",
+			"en": "Orders returned",
+			"ja": "注文取得数",
+			"zh": "查到的订单"
+		},
+		"api_state": {
+			"ko": "API 상태",
+			"en": "API status",
+			"ja": "API 状態",
+			"zh": "API 状态"
+		},
+		"waiting_api": {
+			"ko": "조회 중",
+			"en": "Loading",
+			"ja": "取得中",
+			"zh": "查询中"
+		},
+		"ok_api": {
+			"ko": "정상",
+			"en": "OK",
+			"ja": "正常",
+			"zh": "正常"
+		},
+		"error_api": {
+			"ko": "오류",
+			"en": "Error",
+			"ja": "エラー",
+			"zh": "错误"
+		},
+		"no_api": {
+			"ko": "미조회",
+			"en": "Not loaded",
+			"ja": "未取得",
+			"zh": "未查询"
+		},
+		"no_rows": {
+			"ko": "조회된 데이터 없음",
+			"en": "No rows returned",
+			"ja": "データなし",
+			"zh": "未查到数据"
+		},
+		"next": {
+			"ko": "다음",
+			"en": "Next",
+			"ja": "次へ",
+			"zh": "下一页"
+		},
+		"prev": {
+			"ko": "이전",
+			"en": "Previous",
+			"ja": "前へ",
+			"zh": "上一页"
+		},
+		"group": {
+			"ko": "테이블 그룹명",
+			"en": "Table group",
+			"ja": "グループ名",
+			"zh": "餐桌组名"
+		},
+		"group_no": {
+			"ko": "그룹 번호",
+			"en": "Group ID",
+			"ja": "グループ番号",
+			"zh": "分组编号"
+		},
+		"table_count": {
+			"ko": "테이블 수",
+			"en": "Tables",
+			"ja": "テーブル数",
+			"zh": "餐桌数"
+		},
+		"order_no": {
+			"ko": "주문 번호",
+			"en": "Order ID",
+			"ja": "注文番号",
+			"zh": "订单号"
+		},
+		"branch": {
+			"ko": "지점",
+			"en": "Branch",
+			"ja": "店舗",
+			"zh": "分店"
+		},
+		"company": {
+			"ko": "회사",
+			"en": "Company",
+			"ja": "会社",
+			"zh": "公司"
+		},
+		"read_only": {
+			"ko": "VAN 실결제 · K1 서버 결제 원장 미등록",
+			"en": "Live VAN payment · K1 ledger not linked",
+			"ja": "VAN実決済・K1決済台帳未登録",
+			"zh": "VAN 实际扣款 · 不计入 K1 支付账簿"
+		},
+		"not_linked": {
+			"ko": "아직 연동하지 않은 기능입니다",
+			"en": "Not connected in this version",
+			"ja": "この版では未連携",
+			"zh": "此功能尚未接入"
+		},
+		"pay_note": {
+			"ko": "결제 승인·취소 및 매출 집계는 별도 검증 후 연동합니다.",
+			"en": "Payments and sales require separate verification.",
+			"ja": "決済と売上は別途検証後に連携します。",
+			"zh": "支付授权、撤销及销售汇总需另行验证后接入。"
+		},
+		"api_note": {
+			"ko": "HTTP 상태 및 응답 구조만 표시합니다. 인증정보·응답 원문은 표시하지 않습니다.",
+			"en": "HTTP status only; no credentials or raw responses.",
+			"ja": "HTTP 状態のみ表示。認証情報や応答原文は非表示。",
+			"zh": "仅显示 HTTP 状态和响应结构，隐藏认证信息和响应原文。"
+		},
+		"id_name": {
+			"ko": "사용자 ID",
+			"en": "User ID",
+			"ja": "ユーザー ID",
+			"zh": "用户 ID"
+		},
+		"tls_note": {
+			"ko": "TLS 인증서 오류 시 접속 중단",
+			"en": "TLS certificate errors stop connection",
+			"ja": "TLS 証明書エラー時は接続中断",
+			"zh": "TLS 证书出错时停止连接"
+		},
+		"login_reject": {
+			"ko": "로그인 응답의 계정·매장 정보 불일치",
+			"en": "Login account/store information does not match",
+			"ja": "ログイン応答のアカウント・店舗情報が不一致",
+			"zh": "登录响应中的账号或门店信息不匹配"
+		},
+		"menu_title": {
+			"ko": "상품 목록",
+			"en": "Menu items",
+			"ja": "商品一覧",
+			"zh": "商品列表"
+		},
+		"table_title": {
+			"ko": "테이블 그룹 목록",
+			"en": "Table group list",
+			"ja": "テーブルグループ一覧",
+			"zh": "餐桌分组列表"
+		},
+		"order_title": {
+			"ko": "현재 주문 목록",
+			"en": "Current orders",
+			"ja": "現在の注文一覧",
+			"zh": "当前订单列表"
+		},
+		"table_no": {
+			"ko": "테이블 번호",
+			"en": "Table ID",
+			"ja": "テーブル番号",
+			"zh": "桌号"
+		},
+		"floor_plan": {
+			"ko": "테이블 배치도",
+			"en": "Floor plan",
+			"ja": "テーブル配置図",
+			"zh": "餐桌布局图"
+		},
+		"no_position": {
+			"ko": "테이블 배치 좌표가 없습니다",
+			"en": "No table positions returned",
+			"ja": "配置座標がありません",
+			"zh": "暂无餐桌位置数据"
+		},
+		"chairs": {
+			"ko": "좌석",
+			"en": "Seats",
+			"ja": "座席",
+			"zh": "座位"
+		},
+		"delivery": {
+			"ko": "포장·배달",
+			"en": "Takeout / delivery",
+			"ja": "持ち帰り・配達",
+			"zh": "打包·外送"
+		},
+		"no_photo": {
+			"ko": "사진 없음",
+			"en": "No photo",
+			"ja": "写真なし",
+			"zh": "暂无图片"
+		},
+		"position_count": {
+			"ko": "배치",
+			"en": "Placed",
+			"ja": "配置",
+			"zh": "已布置"
+		},
+		"test_order": {
+			"ko": "주문",
+			"en": "Order",
+			"ja": "注文",
+			"zh": "下单"
+		},
+		"test_orders": {
+			"ko": "최근 주문",
+			"en": "Recent orders",
+			"ja": "最近の注文",
+			"zh": "最近订单"
+		},
+		"test_pay": {
+			"ko": "DAOU 카드 결제",
+			"en": "DAOU card payment",
+			"ja": "DAOU カード決済",
+			"zh": "DAOU 刷卡支付"
+		},
+		"test_warning": {
+			"ko": "실제 카드 승인 발생 · K1 서버에는 등록하지 않음",
+			"en": "Real card charge · not recorded on K1 server",
+			"ja": "実カード決済・K1サーバー未登録",
+			"zh": "将实际扣款 · 不记录到 K1 服务器"
+		},
+		"test_notice": {
+			"ko": "기본가격 · 추가 옵션 제외",
+			"en": "Base price · no add-on options",
+			"ja": "基本価格・追加オプションなし",
+			"zh": "基础价 · 不含附加选项"
+		},
+		"test_cart": {
+			"ko": "담은 상품",
+			"en": "Cart",
+			"ja": "カート",
+			"zh": "购物车"
+		},
+		"test_add": {
+			"ko": "상품을 누르면 담깁니다",
+			"en": "Tap an item to add",
+			"ja": "商品をタップして追加",
+			"zh": "点击商品即可加入"
+		},
+		"test_checkout": {
+			"ko": "주문 / 결제",
+			"en": "Order / pay",
+			"ja": "注文・決済",
+			"zh": "下单 / 收款"
+		},
+		"test_confirm_order": {
+			"ko": "주문 확정",
+			"en": "Confirm order",
+			"ja": "注文確定",
+			"zh": "确认下单"
+		},
+		"test_terminal": {
+			"ko": "단말기번호(8자리)",
+			"en": "Terminal ID (8 digits)",
+			"ja": "端末番号(8桁)",
+			"zh": "终端号（8 位）"
+		},
+		"test_set_terminal": {
+			"ko": "단말기번호 입력",
+			"en": "Enter terminal ID",
+			"ja": "端末番号入力",
+			"zh": "输入终端号"
+		},
+		"test_connect": {
+			"ko": "DAOU 연결 확인",
+			"en": "Check DAOU",
+			"ja": "DAOU 接続確認",
+			"zh": "检查 DAOU 连接"
+		},
+		"test_connected": {
+			"ko": "연결 가능",
+			"en": "Connected",
+			"ja": "接続可能",
+			"zh": "可连接"
+		},
+		"test_unconnected": {
+			"ko": "연결 미확인",
+			"en": "Not checked",
+			"ja": "接続未確認",
+			"zh": "连接未确认"
+		},
+		"test_connect_failed": {
+			"ko": "연결 실패 / 미지원",
+			"en": "Connection failed / unsupported",
+			"ja": "接続失敗・非対応",
+			"zh": "连接失败 / 不支持"
+		},
+		"test_card": {
+			"ko": "카드 결제",
+			"en": "Card payment",
+			"ja": "カード決済",
+			"zh": "刷卡支付"
+		},
+		"test_cancel": {
+			"ko": "원승인 전액 취소",
+			"en": "Cancel full approval",
+			"ja": "元承認の全額取消",
+			"zh": "全额撤销原交易"
+		},
+		"test_cancel_unpaid": {
+			"ko": "미결제 주문 취소",
+			"en": "Cancel unpaid order",
+			"ja": "未決済注文取消",
+			"zh": "取消未付款订单"
+		},
+		"test_server": {
+			"ko": "서버 주문 조회",
+			"en": "Server orders",
+			"ja": "サーバー注文",
+			"zh": "查询服务器订单"
+		},
+		"test_local": {
+			"ko": "주문 보기",
+			"en": "View order",
+			"ja": "注文を見る",
+			"zh": "查看订单"
+		},
+		"test_undo": {
+			"ko": "마지막 상품 빼기",
+			"en": "Remove last item",
+			"ja": "最後の商品を削除",
+			"zh": "移除最后一项"
+		},
+		"test_new": {
+			"ko": "새 주문",
+			"en": "New order",
+			"ja": "新規注文",
+			"zh": "新订单"
+		},
+		"test_draft": {
+			"ko": "주문 작성 중",
+			"en": "Draft",
+			"ja": "注文作成中",
+			"zh": "正在点单"
+		},
+		"test_unpaid": {
+			"ko": "로컬 주문 확정 · 미결제",
+			"en": "Local order · unpaid",
+			"ja": "ローカル注文・未決済",
+			"zh": "本地订单已确认 · 未付款"
+		},
+		"test_pending": {
+			"ko": "카드 승인 응답 대기",
+			"en": "Awaiting approval",
+			"ja": "承認応答待ち",
+			"zh": "等待刷卡授权结果"
+		},
+		"test_approved": {
+			"ko": "VAN 승인 완료 · 서버 미등록",
+			"en": "VAN approved · not on server",
+			"ja": "VAN承認済・サーバー未登録",
+			"zh": "VAN 已授权 · 未记录到服务器"
+		},
+		"test_cancel_pending": {
+			"ko": "카드 취소 응답 대기",
+			"en": "Awaiting cancellation",
+			"ja": "取消応答待ち",
+			"zh": "等待刷卡撤销结果"
+		},
+		"test_cancelled": {
+			"ko": "VAN 취소 완료",
+			"en": "VAN cancellation complete",
+			"ja": "VAN取消完了",
+			"zh": "VAN 撤销成功"
+		},
+		"test_unknown": {
+			"ko": "결과 미확인 · 재요청 금지",
+			"en": "Unknown · do not retry",
+			"ja": "結果未確認・再送禁止",
+			"zh": "结果待确认 · 请勿重试"
+		},
+		"test_local_cancelled": {
+			"ko": "로컬 주문 취소 완료",
+			"en": "Local order cancelled",
+			"ja": "ローカル注文取消済",
+			"zh": "本地订单已取消"
+		},
+		"test_empty": {
+			"ko": "테이블을 선택한 뒤 상품을 담아주세요",
+			"en": "Select a table and add items",
+			"ja": "テーブルを選んで商品を追加",
+			"zh": "请先选择餐桌，再添加商品"
+		},
+		"test_resume": {
+			"ko": "응답 다시 확인",
+			"en": "Check response again",
+			"ja": "応答を再確認",
+			"zh": "重新查询结果"
+		},
+		"test_sum": {
+			"ko": "합계",
+			"en": "Total",
+			"ja": "合計",
+			"zh": "合计"
+		},
+		"test_approval": {
+			"ko": "승인번호",
+			"en": "Approval no.",
+			"ja": "承認番号",
+			"zh": "授权码"
+		},
+		"test_date": {
+			"ko": "승인일시",
+			"en": "Approval time",
+			"ja": "承認日時",
+			"zh": "授权时间"
+		},
+		"test_transaction": {
+			"ko": "VAN 거래번호",
+			"en": "VAN transaction ID",
+			"ja": "VAN取引番号",
+			"zh": "VAN 交易号"
+		},
+		"test_manual": {
+			"ko": "결과 미확인 시 다우 에이전트 또는 기존 POS에서 확인",
+			"en": "If uncertain, check DAOU or original POS",
+			"ja": "不明時はDAOUまたは既存POSで確認",
+			"zh": "如结果不明，请在 DAOU 客户端或原 POS 上核对"
+		},
+		"test_cancel_info": {
+			"ko": "취소 승인번호",
+			"en": "Cancellation approval",
+			"ja": "取消承認番号",
+			"zh": "撤销授权码"
+		},
+		"test_pay_vat": {
+			"ko": "부가세",
+			"en": "VAT",
+			"ja": "消費税",
+			"zh": "增值税"
+		},
+		"test_branch": {
+			"ko": "지점",
+			"en": "Branch",
+			"ja": "店舗",
+			"zh": "分店"
+		},
+		"test_order_no": {
+			"ko": "로컬 주문번호",
+			"en": "Local order ID",
+			"ja": "ローカル注文番号",
+			"zh": "本地订单号"
+		},
+		"test_archived": {
+			"ko": "새 주문 시 완료 영수증을 보관합니다",
+			"en": "Completed receipts are kept when starting a new order",
+			"ja": "新規注文時に完了済み領収書を保存",
+			"zh": "新建订单时会保留已完成交易的小票"
+		},
+		"test_cat_heading": {
+			"ko": "DAOU 결제 설정",
+			"en": "DAOU payment settings",
+			"ja": "DAOU 決済設定",
+			"zh": "DAOU 支付设置"
+		},
+		"test_cat_label": {
+			"ko": "CAT ID (단말기번호 8자리)",
+			"en": "CAT ID (8 digits)",
+			"ja": "CAT ID（端末番号8桁）",
+			"zh": "CAT ID（8 位终端号）"
+		},
+		"test_cat_edit": {
+			"ko": "CAT ID 입력 / 변경",
+			"en": "Set / change CAT ID",
+			"ja": "CAT ID 入力・変更",
+			"zh": "设置 / 修改 CAT ID"
+		},
+		"test_cat_empty": {
+			"ko": "미등록",
+			"en": "Not set",
+			"ja": "未登録",
+			"zh": "未设置"
+		},
+		"test_cat_saved": {
+			"ko": "저장 완료 · 재실행 시 자동 적용",
+			"en": "Saved · reused on restart",
+			"ja": "保存済み・再起動時に適用",
+			"zh": "已保存 · 重启后自动应用"
+		},
+		"test_cat_invalid": {
+			"ko": "CAT ID는 숫자 8자리여야 합니다",
+			"en": "CAT ID must be 8 digits",
+			"ja": "CAT ID は数字8桁です",
+			"zh": "CAT ID 必须为 8 位数字"
+		},
+		"test_cat_error": {
+			"ko": "설정 저장 확인 실패",
+			"en": "Settings write verification failed",
+			"ja": "設定保存の確認に失敗",
+			"zh": "无法确认设置是否已保存"
+		},
+		"test_cat_locked": {
+			"ko": "결제 결과 확인 중에는 변경할 수 없습니다",
+			"en": "Cannot edit during a pending transaction",
+			"ja": "取引確認中は変更できません",
+			"zh": "确认支付结果期间无法修改"
+		},
+		"test_cat_settings": {
+			"ko": "결제 설정 열기",
+			"en": "Open payment settings",
+			"ja": "決済設定を開く",
+			"zh": "打开支付设置"
+		},
+		"test_cat_hint": {
+			"ko": "이 앱의 로컬 설정에 저장됩니다.",
+			"en": "Saved in local app settings.",
+			"ja": "アプリのローカル設定に保存されます。",
+			"zh": "将保存在此应用的本地设置中。"
+		},
+		"test_cat_title": {
+			"ko": "DAOU CAT ID",
+			"en": "DAOU CAT ID",
+			"ja": "DAOU CAT ID",
+			"zh": "DAOU CAT ID"
+		},
+		"test_cat_prompt": {
+			"ko": "등록된 단말기번호(숫자 8자리)를 입력하세요",
+			"en": "Enter the registered 8-digit CAT ID",
+			"ja": "登録済みの端末番号（数字8桁）を入力",
+			"zh": "请输入已登记的 8 位数字终端号"
+		},
+		"test_cat_pending": {
+			"ko": "설정에서 CAT ID를 먼저 저장하세요",
+			"en": "Set CAT ID in Settings first",
+			"ja": "設定で CAT ID を保存してください",
+			"zh": "请先在设置中保存 CAT ID"
+		},
+		"test_base_add": {
+			"ko": "기본가격으로 담기 · 추가 옵션 미적용",
+			"en": "Add base price · no add-on options",
+			"ja": "基本価格で追加・追加オプションなし",
+			"zh": "按基础价添加 · 不含附加选项"
+		},
+		"receipts": {
+			"ko": "영수증",
+			"en": "Receipts",
+			"ja": "領収書",
+			"zh": "小票"
+		},
+		"local_order": {
+			"ko": "주문",
+			"en": "Order",
+			"ja": "注文",
+			"zh": "订单"
+		},
+		"receipt_title": {
+			"ko": "카드결제 영수증",
+			"en": "Card receipt",
+			"ja": "カード決済領収書",
+			"zh": "刷卡小票"
+		},
+		"receipt_select": {
+			"ko": "영수증을 선택하세요",
+			"en": "Select a receipt",
+			"ja": "領収書を選択",
+			"zh": "请选择小票"
+		},
+		"receipt_none": {
+			"ko": "저장된 영수증이 없습니다",
+			"en": "No saved receipts",
+			"ja": "保存された領収書はありません",
+			"zh": "暂无已保存的小票"
+		},
+		"receipt_current": {
+			"ko": "최근 결제",
+			"en": "Current transaction",
+			"ja": "直近の決済",
+			"zh": "最近交易"
+		},
+		"receipt_history": {
+			"ko": "이전 결제 영수증",
+			"en": "Previous receipts",
+			"ja": "過去の領収書",
+			"zh": "历史交易小票"
+		},
+		"receipt_paid": {
+			"ko": "승인",
+			"en": "Approved",
+			"ja": "承認",
+			"zh": "已授权"
+		},
+		"receipt_cancelled": {
+			"ko": "취소",
+			"en": "Cancelled",
+			"ja": "取消",
+			"zh": "已撤销"
+		},
+		"receipt_pending": {
+			"ko": "처리중",
+			"en": "Pending",
+			"ja": "処理中",
+			"zh": "处理中"
+		},
+		"receipt_unknown": {
+			"ko": "확인 필요",
+			"en": "Verify required",
+			"ja": "要確認",
+			"zh": "待核实"
+		},
+		"receipt_back": {
+			"ko": "목록으로",
+			"en": "Back to list",
+			"ja": "一覧へ",
+			"zh": "返回列表"
+		},
+		"receipt_confirm": {
+			"ko": "확인",
+			"en": "OK",
+			"ja": "確認",
+			"zh": "确定"
+		},
+		"receipt_view": {
+			"ko": "영수증 보기",
+			"en": "View receipt",
+			"ja": "領収書を見る",
+			"zh": "查看小票"
+		},
+		"receipt_cancel": {
+			"ko": "선택 영수증 전액 취소",
+			"en": "Cancel selected payment",
+			"ja": "選択した決済を全額取消",
+			"zh": "全额撤销所选交易"
+		},
+		"receipt_approve_done": {
+			"ko": "카드 결제가 완료되었습니다",
+			"en": "Card payment completed",
+			"ja": "カード決済が完了しました",
+			"zh": "刷卡支付成功"
+		},
+		"receipt_cancel_done": {
+			"ko": "카드 결제가 취소되었습니다",
+			"en": "Card cancellation completed",
+			"ja": "カード決済を取り消しました",
+			"zh": "刷卡交易已撤销"
+		},
+		"receipt_local_notice": {
+			"ko": "VAN 실거래 · K1 서버 미등록",
+			"en": "Live VAN · not recorded on K1",
+			"ja": "VAN実取引・K1サーバー未登録",
+			"zh": "VAN 实际交易 · 未记录到 K1 服务器"
+		},
+		"receipt_item": {
+			"ko": "상품명",
+			"en": "Item",
+			"ja": "商品名",
+			"zh": "商品名称"
+		},
+		"receipt_qty": {
+			"ko": "수량",
+			"en": "Qty",
+			"ja": "数量",
+			"zh": "数量"
+		},
+		"receipt_price": {
+			"ko": "금액",
+			"en": "Amount",
+			"ja": "金額",
+			"zh": "金额"
+		},
+		"receipt_total": {
+			"ko": "승인금액",
+			"en": "Approved amount",
+			"ja": "承認金額",
+			"zh": "授权金额"
+		},
+		"receipt_net": {
+			"ko": "공급가액",
+			"en": "Net taxable amount",
+			"ja": "税抜金額",
+			"zh": "不含税金额"
+		},
+		"receipt_vat": {
+			"ko": "부가세",
+			"en": "VAT",
+			"ja": "消費税",
+			"zh": "增值税"
+		},
+		"receipt_exempt": {
+			"ko": "면세금액",
+			"en": "Tax exempt",
+			"ja": "非課税額",
+			"zh": "免税金额"
+		},
+		"receipt_installment": {
+			"ko": "일시불",
+			"en": "Single payment",
+			"ja": "一括払い",
+			"zh": "一次付清"
+		},
+		"receipt_date": {
+			"ko": "승인일시",
+			"en": "Approval time",
+			"ja": "承認日時",
+			"zh": "授权时间"
+		},
+		"receipt_number": {
+			"ko": "승인번호",
+			"en": "Approval no.",
+			"ja": "承認番号",
+			"zh": "授权码"
+		},
+		"receipt_unique": {
+			"ko": "거래고유번호",
+			"en": "Transaction ID",
+			"ja": "取引ID",
+			"zh": "交易流水号"
+		},
+		"receipt_cancel_no": {
+			"ko": "취소 승인번호",
+			"en": "Cancellation no.",
+			"ja": "取消承認番号",
+			"zh": "撤销授权码"
+		},
+		"receipt_cancel_date": {
+			"ko": "취소일시",
+			"en": "Cancellation time",
+			"ja": "取消日時",
+			"zh": "撤销时间"
+		},
+		"receipt_store": {
+			"ko": "매장",
+			"en": "Store",
+			"ja": "店舗",
+			"zh": "门店"
+		},
+		"receipt_save_fail": {
+			"ko": "로컬 저장 확인 실패 · 재결제 금지",
+			"en": "Local save not verified · do not retry",
+			"ja": "保存未確認・再決済禁止",
+			"zh": "无法确认本地保存结果 · 请勿重复收款"
+		},
+		"receipt_archive_fail": {
+			"ko": "영수증 보관 실패 · 기존 주문 유지",
+			"en": "Receipt archive failed · order retained",
+			"ja": "領収書保存失敗・注文を保持",
+			"zh": "小票归档失败 · 已保留原订单"
+		},
+		"receipt_archive_note": {
+			"ko": "새 주문 시 영수증 보관",
+			"en": "Receipts kept on new order",
+			"ja": "新規注文時に領収書を保存",
+			"zh": "新建订单时保留小票"
+		},
+		"receipt_order_no": {
+			"ko": "주문번호",
+			"en": "Order ID",
+			"ja": "注文番号",
+			"zh": "订单号"
+		},
+		"receipt_method": {
+			"ko": "신용카드",
+			"en": "Credit card",
+			"ja": "クレジットカード",
+			"zh": "信用卡"
+		},
+		"payment_cancel_failed": {
+			"ko": "카드 결제 취소 실패",
+			"en": "Card cancellation failed",
+			"ja": "カード取消失敗",
+			"zh": "刷卡撤销失败"
+		},
+		"payment_approve_failed": {
+			"ko": "카드 결제 실패",
+			"en": "Card payment failed",
+			"ja": "カード決済失敗",
+			"zh": "刷卡支付失败"
+		},
+		"payment_cancel_verify": {
+			"ko": "취소 실패 · 거래 확인 필요",
+			"en": "Cancellation failed · verify transaction",
+			"ja": "取消失敗・取引要確認",
+			"zh": "撤销失败 · 请核对交易"
+		},
+		"payment_approve_verify": {
+			"ko": "결제 실패 · 거래 확인 필요",
+			"en": "Payment failed · verify transaction",
+			"ja": "決済失敗・取引要確認",
+			"zh": "支付失败 · 请核对交易"
+		},
+		"payment_unknown": {
+			"ko": "결제 결과 확인 필요",
+			"en": "Payment result needs verification",
+			"ja": "決済結果の確認が必要",
+			"zh": "请核实支付结果"
+		},
+		"payment_not_sent": {
+			"ko": "요청 미전송 · 에이전트 확인",
+			"en": "Not sent · check the agent",
+			"ja": "未送信・エージェント確認",
+			"zh": "请求未发送 · 请检查支付客户端"
+		},
+		"payment_verify_before_retry": {
+			"ko": "거래내역 확인 후 재시도 · 중복 거래 주의",
+			"en": "Verify transaction before retry",
+			"ja": "再試行前に取引確認",
+			"zh": "请核对交易记录后再重试，避免重复交易"
+		},
+		"payment_retry_cancel": {
+			"ko": "거래 확인 후 다시 취소",
+			"en": "Verify and retry cancellation",
+			"ja": "取引確認後に再取消",
+			"zh": "核实交易后重新撤销"
+		},
+		"payment_retry_title": {
+			"ko": "취소 재시도 전 거래 확인",
+			"en": "Verify original payment",
+			"ja": "再取消前に取引確認",
+			"zh": "重试撤销前请核实交易"
+		},
+		"payment_retry_verify": {
+			"ko": "VAN 거래내역에서 미취소 확인 후 진행",
+			"en": "Proceed only if VAN shows not cancelled",
+			"ja": "VANで未取消を確認後に実行",
+			"zh": "请在 VAN 交易记录中确认尚未撤销后再继续"
+		},
+		"payment_retry_close": {
+			"ko": "닫기",
+			"en": "Close",
+			"ja": "閉じる",
+			"zh": "关闭"
+		},
+		"payment_retry_confirm": {
+			"ko": "미취소 확인 · 재취소",
+			"en": "Verified · retry",
+			"ja": "未取消確認・再取消",
+			"zh": "已确认未撤销 · 重新撤销"
+		},
+		"cart_cleared": {
+			"ko": "담은 상품을 비웠습니다",
+			"en": "Cart cleared",
+			"ja": "カートを空にしました",
+			"zh": "购物车已清空"
+		},
+		"printer_setup": {
+			"ko": "프린터 설정",
+			"en": "Printer settings",
+			"ja": "プリンター設定",
+			"zh": "打印机设置"
+		},
+		"printer_back": {
+			"ko": "돌아가기",
+			"en": "Back",
+			"ja": "戻る",
+			"zh": "返回"
+		},
+		"printer_receipt": {
+			"ko": "결제 영수증",
+			"en": "Payment receipt",
+			"ja": "決済レシート",
+			"zh": "支付小票"
+		},
+		"printer_kitchen": {
+			"ko": "주방 주문서",
+			"en": "Kitchen order",
+			"ja": "厨房注文票",
+			"zh": "后厨订单"
+		},
+		"printer_port": {
+			"ko": "시리얼 포트",
+			"en": "Serial port",
+			"ja": "シリアルポート",
+			"zh": "串口"
+		},
+		"printer_baud": {
+			"ko": "통신속도 (bps)",
+			"en": "Baud rate (bps)",
+			"ja": "通信速度 (bps)",
+			"zh": "波特率 (bps)"
+		},
+		"printer_off": {
+			"ko": "사용 안 함",
+			"en": "Off",
+			"ja": "無効",
+			"zh": "停用"
+		},
+		"printer_save": {
+			"ko": "프린터 설정 저장",
+			"en": "Save printers",
+			"ja": "プリンター設定を保存",
+			"zh": "保存打印机设置"
+		},
+		"printer_saved": {
+			"ko": "프린터 설정 저장 완료",
+			"en": "Printer settings saved",
+			"ja": "プリンター設定を保存しました",
+			"zh": "打印机设置已保存"
+		},
+		"printer_conflict": {
+			"ko": "동일 포트의 통신속도는 같아야 합니다",
+			"en": "Same port requires the same baud rate",
+			"ja": "同じポートは同じ通信速度に設定してください",
+			"zh": "同一串口必须使用相同的波特率"
+		},
+		"printer_hint": {
+			"ko": "장비에 설정된 통신속도와 동일하게 선택하세요.",
+			"en": "Match the baud rate configured on the device.",
+			"ja": "機器に設定された通信速度と一致させてください。",
+			"zh": "请选择与设备设置相同的波特率。"
+		},
+		"printer_logo": {
+			"ko": "영수증 로고",
+			"en": "Receipt logo",
+			"ja": "レシートロゴ",
+			"zh": "小票标志"
+		},
+		"printer_on": {
+			"ko": "사용",
+			"en": "On",
+			"ja": "有効",
+			"zh": "启用"
+		},
+		"printer_ready": {
+			"ko": "대기",
+			"en": "Ready",
+			"ja": "待機",
+			"zh": "待机"
+		},
+		"printer_pending": {
+			"ko": "송신 중",
+			"en": "Sending",
+			"ja": "送信中",
+			"zh": "发送中"
+		},
+		"printer_sent": {
+			"ko": "송신 완료",
+			"en": "Sent",
+			"ja": "送信済み",
+			"zh": "发送完成"
+		},
+		"printer_failed": {
+			"ko": "송신 실패",
+			"en": "Send failed",
+			"ja": "送信失敗",
+			"zh": "发送失败"
+		},
+		"printer_unknown": {
+			"ko": "송신 미확인 · 용지 확인",
+			"en": "Unconfirmed - check paper",
+			"ja": "未確認・用紙を確認",
+			"zh": "发送结果未知 · 请检查纸张"
+		},
+		"printer_busy": {
+			"ko": "출력 작업이 끝난 뒤 다시 시도하세요",
+			"en": "Wait for the print job to finish",
+			"ja": "印刷処理の完了をお待ちください",
+			"zh": "请等待打印完成后再试"
+		},
+		"printer_reprint": {
+			"ko": "영수증 출력",
+			"en": "Print receipt",
+			"ja": "レシート印刷",
+			"zh": "打印小票"
+		},
+		"printer_reprint_kitchen": {
+			"ko": "주방 주문서 재출력",
+			"en": "Reprint kitchen order",
+			"ja": "厨房注文票を再印刷",
+			"zh": "重打后厨订单"
+		},
+		"printer_not_sent": {
+			"ko": "미출력",
+			"en": "Not sent",
+			"ja": "未印刷",
+			"zh": "未打印"
+		},
+		"printer_verify": {
+			"ko": "승인 정보 저장 확인 필요",
+			"en": "Verify saved approval",
+			"ja": "承認情報の保存を確認",
+			"zh": "请核实授权信息是否已保存"
+		},
+		"printer_probe": {
+			"ko": "연결 확인용 출력",
+			"en": "Connection print",
+			"ja": "接続確認印刷",
+			"zh": "打印测试页"
+		},
+		"printer_probe_title": {
+			"ko": "프린터 연결 확인",
+			"en": "Printer connection check",
+			"ja": "プリンター接続確認",
+			"zh": "检查打印机连接"
+		},
+		"printer_probe_body": {
+			"ko": "이 용지가 보이면 프린터가 연결되어 있습니다.",
+			"en": "If this page prints the printer is connected.",
+			"ja": "この用紙が印刷されれば接続されています。",
+			"zh": "如已打印此页，说明打印机已连接。"
+		},
+		"printer_settings_info": {
+			"ko": "시리얼 연결 · 8N1 · 동일 포트 사용 가능",
+			"en": "Serial - 8N1 - shared port supported",
+			"ja": "シリアル接続・8N1・同一ポート可",
+			"zh": "串口连接 · 8N1 · 支持共用端口"
+		},
+		"printer_cancel": {
+			"ko": "카드 취소 전표",
+			"en": "Card cancellation",
+			"ja": "カード取消票",
+			"zh": "刷卡撤销凭条"
+		},
+		"brand_pos": {
+			"ko": "K1POS",
+			"en": "K1POS",
+			"ja": "K1POS",
+			"zh": "K1POS"
+		},
+		"operate": {
+			"ko": "매장 운영",
+			"en": "Store operations",
+			"ja": "店舗運営",
+			"zh": "门店运营"
+		},
+		"order_new": {
+			"ko": "주문",
+			"en": "Order",
+			"ja": "注文",
+			"zh": "点单"
+		},
+		"table_operate": {
+			"ko": "테이블 운영",
+			"en": "Tables",
+			"ja": "テーブル運営",
+			"zh": "餐桌管理"
+		},
+		"takeout": {
+			"ko": "포장·배달",
+			"en": "Takeaway / Delivery",
+			"ja": "持ち帰り・配達",
+			"zh": "打包·外送"
+		},
+		"history": {
+			"ko": "주문내역",
+			"en": "Order history",
+			"ja": "注文履歴",
+			"zh": "订单记录"
+		},
+		"management": {
+			"ko": "매장관리",
+			"en": "Management",
+			"ja": "店舗管理",
+			"zh": "门店管理"
+		},
+		"products": {
+			"ko": "상품목록",
+			"en": "Products",
+			"ja": "商品一覧",
+			"zh": "商品列表"
+		},
+		"customers": {
+			"ko": "고객관리",
+			"en": "Customers",
+			"ja": "顧客管理",
+			"zh": "顾客管理"
+		},
+		"all": {
+			"ko": "전체",
+			"en": "All",
+			"ja": "すべて",
+			"zh": "全部"
+		},
+		"select_table": {
+			"ko": "먼저 테이블을 선택하세요",
+			"en": "Select a table first",
+			"ja": "先にテーブルを選択",
+			"zh": "请先选择餐桌"
+		},
+		"empty_seat": {
+			"ko": "빈 자리",
+			"en": "Available",
+			"ja": "空席",
+			"zh": "空桌"
+		},
+		"in_order": {
+			"ko": "주문 중",
+			"en": "Ordering",
+			"ja": "注文中",
+			"zh": "点单中"
+		},
+		"registered": {
+			"ko": "주문등록",
+			"en": "Register order",
+			"ja": "注文登録",
+			"zh": "提交订单"
+		},
+		"order_sheet": {
+			"ko": "주문서",
+			"en": "Order sheet",
+			"ja": "注文書",
+			"zh": "点菜单"
+		},
+		"drag_hint": {
+			"ko": "그림을 주문서로 끌어 담거나 + 버튼을 누르세요",
+			"en": "Drag an item to the order, or tap +",
+			"ja": "商品を注文書へドラッグ、または + をタップ",
+			"zh": "将商品图片拖到点菜单，或点击 + 添加"
+		},
+		"drag_cart_hint": {
+			"ko": "손잡이를 끌어 순서를 바꿀 수 있습니다",
+			"en": "Drag the handle to swap rows",
+			"ja": "ハンドルをドラッグして行を入れ替え",
+			"zh": "拖动手柄可调整顺序"
+		},
+		"drop_here": {
+			"ko": "여기에 놓아 주문에 추가",
+			"en": "Drop here to add",
+			"ja": "ここにドロップして追加",
+			"zh": "松开以添加到订单"
+		},
+		"drop_swap": {
+			"ko": "여기에 놓아 순서 변경",
+			"en": "Drop here to swap",
+			"ja": "ここにドロップして入れ替え",
+			"zh": "松开以调整顺序"
+		},
+		"add_item": {
+			"ko": "추가",
+			"en": "Add",
+			"ja": "追加",
+			"zh": "添加"
+		},
+		"empty_cart": {
+			"ko": "선택한 상품이 없습니다",
+			"en": "No items selected",
+			"ja": "商品が選択されていません",
+			"zh": "尚未选择商品"
+		},
+		"card_pay": {
+			"ko": "카드결제",
+			"en": "Card payment",
+			"ja": "カード決済",
+			"zh": "刷卡支付"
+		},
+		"cash_pay": {
+			"ko": "현금결제",
+			"en": "Cash",
+			"ja": "現金",
+			"zh": "现金支付"
+		},
+		"easy_pay": {
+			"ko": "간편결제",
+			"en": "Quick pay",
+			"ja": "スマホ決済",
+			"zh": "快捷支付"
+		},
+		"not_connected": {
+			"ko": "미연동",
+			"en": "Not connected",
+			"ja": "未接続",
+			"zh": "未接入"
+		},
+		"not_supported_note": {
+			"ko": "이 결제수단은 아직 연동되지 않았습니다",
+			"en": "This payment method is not connected yet",
+			"ja": "この決済方法はまだ接続されていません",
+			"zh": "此支付方式尚未接入"
+		},
+		"total_due": {
+			"ko": "결제금액",
+			"en": "Amount due",
+			"ja": "お支払い額",
+			"zh": "应付金额"
+		},
+		"vat_included": {
+			"ko": "부가세 포함",
+			"en": "VAT included",
+			"ja": "税込",
+			"zh": "含增值税"
+		},
+		"view_order": {
+			"ko": "주문·승인내역",
+			"en": "Order and approval",
+			"ja": "注文・承認情報",
+			"zh": "订单及授权详情"
+		},
+		"approved": {
+			"ko": "승인 완료",
+			"en": "Approved",
+			"ja": "承認済み",
+			"zh": "已授权"
+		},
+		"cancelled": {
+			"ko": "취소 완료",
+			"en": "Cancelled",
+			"ja": "取消済み",
+			"zh": "已撤销"
+		},
+		"processing": {
+			"ko": "결제 처리 중",
+			"en": "Processing payment",
+			"ja": "決済処理中",
+			"zh": "支付处理中"
+		},
+		"check_terminal": {
+			"ko": "카드 단말기의 안내를 따라주세요",
+			"en": "Follow the card terminal instructions",
+			"ja": "カード端末の案内に従ってください",
+			"zh": "请按刷卡终端的提示操作"
+		},
+		"printing": {
+			"ko": "프린터로 전송 중",
+			"en": "Sending to printer",
+			"ja": "プリンターへ送信中",
+			"zh": "正在发送到打印机"
+		},
+		"print_note": {
+			"ko": "영수증·주방 주문서 순차 전송",
+			"en": "Receipt and kitchen slip are sent in sequence",
+			"ja": "レシート・厨房伝票を順次送信",
+			"zh": "将依次发送小票和后厨订单"
+		},
+		"paid_keep": {
+			"ko": "결제된 주문입니다. 새 주문은 주문내역에서 시작하세요",
+			"en": "Paid order. Start a new order from history.",
+			"ja": "決済済みです。新規注文は注文履歴から開始",
+			"zh": "订单已付款。请从订单记录中新建订单"
+		},
+		"undo_item": {
+			"ko": "마지막 상품 취소",
+			"en": "Remove last",
+			"ja": "最後の商品を削除",
+			"zh": "移除最后一项"
+		},
+		"clear_all": {
+			"ko": "전체취소",
+			"en": "Clear all",
+			"ja": "すべて取消",
+			"zh": "全部取消"
+		},
+		"choose_group": {
+			"ko": "테이블 구역",
+			"en": "Table area",
+			"ja": "テーブルエリア",
+			"zh": "餐桌区域"
+		},
+		"grid_view": {
+			"ko": "테이블 보기",
+			"en": "Table view",
+			"ja": "テーブル表示",
+			"zh": "餐桌视图"
+		},
+		"floor_view": {
+			"ko": "배치도 보기",
+			"en": "Floor plan",
+			"ja": "配置図",
+			"zh": "布局图"
+		},
+		"preferences": {
+			"ko": "언어·사운드",
+			"en": "Language / Sound",
+			"ja": "言語・サウンド",
+			"zh": "语言与音效"
+		},
+		"terminal_settings": {
+			"ko": "결제단말기",
+			"en": "Card terminal",
+			"ja": "決済端末",
+			"zh": "支付终端"
+		},
+		"printer_settings": {
+			"ko": "프린터",
+			"en": "Printers",
+			"ja": "プリンター",
+			"zh": "打印机"
+		},
+		"sound_volume": {
+			"ko": "효과음 볼륨",
+			"en": "Sound volume",
+			"ja": "効果音の音量",
+			"zh": "音效音量"
+		},
+		"mute": {
+			"ko": "음소거",
+			"en": "Mute",
+			"ja": "ミュート",
+			"zh": "静音"
+		},
+		"sound_preview": {
+			"ko": "소리 확인",
+			"en": "Test sound",
+			"ja": "音を確認",
+			"zh": "试听"
+		},
+		"reduce_motion": {
+			"ko": "애니메이션 줄이기",
+			"en": "Reduce motion",
+			"ja": "動きを減らす",
+			"zh": "减少动画"
+		},
+		"automatic_layout": {
+			"ko": "화면 방향에 맞춰 자동 전환",
+			"en": "Layout follows screen orientation",
+			"ja": "画面の向きに合わせて自動切替",
+			"zh": "根据屏幕方向自动切换"
+		},
+		"automatic_layout_note": {
+			"ko": "가로는 메뉴와 주문서를 나란히, 세로는 위아래로 배치합니다",
+			"en": "Menu and order sit side by side in landscape, stacked in portrait",
+			"ja": "横画面はメニューと注文を左右、縦画面は上下に配置",
+			"zh": "横屏时菜单与点菜单左右排列，竖屏时上下排列"
+		},
+		"pref_saved": {
+			"ko": "설정을 저장했습니다",
+			"en": "Settings saved",
+			"ja": "設定を保存しました",
+			"zh": "设置已保存"
+		},
+		"pref_failed": {
+			"ko": "설정 저장을 확인하지 못했습니다",
+			"en": "Settings save could not be verified",
+			"ja": "設定の保存を確認できませんでした",
+			"zh": "无法确认设置是否已保存"
+		},
+		"on": {
+			"ko": "켬",
+			"en": "On",
+			"ja": "オン",
+			"zh": "开"
+		},
+		"off": {
+			"ko": "끔",
+			"en": "Off",
+			"ja": "オフ",
+			"zh": "关"
+		},
+		"back": {
+			"ko": "돌아가기",
+			"en": "Back",
+			"ja": "戻る",
+			"zh": "返回"
+		},
+		"added": {
+			"ko": "주문에 추가했습니다",
+			"en": "Added to order",
+			"ja": "注文に追加しました",
+			"zh": "已添加到订单"
+		},
+		"reordered": {
+			"ko": "주문 순서를 바꿨습니다",
+			"en": "Order rows swapped",
+			"ja": "注文行を入れ替えました",
+			"zh": "已调整商品顺序"
+		},
+		"drag_cancelled": {
+			"ko": "드래그를 취소했습니다",
+			"en": "Drag cancelled",
+			"ja": "ドラッグを中止しました",
+			"zh": "已取消拖动"
+		},
+		"action_failed": {
+			"ko": "작업을 완료하지 못했습니다. 주문내역에서 상태를 확인하세요",
+			"en": "Check the order status before continuing",
+			"ja": "注文状態を確認してから操作してください",
+			"zh": "操作未完成，请在订单记录中核实状态"
+		},
+		"new_order_note": {
+			"ko": "결제·취소와 새 주문은 주문내역에서 관리합니다",
+			"en": "Manage approval, cancellation and new orders in history",
+			"ja": "承認・取消・新規注文は注文履歴で管理",
+			"zh": "请在订单记录中管理收款、撤销及新订单"
+		},
+		"server_order": {
+			"ko": "서버 주문조회",
+			"en": "Server orders",
+			"ja": "サーバー注文",
+			"zh": "查询服务器订单"
+		},
+		"tools": {
+			"ko": "운영 도구",
+			"en": "Tools",
+			"ja": "運営ツール",
+			"zh": "运营工具"
+		},
+		"technical": {
+			"ko": "연결 진단",
+			"en": "Connection details",
+			"ja": "接続情報",
+			"zh": "连接诊断"
+		},
+		"empty_tables": {
+			"ko": "조회된 테이블이 없습니다",
+			"en": "No tables were returned",
+			"ja": "テーブルがありません",
+			"zh": "未查到餐桌"
+		},
+		"empty_menu": {
+			"ko": "조회된 메뉴가 없습니다",
+			"en": "No menu items were returned",
+			"ja": "メニューがありません",
+			"zh": "未查到商品"
+		},
+		"empty_takeout": {
+			"ko": "이 구역에 포장·배달 항목이 없습니다",
+			"en": "No takeaway or delivery item in this area",
+			"ja": "このエリアに持ち帰り・配達項目がありません",
+			"zh": "该区域没有打包或外送项目"
+		},
+		"read_only_products": {
+			"ko": "상품명·가격은 서버에 등록된 메뉴를 사용합니다",
+			"en": "Names and prices use the server menu",
+			"ja": "商品名・価格はサーバーメニューを使用",
+			"zh": "商品名称和价格以服务器登记的菜单为准"
+		},
+		"local_summary": {
+			"ko": "이 기기의 결제내역",
+			"en": "Payments on this device",
+			"ja": "この端末の決済履歴",
+			"zh": "本机支付记录"
+		},
+		"sales_unlinked": {
+			"ko": "매출 집계 서버가 연결되지 않았습니다",
+			"en": "Sales reporting is not connected",
+			"ja": "売上集計サーバーは未接続です",
+			"zh": "尚未连接销售汇总服务器"
+		},
+		"sales_open_receipts": {
+			"ko": "이 기기의 승인·취소 내역을 확인할 수 있습니다",
+			"en": "View approvals and cancellations on this device",
+			"ja": "この端末の承認・取消履歴を確認できます",
+			"zh": "可查看本机的授权和撤销记录"
+		},
+		"customer_unlinked": {
+			"ko": "고객관리 서버가 연결되지 않았습니다",
+			"en": "Customer management is not connected",
+			"ja": "顧客管理サーバーは未接続です",
+			"zh": "尚未连接顾客管理服务器"
+		},
+		"layout_active": {
+			"ko": "선택한 테이블의 주문이 자동 저장됩니다",
+			"en": "Orders are saved for the selected table",
+			"ja": "選択したテーブルの注文を自動保存",
+			"zh": "所选餐桌的订单将自动保存"
+		},
+		"security_note": {
+			"ko": "로그인한 매장의 메뉴와 테이블을 불러옵니다",
+			"en": "Load the signed-in stores menu and tables",
+			"ja": "ログイン店舗のメニューとテーブルを読み込みます",
+			"zh": "加载当前登录门店的菜单和餐桌"
+		},
+		"quick_start": {
+			"ko": "오늘의 운영을 시작하세요",
+			"en": "Ready for service",
+			"ja": "今日の営業を始めましょう",
+			"zh": "开始今天的营业吧"
+		},
+		"view_receipts": {
+			"ko": "영수증 내역",
+			"en": "Receipts",
+			"ja": "レシート履歴",
+			"zh": "小票记录"
+		},
+		"items": {
+			"ko": "개 상품",
+			"en": "items",
+			"ja": "商品",
+			"zh": "件商品"
+		},
+		"registered_ok": {
+			"ko": "주문을 등록했습니다",
+			"en": "Order registered",
+			"ja": "注文を登録しました",
+			"zh": "订单已提交"
+		},
+		"other_category": {
+			"ko": "기타",
+			"en": "Other",
+			"ja": "その他",
+			"zh": "其他"
+		},
+		"paid_table": {
+			"ko": "결제 완료",
+			"en": "Paid",
+			"ja": "決済済み",
+			"zh": "已付款"
+		},
+		"cancelled_table": {
+			"ko": "취소된 주문",
+			"en": "Cancelled order",
+			"ja": "取消済み注文",
+			"zh": "已取消的订单"
+		},
+		"cat_required": {
+			"ko": "설정에서 8자리 CAT ID를 저장하세요",
+			"en": "Save the 8-digit CAT ID in settings",
+			"ja": "設定で8桁のCAT IDを保存してください",
+			"zh": "请在设置中保存 8 位 CAT ID"
+		},
+		"items_required": {
+			"ko": "먼저 상품을 주문에 추가하세요",
+			"en": "Add items to the order first",
+			"ja": "先に商品を注文に追加してください",
+			"zh": "请先将商品添加到订单"
+		},
+		"menu_total": {
+			"ko": "등록 메뉴",
+			"en": "Menu items",
+			"ja": "登録メニュー",
+			"zh": "已登记商品"
+		},
+		"group_total": {
+			"ko": "테이블 구역",
+			"en": "Table areas",
+			"ja": "テーブルエリア",
+			"zh": "餐桌区域"
+		},
+		"server_orders_total": {
+			"ko": "조회 주문",
+			"en": "Server orders",
+			"ja": "照会注文",
+			"zh": "查到的订单"
+		},
+		"connection_error": {
+			"ko": "서버 연결을 확인해 주세요",
+			"en": "Check the server connection",
+			"ja": "サーバー接続を確認してください",
+			"zh": "请检查服务器连接"
+		},
+		"serial_allow": {
+			"ko": "프린터 연결 허용",
+			"en": "Allow printer access",
+			"ja": "プリンター接続を許可",
+			"zh": "允许连接打印机"
+		},
+		"serial_allow_note": {
+			"ko": "장치를 허용한 뒤 아래 포트 버튼에서 선택하세요",
+			"en": "Allow a device, then select its port below",
+			"ja": "端末を許可してから下のポートを選択",
+			"zh": "授权设备后，请点击下方按钮选择端口"
+		},
+		"stress_ready" : {
+			"ko": "테스트 설정 후 연결 확인을 눌러 주세요.",
+			"en": "Choose a test scope, then check the connection.",
+			"ja": "テスト設定後、接続を確認してください。",
+			"zh": "完成测试设置后，请点击检查连接。"
+		},
+		"stress_checking" : {
+			"ko": "현재 로그인한 서버의 조회 API를 확인합니다.",
+			"en": "Checking the current read API.",
+			"ja": "ログイン先の照会APIを確認中です。",
+			"zh": "正在检查当前登录服务器的查询 API。"
+		},
+		"stress_only_test" : {
+			"ko": "T 또는 LB03에 로그인한 뒤 실행해 주세요.",
+			"en": "Sign in to T or LB03 to run this test.",
+			"ja": "T または LB03 にログインしてください。",
+			"zh": "请先登录 T 或 LB03 再运行测试。"
+		},
+		"stress_input_required" : {
+			"ko": "시험 테이블을 선택하고 매장 상품 목록을 확인하세요.",
+			"en": "Choose a test table and check the menu list.",
+			"ja": "試験卓と商品一覧を確認してください。",
+			"zh": "请选择测试餐桌，并核对门店商品列表。"
+		},
+		"stress_busy" : {
+			"ko": "진행 중인 요청이 끝난 후 다시 시도해 주세요.",
+			"en": "Wait for the current request to finish.",
+			"ja": "処理中のリクエストが完了するまでお待ちください。",
+			"zh": "请等待当前请求结束后再试。"
+		},
+		"stress_connected" : {
+			"ko": "연결 확인 완료. 실행하면 테스트 주문이 실제로 저장됩니다.",
+			"en": "Connected. Running a write scenario creates real test orders.",
+			"ja": "接続確認済み。書き込みテストは実際に注文を保存します。",
+			"zh": "已连接。运行测试将实际保存测试订单。"
+		},
+		"stress_starting" : {
+			"ko": "테스트 실행을 준비하고 있습니다.",
+			"en": "Preparing the test run.",
+			"ja": "テストの開始を準備しています。",
+			"zh": "正在准备测试。"
+		},
+		"stress_running" : {
+			"ko": "주문 의도와 API 응답을 비교하고 있습니다.",
+			"en": "Comparing intended orders with API results.",
+			"ja": "注文内容とAPI応答を比較中です。",
+			"zh": "正在对比预期订单与 API 响应。"
+		},
+		"stress_stopping" : {
+			"ko": "새 요청을 멈추고 진행 중인 요청을 확인합니다.",
+			"en": "Stopping dispatch and checking pending requests.",
+			"ja": "新規送信を止め処理中の要求を確認します。",
+			"zh": "已停止发送新请求，正在检查进行中的请求。"
+		},
+		"stress_stopped" : {
+			"ko": "중단했습니다. 저장된 테스트 주문은 확인용으로 남습니다.",
+			"en": "Stopped. Saved test orders remain for inspection.",
+			"ja": "停止しました。保存済みのテスト注文は確認用に残ります。",
+			"zh": "测试已停止。已保存的测试订单将保留以供核查。"
+		},
+		"stress_complete" : {
+			"ko": "실행 종료 · 원장과 모의 출력은 별도 확인하세요.",
+			"en": "Run ended. Check the ledger and mock prints separately.",
+			"ja": "実行終了。台帳と模擬印刷は別途確認してください。",
+			"zh": "运行结束 · 请另行核对账簿和模拟打印结果。"
+		},
+		"stress_mismatch" : {
+			"ko": "수량 불일치를 발견했습니다. DB 근거를 확인해 주세요.",
+			"en": "A quantity mismatch was detected. Check the DB evidence.",
+			"ja": "数量の不一致を検出しました。DBの根拠を確認してください。",
+			"zh": "检测到数量不一致，请核查数据库记录。"
+		},
+		"stress_recovery" : {
+			"ko": "서버 처리 결과가 불명확합니다. 새 주문을 보내지 않고 DB 확인이 필요합니다.",
+			"en": "The server outcome is uncertain. Verify the DB before any new write.",
+			"ja": "サーバーの処理結果が不明です。新規送信を止めてDBを確認してください。",
+			"zh": "服务器处理结果不明。请先核查数据库，暂勿发送新订单。"
+		},
+		"stress_reconciling" : {
+			"ko": "응답을 받지 못했습니다. 재전송하지 않고 서버 실행 상태를 조회합니다.",
+			"en": "No response received. Checking server state without replaying the write.",
+			"ja": "応答がありません。書き込みを再送せずサーバーの状態を照会します。",
+			"zh": "未收到响应。正在查询服务器处理状态，不会重复发送请求。"
+		},
+		"stress_context_changed" : {
+			"ko": "로그인 매장이나 서버가 변경되어 새 요청을 중단했습니다.",
+			"en": "The account or server changed; new test requests were stopped.",
+			"ja": "店舗またはサーバーが変更されたため、新規送信を停止しました。",
+			"zh": "登录门店或服务器已更改，已停止发送新请求。"
+		},
+		"stress_verify" : {
+			"ko": "주문 API를 다시 조회합니다.",
+			"en": "Reading the order API again.",
+			"ja": "注文APIを再照会しています。",
+			"zh": "正在重新查询订单 API。"
+		},
+		"stress_saved" : {
+			"ko": "현재 결과 저장을 요청했습니다. assets-rem의 stress 폴더에서 확인하세요.",
+			"en": "Requested saving the current result in assets-rem/stress.",
+			"ja": "現在の結果をassets-rem/stressへ保存するよう要求しました。",
+			"zh": "已请求保存当前结果，请查看 assets-rem 下的 stress 文件夹。"
+		},
+		"stress_no_run" : {
+			"ko": "먼저 테스트를 실행해 주세요.",
+			"en": "Run a test first.",
+			"ja": "先にテストを実行してください。",
+			"zh": "请先运行测试。"
+		},
+		"stress_schema" : {
+			"ko": "서버 응답의 실행 ID 또는 상태가 맞지 않습니다. 전송을 중단했습니다.",
+			"en": "The response run ID or state is invalid. Sending was stopped.",
+			"ja": "応答の実行IDまたは状態が不正なため送信を停止しました。",
+			"zh": "服务器返回的运行 ID 或状态不符，已停止发送。"
+		},
+		"stress_nonce" : {
+			"ko": "실행 ID를 확인할 수 없습니다.",
+			"en": "Run ID unavailable.",
+			"ja": "実行IDを確認できません。",
+			"zh": "无法确认运行 ID。"
+		},
+		"stress_missing_endpoint" : {
+			"ko": "시험 서버의 API 경로와 배포 버전을 확인하세요.",
+			"en": "Check the deployed API path and version.",
+			"ja": "APIパスと配置バージョンを確認してください。",
+			"zh": "请检查测试服务器的 API 路径和部署版本。"
+		},
+		"stress_unauthorized" : {
+			"ko": "로그인 세션과 서버 권한을 확인하세요.",
+			"en": "Check session and permissions.",
+			"ja": "ログインと権限を確認してください。",
+			"zh": "请检查登录会话和服务器权限。"
+		},
+		"stress_transport" : {
+			"ko": "통신에 실패했습니다. HTTP 상태와 서버 설정을 확인해 주세요.",
+			"en": "Communication failed. Check the HTTP status and server settings.",
+			"ja": "通信に失敗しました。HTTP状態とサーバー設定を確認してください。",
+			"zh": "通信失败，请检查 HTTP 状态和服务器设置。"
+		},
+		"stress_runtime" : {
+			"ko": "REST POST 요청이 시작되지 않았습니다. 제이앱 네트워크 모듈을 확인해 주세요.",
+			"en": "The REST POST did not start. Check the ZayApp network module.",
+			"ja": "REST POSTが開始されません。ZayAppの通信モジュールを確認してください。",
+			"zh": "REST POST 请求未启动，请检查 ZayApp 网络模块。"
+		},
+		"stress_suite" : {
+			"ko": "노드 상세알람 · PHP REST 검증",
+			"en": "Node and REST checks",
+			"ja": "詳細通知・PHP REST 検証",
+			"zh": "Node 详细通知与 PHP REST 验证"
+		},
+		"stress_load_error" : {
+			"ko": "검증 리소스 불일치 · 12월 21일 패치의 위젯 파일을 함께 적용하세요.",
+			"en": "Plan missing. Install the complete widget patch.",
+			"ja": "検証データがありません。パッチ一式を適用してください。",
+			"zh": "验证资源不匹配 · 请同时安装 12 月 21 日补丁中的所有组件文件。"
+		},
+		"stress_busy_case" : {
+			"ko": "실행 또는 CT 관측을 먼저 종료하세요.",
+			"en": "End the current run or CT observation.",
+			"ja": "実行またはCT観測を終了してください。",
+			"zh": "请先结束当前运行或 CT 监测。"
+		},
+		"stress_watch" : {
+			"ko": "CT 관측 시작",
+			"en": "Observe CT",
+			"ja": "CT観測開始",
+			"zh": "开始 CT 监测"
+		},
+		"stress_end_watch" : {
+			"ko": "관측 저장",
+			"en": "Save CT",
+			"ja": "観測保存",
+			"zh": "保存监测结果"
+		},
+		"stress_hold" : {
+			"ko": "보류",
+			"en": "Hold",
+			"ja": "保留",
+			"zh": "待定"
+		},
+		"stress_pass" : {
+			"ko": "수동 통과",
+			"en": "Pass (manual)",
+			"ja": "手動合格",
+			"zh": "手动通过"
+		},
+		"stress_fail" : {
+			"ko": "수동 실패",
+			"en": "Fail (manual)",
+			"ja": "手動失敗",
+			"zh": "手动失败"
+		},
+		"stress_not_run" : {
+			"ko": "미실행",
+			"en": "Not run",
+			"ja": "未実行",
+			"zh": "未运行"
+		},
+		"stress_list" : {
+			"ko": "목록",
+			"en": "List",
+			"ja": "一覧",
+			"zh": "列表"
+		},
+		"stress_prev" : {
+			"ko": "이전",
+			"en": "Prev",
+			"ja": "前へ",
+			"zh": "上一页"
+		},
+		"stress_next" : {
+			"ko": "다음",
+			"en": "Next",
+			"ja": "次へ",
+			"zh": "下一页"
+		},
+		"stress_save_err" : {
+			"ko": "저장 실패 · JSON 내보내기와 저장 위치를 확인하세요.",
+			"en": "Save failed. Check JSON export.",
+			"ja": "保存失敗。JSON出力先を確認してください。",
+			"zh": "保存失败 · 请检查 JSON 导出和保存位置。"
+		},
+		"stress_path_hold" : {
+			"ko": "경로 확인 전에는 보류만 기록할 수 있습니다.",
+			"en": "Path unverified. Hold only.",
+			"ja": "経路未確認。保留のみです。",
+			"zh": "核实路径前只能标记为待定。"
+		},
+		"stress_ct_needed" : {
+			"ko": "CT 로그인과 JSON 내보내기 지원 여부를 확인하세요.",
+			"en": "Check CT login and JSON export support.",
+			"ja": "CTログインとJSON出力を確認してください。",
+			"zh": "请检查 CT 登录状态及 JSON 导出支持情况。"
+		},
+		"stress_t_needed" : {
+			"ko": "새 조회 프로필은 T 서버 로그인 후 실행하세요.",
+			"en": "Sign in to T for read profiles.",
+			"ja": "照会はTにログインしてください。",
+			"zh": "请先登录 T 服务器，再运行新的查询配置。"
+		},
+		"stress_saved_case" : {
+			"ko": "기록 저장",
+			"en": "Saved",
+			"ja": "記録保存",
+			"zh": "保存记录"
+		},
+		"stress_stop_fixed" : {
+			"ko": "불일치 시 중단",
+			"en": "Stop on mismatch",
+			"ja": "不一致で停止",
+			"zh": "不一致时停止"
+		},
+		"stress_guide" : {
+			"ko": "표시된 시험 조건을 확인하세요. 외부 시험과 독립 원장은 직접 대조한 뒤 판정합니다.",
+			"en": "Check the setup and verify external evidence before grading.",
+			"ja": "条件と外部証跡を確認してから判定してください。",
+			"zh": "请核对测试条件，人工比对外部测试和独立账簿后再判定。"
+		},
+		"stress_select" : {
+			"ko": "항목을 눌러 절차와 판정 기준을 확인하세요.",
+			"en": "Select a case for steps and checks.",
+			"ja": "項目を選択し手順と基準を確認してください。",
+			"zh": "点击测试项可查看步骤和判定标准。"
+		},
+		"stress_readonly" : {
+			"ko": "조회 전용",
+			"en": "Read only",
+			"ja": "照会専用",
+			"zh": "只读"
+		},
+		"stress_ct_note" : {
+			"ko": "CT 관측은 이 단말의 실제 조회와 상세 반영을 기록합니다.",
+			"en": "Observing actual CT reads and detail updates.",
+			"ja": "CT照会と詳細反映を記録しています。",
+			"zh": "CT 监测会记录本机的实际查询和详情应用情况。"
+		},
+		"stress_scenarios" : {
+			"ko": "시험 시나리오",
+			"en": "Scenarios",
+			"ja": "シナリオ",
+			"zh": "测试场景"
+		},
+		"stress_filter" : {
+			"ko": "필터",
+			"en": "Filter",
+			"ja": "絞り込み",
+			"zh": "筛选"
+		},
+		"stress_clearall" : {
+			"ko": "전부 해제",
+			"en": "Clear all",
+			"ja": "全解除",
+			"zh": "全部取消选择"
+		},
+		"stress_checkall" : {
+			"ko": "목록 선택",
+			"en": "Select list",
+			"ja": "一覧選択",
+			"zh": "选中列表"
+		},
+		"stress_uncheck" : {
+			"ko": "목록 해제",
+			"en": "Clear list",
+			"ja": "一覧解除",
+			"zh": "取消选中列表"
+		},
+		"stress_picked" : {
+			"ko": "선택만",
+			"en": "Selected",
+			"ja": "選択済み",
+			"zh": "仅已选"
+		},
+		"stress_reset" : {
+			"ko": "초기화",
+			"en": "Reset",
+			"ja": "初期化",
+			"zh": "重置"
+		},
+		"stress_apply" : {
+			"ko": "적용",
+			"en": "Apply",
+			"ja": "適用",
+			"zh": "应用"
+		},
+		"stress_cancel" : {
+			"ko": "닫기",
+			"en": "Close",
+			"ja": "閉じる",
+			"zh": "关闭"
+		},
+		"stress_more" : {
+			"ko": "상세  ›",
+			"en": "Details  ›",
+			"ja": "詳細  ›",
+			"zh": "详情  ›"
+		},
+		"stress_search" : {
+			"ko": "ID · 제목 · PHP 경로 검색",
+			"en": "ID, title or PHP path",
+			"ja": "ID・名称・PHP検索",
+			"zh": "搜索 ID、标题或 PHP 路径"
+		},
+		"stress_empty" : {
+			"ko": "검색 결과가 없습니다. 필터에서 초기화를 눌러주세요.",
+			"en": "No results. Reset the filters.",
+			"ja": "該当なし。フィルターを初期化してください。",
+			"zh": "无匹配结果，请在筛选器中点击重置。"
+		},
+		"stress_pending" : {
+			"ko": "선택 확인",
+			"en": "Review",
+			"ja": "選択確認",
+			"zh": "确认选择"
+		},
+		"stress_export" : {
+			"ko": "선택 저장",
+			"en": "Export",
+			"ja": "選択保存",
+			"zh": "保存所选项"
+		},
+		"stress_inspect" : {
+			"ko": "관측·자료 열기",
+			"en": "Review cases",
+			"ja": "観測・確認",
+			"zh": "查看监测和资料"
+		},
+		"stress_backsel" : {
+			"ko": "목록으로",
+			"en": "Back",
+			"ja": "戻る",
+			"zh": "返回列表"
+		},
+		"stress_showall" : {
+			"ko": "전체 보기",
+			"en": "Show all",
+			"ja": "すべて",
+			"zh": "查看全部"
+		},
+		"stress_switchon" : {
+			"ko": "선택 ON",
+			"en": "Selected",
+			"ja": "選択 ON",
+			"zh": "已选"
+		},
+		"stress_switchoff" : {
+			"ko": "선택 OFF",
+			"en": "Select",
+			"ja": "選択 OFF",
+			"zh": "未选"
+		},
+		"stress_ct_stop" : {
+			"ko": "관측 저장",
+			"en": "Save CT",
+			"ja": "観測保存",
+			"zh": "保存监测结果"
+		},
+		"stress_view_rows" : {
+			"ko": "선택 항목 보기",
+			"en": "View selected",
+			"ja": "選択一覧",
+			"zh": "查看所选项"
+		},
+		"stress_exported" : {
+			"ko": "선택 파일 저장 완료",
+			"en": "Selection saved",
+			"ja": "選択保存完了",
+			"zh": "所选项已保存到文件"
+		},
+		"stress_preflight" : {
+			"ko": "실행할 시험과 관측·자료 항목을 확인하세요.",
+			"en": "Review selected actions.",
+			"ja": "実行内容を確認してください。",
+			"zh": "请核对待运行的测试及监测和资料项目。"
+		},
+		"stress_nothing" : {
+			"ko": "먼저 시험 카드를 선택하세요.",
+			"en": "Select at least one case.",
+			"ja": "先に選択してください。",
+			"zh": "请先选择测试卡片。"
+		},
+		"stress_menu_random" : {
+			"ko": "메뉴 랜덤",
+			"en": "Random menu",
+			"ja": "商品ランダム",
+			"zh": "随机商品"
+		},
+		"stress_menu_manual" : {
+			"ko": "메뉴 직접 선택",
+			"en": "Choose menu",
+			"ja": "商品を選択",
+			"zh": "手动选择商品"
+		},
+		"stress_menu_draw" : {
+			"ko": "시작 시 랜덤",
+			"en": "Random at start",
+			"ja": "開始時に抽選",
+			"zh": "开始时随机选择"
+		},
+		"stress_menu_info" : {
+			"ko": "같은 주문과 재전송은 동일 상품",
+			"en": "Same item during a retry",
+			"ja": "同一注文と再送は同じ商品",
+			"zh": "同一订单重发时使用相同商品"
+		},
+		"stress_menu_unavailable" : {
+			"ko": "선택 불가",
+			"en": "Unavailable",
+			"ja": "選択不可",
+			"zh": "不可选"
+		},
+		"stress_choose_b" : {
+			"ko": "다른 상품 B 선택",
+			"en": "Pick another item B",
+			"ja": "別の商品Bを選択",
+			"zh": "另选商品 B"
+		},
+		"stress_auto_b" : {
+			"ko": "B · 다른 메뉴 랜덤",
+			"en": "B · random other item",
+			"ja": "B・別商品を抽選",
+			"zh": "B · 随机选其他商品"
+		}
+	},
+	"mode": "live_readonly",
+	"api": {
+		"servers": [
+			{
+				"id": "T",
+				"url": "https://www.ttos-arena.com"
+			},
+			{
+				"id": "LB03",
+				"url": "https://lb03.kmenu.co.kr"
+			}
+		]
+	},
+	"translate": {
+		"apos": "'",
+		"title": {
+			"ko": "언어 선택",
+			"en": "Select language",
+			"ja": "言語を選択",
+			"zh": "选择语言"
+		},
+		"ko": {
+			"ko": "대한민국",
+			"en": "South Korea",
+			"ja": "韓国",
+			"zh": "韩国"
+		},
+		"en": {
+			"ko": "미국",
+			"en": "United States",
+			"ja": "アメリカ",
+			"zh": "美国"
+		},
+		"ja": {
+			"ko": "일본",
+			"en": "Japan",
+			"ja": "日本",
+			"zh": "日本"
+		},
+		"zh": {
+			"ko": "중국",
+			"en": "China",
+			"ja": "中国",
+			"zh": "中国"
+		},
+		"ready": {
+			"ko": "메뉴 번역 완료",
+			"en": "Menu translations ready",
+			"ja": "メニューの翻訳が完了しました",
+			"zh": "菜单已翻译"
+		},
+		"original": {
+			"ko": "한국어는 원문으로 표시합니다",
+			"en": "Korean shows the original menu",
+			"ja": "韓国語では原文を表示します",
+			"zh": "韩语显示原文"
+		},
+		"loading": {
+			"ko": "메뉴 번역 중…",
+			"en": "Translating menu…",
+			"ja": "メニューを翻訳中…",
+			"zh": "正在翻译菜单…"
+		},
+		"failed": {
+			"ko": "저장된 번역 또는 원문을 표시합니다",
+			"en": "Showing cached or original names",
+			"ja": "保存済みの訳または原文を表示中",
+			"zh": "正在显示缓存译文或原文"
+		},
+		"retry": {
+			"ko": "다시 시도",
+			"en": "Retry",
+			"ja": "再試行",
+			"zh": "重试"
+		},
+		"safety": {
+			"ko": "개발용 · 매장 암호가 localhost 요청 로그에 남을 수 있습니다.",
+			"en": "Test only · localhost request logs may contain the store password.",
+			"ja": "開発用 · localhost のログに店舗パスワードが残る場合があります。",
+			"zh": "仅供开发 · localhost 请求日志可能会记录门店密码。"
+		}
+	}
+}

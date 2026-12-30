@@ -1,0 +1,11 @@
+﻿{
+	"list": [
+		{
+			"title": "K1QC",
+			"script": "k1qc.zay",
+			"dom": "k1qc"
+		}
+	],
+	"focus": -1,
+	"version": "zayapp_deck_v1"
+}

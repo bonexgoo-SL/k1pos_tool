@@ -1,0 +1,12 @@
+{
+	"list" :
+	[
+		{
+			"title" : "K1O",
+			"script" : "k1order.zay",
+			"dom" : "k1order"
+		}
+	],
+	"focus" : -1,
+	"version" : "zayapp_deck_v1"
+}
