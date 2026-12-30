@@ -1,8 +1,8 @@
 ﻿{
 	"addw": "0",
 	"createtime": "2026-12-21/13:26:00",
-	"savetime": "2026-12-29/13:25:00",
-	"savecount": "37",
+	"savetime": "2026-12-30/10:54:00",
+	"savecount": "38",
 	"expanded": "1",
 	"posx": "0",
 	"posy": "0",
@@ -1393,7 +1393,7 @@
 											"stable": "0",
 											"compvalues": [
 												[
-													"'0.7.8' @ 'd.k1qc.data.version'",
+													"'0.7.9' @ 'd.k1qc.data.version'",
 													"leftmiddle",
 													"right"
 												]
@@ -1468,7 +1468,7 @@
 					"expanded": "1",
 					"stable": "0",
 					"compvalues": [
-						"if((qc_show == 1) [and] (qc_scale >= 0.69))",
+						"if((qc_show == 1) [and] (qc_lowerSizer == 0))",
 						[
 							"227",
 							"6",
@@ -1480,7 +1480,7 @@
 						[
 							"227",
 							"2",
-							"qc_titleSpan",
+							"pW - 737 - (108 * qc_admin)",
 							"27",
 							"true"
 						],
@@ -1548,7 +1548,7 @@
 					"stable": "0",
 					"compvalues": [
 						[
-							"pW - 498",
+							"pW - 498 - (108 * qc_admin)",
 							"2",
 							"199",
 							"27",
@@ -1615,6 +1615,157 @@
 					"addw": "0",
 					"expanded": "1",
 					"stable": "0",
+					"compid": "879009",
+					"compvalues": [
+						"if((qc_admin == 1) [and] (qc_show == 1) [and] (qc_lowerSizer == 1))",
+						[
+							"pW - 397",
+							"2",
+							"98",
+							"25",
+							"true"
+						],
+						"elif(qc_admin == 1)",
+						[
+							"pW - 397",
+							"14",
+							"98",
+							"30",
+							"true"
+						],
+						"endif"
+					],
+					"ui": [
+						{
+							"compname": "hexcolor",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879002",
+							"compvalues": [
+								[
+									"#655539"
+								]
+							],
+							"ui": [
+								{
+									"compname": "jump",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879001",
+									"uiname": "qc_sizeRound",
+									"posx": "22550",
+									"posy": "1892"
+								}
+							],
+							"posx": "21660",
+							"posy": "1892"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879005",
+							"compvalues": [
+								[
+									"1",
+									"1",
+									"pW - 2",
+									"pH - 2",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879004",
+									"compvalues": [
+										[
+											"#342E24"
+										]
+									],
+									"ui": [
+										{
+											"compname": "jump",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879003",
+											"uiname": "qc_sizeRound",
+											"posx": "23440",
+											"posy": "2128"
+										}
+									],
+									"posx": "22550",
+									"posy": "2128"
+								}
+							],
+							"posx": "21660",
+							"posy": "2128"
+						},
+						{
+							"compname": "hexcolor",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879008",
+							"compvalues": [
+								[
+									"#FFD693"
+								]
+							],
+							"ui": [
+								{
+									"compname": "font",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879007",
+									"compvalues": [
+										[
+											"1.167",
+											"'SUIT.SemiBold'"
+										]
+									],
+									"ui": [
+										{
+											"compname": "text",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879006",
+											"compvalues": [
+												[
+													"'' @ (qc_dict + 'UI_TARGET_ADMIN')",
+													"centermiddle",
+													"right"
+												]
+											],
+											"posx": "23440",
+											"posy": "2364"
+										}
+									],
+									"posx": "22550",
+									"posy": "2364"
+								}
+							],
+							"posx": "21660",
+							"posy": "2364"
+						}
+					],
+					"posx": "20770",
+					"posy": "1892"
+				},
+				{
+					"compname": "xywh",
+					"addw": "0",
+					"expanded": "1",
+					"stable": "0",
 					"compvalues": [
 						"if(((qc_uiLocked == 1) [or] (qc_cap != 1)) == 0)",
 						[
@@ -1633,7 +1784,7 @@
 							"stable": "0",
 							"compid": "855040",
 							"posx": "21660",
-							"posy": "1892"
+							"posy": "2600"
 						},
 						{
 							"compname": "hexcolor",
@@ -1656,7 +1807,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "2044"
+									"posy": "2752"
 								}
 							],
 							"compvalues": [
@@ -1675,7 +1826,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "2044"
+							"posy": "2752"
 						},
 						{
 							"compname": "xywh",
@@ -1732,19 +1883,19 @@
 														]
 													],
 													"posx": "24330",
-													"posy": "2520"
+													"posy": "3228"
 												}
 											],
 											"posx": "23440",
-											"posy": "2520"
+											"posy": "3228"
 										}
 									],
 									"posx": "22550",
-									"posy": "2520"
+									"posy": "3228"
 								}
 							],
 							"posx": "21660",
-							"posy": "2520"
+							"posy": "3228"
 						},
 						{
 							"compname": "else",
@@ -1753,7 +1904,7 @@
 							"stable": "0",
 							"compid": "855041",
 							"posx": "21660",
-							"posy": "2756"
+							"posy": "3464"
 						},
 						{
 							"compname": "hexcolor",
@@ -1776,7 +1927,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "2908"
+									"posy": "3616"
 								}
 							],
 							"compvalues": [
@@ -1795,7 +1946,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "2908"
+							"posy": "3616"
 						},
 						{
 							"compname": "xywh",
@@ -1852,19 +2003,19 @@
 														]
 													],
 													"posx": "24330",
-													"posy": "3384"
+													"posy": "4092"
 												}
 											],
 											"posx": "23440",
-											"posy": "3384"
+											"posy": "4092"
 										}
 									],
 									"posx": "22550",
-									"posy": "3384"
+									"posy": "4092"
 								}
 							],
 							"posx": "21660",
-							"posy": "3384"
+							"posy": "4092"
 						},
 						{
 							"compname": "endif",
@@ -1873,12 +2024,12 @@
 							"stable": "0",
 							"compid": "855042",
 							"posx": "21660",
-							"posy": "3620"
+							"posy": "4328"
 						}
 					],
 					"compid": "820051",
 					"posx": "20770",
-					"posy": "1892",
+					"posy": "2600",
 					"uiname": "qc_btn_connect",
 					"onclick": [
 						"ifoutreleased",
@@ -1952,11 +2103,11 @@
 												]
 											],
 											"posx": "23440",
-											"posy": "3772"
+											"posy": "4480"
 										}
 									],
 									"posx": "22550",
-									"posy": "3772"
+									"posy": "4480"
 								},
 								{
 									"compname": "line",
@@ -1991,11 +2142,11 @@
 										"endif"
 									],
 									"posx": "22550",
-									"posy": "4008"
+									"posy": "4716"
 								}
 							],
 							"posx": "21660",
-							"posy": "3772"
+							"posy": "4480"
 						},
 						{
 							"compname": "xywh",
@@ -2052,23 +2203,23 @@
 														]
 													],
 													"posx": "24330",
-													"posy": "4444"
+													"posy": "5152"
 												}
 											],
 											"posx": "23440",
-											"posy": "4444"
+											"posy": "5152"
 										}
 									],
 									"posx": "22550",
-									"posy": "4444"
+									"posy": "5152"
 								}
 							],
 							"posx": "21660",
-							"posy": "4444"
+							"posy": "5152"
 						}
 					],
 					"posx": "20770",
-					"posy": "3772"
+					"posy": "4480"
 				},
 				{
 					"compname": "xywh",
@@ -2077,7 +2228,7 @@
 					"stable": "0",
 					"compid": "841004",
 					"compvalues": [
-						"if((qc_show == 1) [and] (qc_scale < 0.69))",
+						"if((qc_show == 1) [and] (qc_lowerSizer == 1))",
 						[
 							"227",
 							"29",
@@ -2085,11 +2236,11 @@
 							"26",
 							"true"
 						],
-						"elif((qc_show == 1) [and] (qc_scale >= 0.69))",
+						"elif((qc_show == 1) [and] (qc_lowerSizer == 0))",
 						[
 							"227",
 							"38",
-							"pW - 737",
+							"pW - 737 - (108 * qc_admin)",
 							"19",
 							"true"
 						],
@@ -2123,7 +2274,7 @@
 									"stable": "0",
 									"compid": "841002",
 									"compvalues": [
-										"if((qc_show == 1) [and] (qc_scale >= 0.69))",
+										"if((qc_show == 1) [and] (qc_lowerSizer == 0))",
 										[
 											"1.167",
 											"'SUIT.Regular'"
@@ -2158,19 +2309,19 @@
 												"endif"
 											],
 											"posx": "23440",
-											"posy": "4680"
+											"posy": "5388"
 										}
 									],
 									"posx": "22550",
-									"posy": "4680"
+									"posy": "5388"
 								}
 							],
 							"posx": "21660",
-							"posy": "4680"
+							"posy": "5388"
 						}
 					],
 					"posx": "20770",
-					"posy": "4680"
+					"posy": "5388"
 				},
 				{
 					"compname": "if(qc_show == 1)",
@@ -2179,7 +2330,7 @@
 					"stable": "0",
 					"compid": "843002",
 					"posx": "20770",
-					"posy": "5156"
+					"posy": "5864"
 				},
 				{
 					"compname": "xywh",
@@ -2187,7 +2338,7 @@
 					"expanded": "1",
 					"stable": "0",
 					"compvalues": [
-						"if((qc_extent != '') [and] (qc_scale < 0.69))",
+						"if((qc_extent != '') [and] (qc_lowerSizer == 1))",
 						[
 							"qc_sizeX",
 							"30",
@@ -2214,7 +2365,7 @@
 							"compid": "878006",
 							"uiname": "qc_sizeHeader",
 							"posx": "21660",
-							"posy": "5308"
+							"posy": "6016"
 						},
 						{
 							"compname": "xywh",
@@ -2275,26 +2426,26 @@
 													],
 													"compid": "843003",
 													"posx": "24330",
-													"posy": "5544"
+													"posy": "6252"
 												}
 											],
 											"compid": "843004",
 											"posx": "23440",
-											"posy": "5544"
+											"posy": "6252"
 										}
 									],
 									"compid": "843005",
 									"posx": "22550",
-									"posy": "5544"
+									"posy": "6252"
 								}
 							],
 							"posx": "21660",
-							"posy": "5544"
+							"posy": "6252"
 						}
 					],
 					"compid": "843006",
 					"posx": "20770",
-					"posy": "5308"
+					"posy": "6016"
 				},
 				{
 					"compname": "xywh",
@@ -2303,7 +2454,7 @@
 					"stable": "0",
 					"compvalues": [
 						[
-							"pW - 498",
+							"pW - 498 - (108 * qc_admin * (qc_lowerSizer == 0))",
 							"29",
 							"199",
 							"26",
@@ -2318,7 +2469,7 @@
 							"stable": "0",
 							"compid": "843007",
 							"posx": "21660",
-							"posy": "5940"
+							"posy": "6648"
 						},
 						{
 							"compname": "hexcolor",
@@ -2357,17 +2508,17 @@
 											],
 											"compid": "843008",
 											"posx": "23440",
-											"posy": "6092"
+											"posy": "6800"
 										}
 									],
 									"compid": "843009",
 									"posx": "22550",
-									"posy": "6092"
+									"posy": "6800"
 								}
 							],
 							"compid": "843010",
 							"posx": "21660",
-							"posy": "6092"
+							"posy": "6800"
 						},
 						{
 							"compname": "else",
@@ -2376,7 +2527,7 @@
 							"stable": "0",
 							"compid": "843011",
 							"posx": "21660",
-							"posy": "6328"
+							"posy": "7036"
 						},
 						{
 							"compname": "hexcolor",
@@ -2415,17 +2566,17 @@
 											],
 											"compid": "843012",
 											"posx": "23440",
-											"posy": "6480"
+											"posy": "7188"
 										}
 									],
 									"compid": "843013",
 									"posx": "22550",
-									"posy": "6480"
+									"posy": "7188"
 								}
 							],
 							"compid": "843014",
 							"posx": "21660",
-							"posy": "6480"
+							"posy": "7188"
 						},
 						{
 							"compname": "endif",
@@ -2434,12 +2585,12 @@
 							"stable": "0",
 							"compid": "843015",
 							"posx": "21660",
-							"posy": "6716"
+							"posy": "7424"
 						}
 					],
 					"compid": "843016",
 					"posx": "20770",
-					"posy": "5940"
+					"posy": "6648"
 				},
 				{
 					"compname": "endif",
@@ -2448,7 +2599,7 @@
 					"stable": "0",
 					"compid": "843017",
 					"posx": "20770",
-					"posy": "6868"
+					"posy": "7576"
 				},
 				{
 					"compname": "if(qc_tablet == 0)",
@@ -2457,7 +2608,7 @@
 					"stable": "0",
 					"compid": "855043",
 					"posx": "20770",
-					"posy": "7020"
+					"posy": "7728"
 				},
 				{
 					"compname": "xywh",
@@ -2494,15 +2645,15 @@
 									"stable": "0",
 									"compid": "855044",
 									"posx": "22550",
-									"posy": "7172"
+									"posy": "7880"
 								}
 							],
 							"posx": "21660",
-							"posy": "7172"
+							"posy": "7880"
 						}
 					],
 					"posx": "20770",
-					"posy": "7172"
+					"posy": "7880"
 				},
 				{
 					"compname": "xywh",
@@ -2548,7 +2699,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "7408"
+							"posy": "8116"
 						}
 					],
 					"uiname": "qc_btn_minimize",
@@ -2562,7 +2713,7 @@
 						"endif"
 					],
 					"posx": "20770",
-					"posy": "7408"
+					"posy": "8116"
 				},
 				{
 					"compname": "xywh",
@@ -2587,7 +2738,7 @@
 							"stable": "0",
 							"compid": "855051",
 							"posx": "21660",
-							"posy": "7924"
+							"posy": "8632"
 						},
 						{
 							"compname": "stretch",
@@ -2617,7 +2768,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "8076"
+							"posy": "8784"
 						},
 						{
 							"compname": "else",
@@ -2626,7 +2777,7 @@
 							"stable": "0",
 							"compid": "855052",
 							"posx": "21660",
-							"posy": "8552"
+							"posy": "9260"
 						},
 						{
 							"compname": "stretch",
@@ -2656,7 +2807,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "8704"
+							"posy": "9412"
 						},
 						{
 							"compname": "endif",
@@ -2665,7 +2816,7 @@
 							"stable": "0",
 							"compid": "855053",
 							"posx": "21660",
-							"posy": "9180"
+							"posy": "9888"
 						}
 					],
 					"uiname": "qc_btn_maximize",
@@ -2682,7 +2833,7 @@
 						"endif"
 					],
 					"posx": "20770",
-					"posy": "7924"
+					"posy": "8632"
 				},
 				{
 					"compname": "xywh",
@@ -2728,7 +2879,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "9332"
+							"posy": "10040"
 						}
 					],
 					"uiname": "qc_btn_close",
@@ -2751,7 +2902,7 @@
 						"endif"
 					],
 					"posx": "20770",
-					"posy": "9332"
+					"posy": "10040"
 				},
 				{
 					"compname": "endif",
@@ -2760,7 +2911,7 @@
 					"stable": "0",
 					"compid": "855057",
 					"posx": "20770",
-					"posy": "10048"
+					"posy": "10756"
 				}
 			],
 			"uiname": "qc_top",
@@ -13293,12 +13444,12 @@
 							"stable": "0",
 							"compid": "820171",
 							"posx": "2860",
-							"posy": "12568"
+							"posy": "12768"
 						}
 					],
 					"compid": "820170",
 					"posx": "1970",
-					"posy": "12568"
+					"posy": "12768"
 				},
 				{
 					"compname": "xywh",
@@ -13329,12 +13480,12 @@
 								]
 							],
 							"posx": "2860",
-							"posy": "12804"
+							"posy": "13004"
 						}
 					],
 					"compid": "820172",
 					"posx": "1970",
-					"posy": "12804"
+					"posy": "13004"
 				},
 				{
 					"compname": "xywh",
@@ -13388,22 +13539,22 @@
 											],
 											"compid": "820178",
 											"posx": "4640",
-											"posy": "13040"
+											"posy": "13240"
 										}
 									],
 									"compid": "820177",
 									"posx": "3750",
-									"posy": "13040"
+									"posy": "13240"
 								}
 							],
 							"compid": "820176",
 							"posx": "2860",
-							"posy": "13040"
+							"posy": "13240"
 						}
 					],
 					"compid": "820175",
 					"posx": "1970",
-					"posy": "13040"
+					"posy": "13240"
 				},
 				{
 					"compname": "xywh",
@@ -13457,22 +13608,22 @@
 											],
 											"compid": "820182",
 											"posx": "4640",
-											"posy": "13276"
+											"posy": "13476"
 										}
 									],
 									"compid": "820181",
 									"posx": "3750",
-									"posy": "13276"
+									"posy": "13476"
 								}
 							],
 							"compid": "820180",
 							"posx": "2860",
-							"posy": "13276"
+							"posy": "13476"
 						}
 					],
 					"compid": "820179",
 					"posx": "1970",
-					"posy": "13276"
+					"posy": "13476"
 				},
 				{
 					"compname": "xywh",
@@ -13526,22 +13677,22 @@
 											],
 											"compid": "820186",
 											"posx": "4640",
-											"posy": "13512"
+											"posy": "13712"
 										}
 									],
 									"compid": "820185",
 									"posx": "3750",
-									"posy": "13512"
+									"posy": "13712"
 								}
 							],
 							"compid": "820184",
 							"posx": "2860",
-							"posy": "13512"
+							"posy": "13712"
 						}
 					],
 					"compid": "820183",
 					"posx": "1970",
-					"posy": "13512"
+					"posy": "13712"
 				},
 				{
 					"compname": "xywh",
@@ -13595,22 +13746,22 @@
 											],
 											"compid": "820190",
 											"posx": "4640",
-											"posy": "13748"
+											"posy": "13948"
 										}
 									],
 									"compid": "820189",
 									"posx": "3750",
-									"posy": "13748"
+									"posy": "13948"
 								}
 							],
 							"compid": "820188",
 							"posx": "2860",
-							"posy": "13748"
+							"posy": "13948"
 						}
 					],
 					"compid": "820187",
 					"posx": "1970",
-					"posy": "13748"
+					"posy": "13948"
 				},
 				{
 					"compname": "xywh",
@@ -13648,7 +13799,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "13984"
+									"posy": "14184"
 								}
 							],
 							"compvalues": [
@@ -13672,7 +13823,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "13984"
+							"posy": "14184"
 						}
 					],
 					"uiname": "qc_btn_slower",
@@ -13693,7 +13844,7 @@
 					],
 					"compid": "820191",
 					"posx": "1970",
-					"posy": "13984"
+					"posy": "14184"
 				},
 				{
 					"compname": "xywh",
@@ -13747,22 +13898,22 @@
 											],
 											"compid": "820200",
 											"posx": "4640",
-											"posy": "14580"
+											"posy": "14780"
 										}
 									],
 									"compid": "820199",
 									"posx": "3750",
-									"posy": "14580"
+									"posy": "14780"
 								}
 							],
 							"compid": "820198",
 							"posx": "2860",
-							"posy": "14580"
+							"posy": "14780"
 						}
 					],
 					"compid": "820197",
 					"posx": "1970",
-					"posy": "14580"
+					"posy": "14780"
 				},
 				{
 					"compname": "xywh",
@@ -13800,7 +13951,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "14816"
+									"posy": "15016"
 								}
 							],
 							"compvalues": [
@@ -13824,7 +13975,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "14816"
+							"posy": "15016"
 						}
 					],
 					"uiname": "qc_btn_faster",
@@ -13845,7 +13996,7 @@
 					],
 					"compid": "820201",
 					"posx": "1970",
-					"posy": "14816"
+					"posy": "15016"
 				},
 				{
 					"compname": "xywh",
@@ -13869,7 +14020,7 @@
 							"stable": "0",
 							"compid": "855195",
 							"posx": "2860",
-							"posy": "15412"
+							"posy": "15612"
 						},
 						{
 							"compname": "hexcolor",
@@ -13892,7 +14043,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "15564"
+									"posy": "15764"
 								}
 							],
 							"compvalues": [
@@ -13916,7 +14067,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "15564"
+							"posy": "15764"
 						},
 						{
 							"compname": "xywh",
@@ -13979,19 +14130,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "16120"
+													"posy": "16320"
 												}
 											],
 											"posx": "4640",
-											"posy": "16120"
+											"posy": "16320"
 										}
 									],
 									"posx": "3750",
-									"posy": "16120"
+									"posy": "16320"
 								}
 							],
 							"posx": "2860",
-							"posy": "16120"
+							"posy": "16320"
 						},
 						{
 							"compname": "else",
@@ -14000,7 +14151,7 @@
 							"stable": "0",
 							"compid": "855196",
 							"posx": "2860",
-							"posy": "16516"
+							"posy": "16716"
 						},
 						{
 							"compname": "hexcolor",
@@ -14023,7 +14174,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "16668"
+									"posy": "16868"
 								}
 							],
 							"compvalues": [
@@ -14047,7 +14198,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "16668"
+							"posy": "16868"
 						},
 						{
 							"compname": "xywh",
@@ -14110,19 +14261,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "17224"
+													"posy": "17424"
 												}
 											],
 											"posx": "4640",
-											"posy": "17224"
+											"posy": "17424"
 										}
 									],
 									"posx": "3750",
-									"posy": "17224"
+									"posy": "17424"
 								}
 							],
 							"posx": "2860",
-							"posy": "17224"
+							"posy": "17424"
 						},
 						{
 							"compname": "endif",
@@ -14131,7 +14282,7 @@
 							"stable": "0",
 							"compid": "855197",
 							"posx": "2860",
-							"posy": "17620"
+							"posy": "17820"
 						}
 					],
 					"uiname": "qc_btn_auto",
@@ -14152,7 +14303,7 @@
 					],
 					"compid": "820207",
 					"posx": "1970",
-					"posy": "15412"
+					"posy": "15612"
 				},
 				{
 					"compname": "xywh",
@@ -14191,7 +14342,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "17772"
+									"posy": "17972"
 								}
 							],
 							"compvalues": [
@@ -14215,7 +14366,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "17772"
+							"posy": "17972"
 						},
 						{
 							"compname": "xywh",
@@ -14278,19 +14429,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "18328"
+													"posy": "18528"
 												}
 											],
 											"posx": "4640",
-											"posy": "18328"
+											"posy": "18528"
 										}
 									],
 									"posx": "3750",
-									"posy": "18328"
+									"posy": "18528"
 								}
 							],
 							"posx": "2860",
-							"posy": "18328"
+							"posy": "18528"
 						}
 					],
 					"uiname": "qc_btn_play",
@@ -14311,7 +14462,7 @@
 					],
 					"compid": "820214",
 					"posx": "1970",
-					"posy": "17772"
+					"posy": "17972"
 				},
 				{
 					"compname": "xywh",
@@ -14350,7 +14501,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "18724"
+									"posy": "18924"
 								}
 							],
 							"compvalues": [
@@ -14369,7 +14520,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "18724"
+							"posy": "18924"
 						},
 						{
 							"compname": "xywh",
@@ -14426,19 +14577,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "19200"
+													"posy": "19400"
 												}
 											],
 											"posx": "4640",
-											"posy": "19200"
+											"posy": "19400"
 										}
 									],
 									"posx": "3750",
-									"posy": "19200"
+									"posy": "19400"
 								}
 							],
 							"posx": "2860",
-							"posy": "19200"
+							"posy": "19400"
 						}
 					],
 					"uiname": "qc_btn_resume",
@@ -14458,7 +14609,7 @@
 					],
 					"compid": "820222",
 					"posx": "1970",
-					"posy": "18724"
+					"posy": "18924"
 				},
 				{
 					"compname": "xywh",
@@ -14497,7 +14648,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "19436"
+									"posy": "19636"
 								}
 							],
 							"compvalues": [
@@ -14516,7 +14667,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "19436"
+							"posy": "19636"
 						},
 						{
 							"compname": "xywh",
@@ -14573,19 +14724,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "19912"
+													"posy": "20112"
 												}
 											],
 											"posx": "4640",
-											"posy": "19912"
+											"posy": "20112"
 										}
 									],
 									"posx": "3750",
-									"posy": "19912"
+									"posy": "20112"
 								}
 							],
 							"posx": "2860",
-							"posy": "19912"
+							"posy": "20112"
 						}
 					],
 					"uiname": "qc_btn_pause",
@@ -14605,7 +14756,7 @@
 					],
 					"compid": "820229",
 					"posx": "1970",
-					"posy": "19436"
+					"posy": "19636"
 				},
 				{
 					"compname": "xywh",
@@ -14644,7 +14795,7 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "20148"
+									"posy": "20348"
 								}
 							],
 							"compvalues": [
@@ -14663,7 +14814,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "20148"
+							"posy": "20348"
 						},
 						{
 							"compname": "xywh",
@@ -14720,19 +14871,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "20624"
+													"posy": "20824"
 												}
 											],
 											"posx": "4640",
-											"posy": "20624"
+											"posy": "20824"
 										}
 									],
 									"posx": "3750",
-									"posy": "20624"
+									"posy": "20824"
 								}
 							],
 							"posx": "2860",
-							"posy": "20624"
+							"posy": "20824"
 						}
 					],
 					"uiname": "qc_btn_block",
@@ -14752,7 +14903,7 @@
 					],
 					"compid": "864002",
 					"posx": "1970",
-					"posy": "20148"
+					"posy": "20348"
 				},
 				{
 					"compname": "xywh",
@@ -14807,11 +14958,11 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "20860"
+									"posy": "21060"
 								}
 							],
 							"posx": "2860",
-							"posy": "20860"
+							"posy": "21060"
 						},
 						{
 							"compname": "xywh",
@@ -14868,19 +15019,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "21336"
+													"posy": "21536"
 												}
 											],
 											"posx": "4640",
-											"posy": "21336"
+											"posy": "21536"
 										}
 									],
 									"posx": "3750",
-									"posy": "21336"
+									"posy": "21536"
 								}
 							],
 							"posx": "2860",
-							"posy": "21336"
+							"posy": "21536"
 						},
 						{
 							"compname": "xywh",
@@ -14945,19 +15096,19 @@
 														"endif"
 													],
 													"posx": "5530",
-													"posy": "21572"
+													"posy": "21772"
 												}
 											],
 											"posx": "4640",
-											"posy": "21572"
+											"posy": "21772"
 										}
 									],
 									"posx": "3750",
-									"posy": "21572"
+									"posy": "21772"
 								}
 							],
 							"posx": "2860",
-							"posy": "21572"
+							"posy": "21772"
 						},
 						{
 							"compname": "xywh",
@@ -15022,19 +15173,19 @@
 														"endif"
 													],
 													"posx": "5530",
-													"posy": "21968"
+													"posy": "22168"
 												}
 											],
 											"posx": "4640",
-											"posy": "21968"
+											"posy": "22168"
 										}
 									],
 									"posx": "3750",
-									"posy": "21968"
+									"posy": "22168"
 								}
 							],
 							"posx": "2860",
-							"posy": "21968"
+							"posy": "22168"
 						}
 					],
 					"uiname": "qc_btn_scenario",
@@ -15053,13 +15204,13 @@
 						"endif"
 					],
 					"posx": "1970",
-					"posy": "20860"
+					"posy": "21060"
 				}
 			],
 			"uiname": "qc_bottom",
 			"compid": "820169",
 			"posx": "1080",
-			"posy": "12568"
+			"posy": "12768"
 		},
 		{
 			"compname": "gate",
@@ -15119,22 +15270,22 @@
 											],
 											"compid": "820311",
 											"posx": "23440",
-											"posy": "12648"
+											"posy": "12848"
 										}
 									],
 									"compid": "820310",
 									"posx": "22550",
-									"posy": "12648"
+									"posy": "12848"
 								}
 							],
 							"compid": "820309",
 							"posx": "21660",
-							"posy": "12648"
+							"posy": "12848"
 						}
 					],
 					"compid": "820308",
 					"posx": "20770",
-					"posy": "12648"
+					"posy": "12848"
 				},
 				{
 					"compname": "xywh",
@@ -15188,22 +15339,22 @@
 											],
 											"compid": "820315",
 											"posx": "23440",
-											"posy": "12884"
+											"posy": "13084"
 										}
 									],
 									"compid": "820314",
 									"posx": "22550",
-									"posy": "12884"
+									"posy": "13084"
 								}
 							],
 							"compid": "820313",
 							"posx": "21660",
-							"posy": "12884"
+							"posy": "13084"
 						}
 					],
 					"compid": "820312",
 					"posx": "20770",
-					"posy": "12884"
+					"posy": "13084"
 				},
 				{
 					"compname": "xywh",
@@ -15242,7 +15393,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "13120"
+									"posy": "13320"
 								}
 							],
 							"compvalues": [
@@ -15266,7 +15417,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "13120"
+							"posy": "13320"
 						},
 						{
 							"compname": "xywh",
@@ -15329,19 +15480,19 @@
 														]
 													],
 													"posx": "24330",
-													"posy": "13676"
+													"posy": "13876"
 												}
 											],
 											"posx": "23440",
-											"posy": "13676"
+											"posy": "13876"
 										}
 									],
 									"posx": "22550",
-									"posy": "13676"
+									"posy": "13876"
 								}
 							],
 							"posx": "21660",
-							"posy": "13676"
+							"posy": "13876"
 						}
 					],
 					"uiname": "qc_btn_glass",
@@ -15362,7 +15513,7 @@
 					],
 					"compid": "820317",
 					"posx": "20770",
-					"posy": "13120"
+					"posy": "13320"
 				},
 				{
 					"compname": "xywh",
@@ -15397,17 +15548,17 @@
 									"stable": "0",
 									"compid": "820326",
 									"posx": "22550",
-									"posy": "14072"
+									"posy": "14272"
 								}
 							],
 							"compid": "820325",
 							"posx": "21660",
-							"posy": "14072"
+							"posy": "14272"
 						}
 					],
 					"compid": "820324",
 					"posx": "20770",
-					"posy": "14072"
+					"posy": "14272"
 				},
 				{
 					"compname": "xywh",
@@ -15461,22 +15612,22 @@
 											],
 											"compid": "820330",
 											"posx": "23440",
-											"posy": "14308"
+											"posy": "14508"
 										}
 									],
 									"compid": "820329",
 									"posx": "22550",
-									"posy": "14308"
+									"posy": "14508"
 								}
 							],
 							"compid": "820328",
 							"posx": "21660",
-							"posy": "14308"
+							"posy": "14508"
 						}
 					],
 					"compid": "820327",
 					"posx": "20770",
-					"posy": "14308"
+					"posy": "14508"
 				},
 				{
 					"compname": "xywh",
@@ -15530,22 +15681,22 @@
 											],
 											"compid": "820334",
 											"posx": "23440",
-											"posy": "14544"
+											"posy": "14744"
 										}
 									],
 									"compid": "820333",
 									"posx": "22550",
-									"posy": "14544"
+									"posy": "14744"
 								}
 							],
 							"compid": "820332",
 							"posx": "21660",
-							"posy": "14544"
+							"posy": "14744"
 						}
 					],
 					"compid": "820331",
 					"posx": "20770",
-					"posy": "14544"
+					"posy": "14744"
 				},
 				{
 					"compname": "xywh",
@@ -15583,7 +15734,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "14780"
+									"posy": "14980"
 								}
 							],
 							"compvalues": [
@@ -15607,7 +15758,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "14780"
+							"posy": "14980"
 						},
 						{
 							"compname": "xywh",
@@ -15670,19 +15821,19 @@
 														]
 													],
 													"posx": "24330",
-													"posy": "15336"
+													"posy": "15536"
 												}
 											],
 											"posx": "23440",
-											"posy": "15336"
+											"posy": "15536"
 										}
 									],
 									"posx": "22550",
-									"posy": "15336"
+									"posy": "15536"
 								}
 							],
 							"posx": "21660",
-							"posy": "15336"
+							"posy": "15536"
 						}
 					],
 					"uiname": "qc_btn_pick",
@@ -15703,7 +15854,7 @@
 					],
 					"compid": "820335",
 					"posx": "20770",
-					"posy": "14780"
+					"posy": "14980"
 				},
 				{
 					"compname": "xywh",
@@ -15757,22 +15908,22 @@
 											],
 											"compid": "820344",
 											"posx": "23440",
-											"posy": "15732"
+											"posy": "15932"
 										}
 									],
 									"compid": "820343",
 									"posx": "22550",
-									"posy": "15732"
+									"posy": "15932"
 								}
 							],
 							"compid": "820342",
 							"posx": "21660",
-							"posy": "15732"
+							"posy": "15932"
 						}
 					],
 					"compid": "820341",
 					"posx": "20770",
-					"posy": "15732"
+					"posy": "15932"
 				},
 				{
 					"compname": "xywh",
@@ -15810,7 +15961,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "15968"
+									"posy": "16168"
 								}
 							],
 							"compvalues": [
@@ -15834,7 +15985,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "15968"
+							"posy": "16168"
 						}
 					],
 					"uiname": "qc_btn_shorter",
@@ -15855,7 +16006,7 @@
 					],
 					"compid": "820345",
 					"posx": "20770",
-					"posy": "15968"
+					"posy": "16168"
 				},
 				{
 					"compname": "xywh",
@@ -15909,22 +16060,22 @@
 											],
 											"compid": "820354",
 											"posx": "23440",
-											"posy": "16564"
+											"posy": "16764"
 										}
 									],
 									"compid": "820353",
 									"posx": "22550",
-									"posy": "16564"
+									"posy": "16764"
 								}
 							],
 							"compid": "820352",
 							"posx": "21660",
-							"posy": "16564"
+							"posy": "16764"
 						}
 					],
 					"compid": "820351",
 					"posx": "20770",
-					"posy": "16564"
+					"posy": "16764"
 				},
 				{
 					"compname": "xywh",
@@ -15962,7 +16113,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "16800"
+									"posy": "17000"
 								}
 							],
 							"compvalues": [
@@ -15986,7 +16137,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "16800"
+							"posy": "17000"
 						}
 					],
 					"uiname": "qc_btn_longer",
@@ -16007,7 +16158,7 @@
 					],
 					"compid": "820355",
 					"posx": "20770",
-					"posy": "16800"
+					"posy": "17000"
 				},
 				{
 					"compname": "xywh",
@@ -16061,22 +16212,22 @@
 											],
 											"compid": "820364",
 											"posx": "23440",
-											"posy": "17396"
+											"posy": "17596"
 										}
 									],
 									"compid": "820363",
 									"posx": "22550",
-									"posy": "17396"
+									"posy": "17596"
 								}
 							],
 							"compid": "820362",
 							"posx": "21660",
-							"posy": "17396"
+							"posy": "17596"
 						}
 					],
 					"compid": "820361",
 					"posx": "20770",
-					"posy": "17396"
+					"posy": "17596"
 				},
 				{
 					"compname": "xywh",
@@ -16114,7 +16265,7 @@
 										]
 									],
 									"posx": "22550",
-									"posy": "17632"
+									"posy": "17832"
 								}
 							],
 							"compvalues": [
@@ -16138,7 +16289,7 @@
 								"endif"
 							],
 							"posx": "21660",
-							"posy": "17632"
+							"posy": "17832"
 						},
 						{
 							"compname": "xywh",
@@ -16201,19 +16352,19 @@
 														]
 													],
 													"posx": "24330",
-													"posy": "18188"
+													"posy": "18388"
 												}
 											],
 											"posx": "23440",
-											"posy": "18188"
+											"posy": "18388"
 										}
 									],
 									"posx": "22550",
-									"posy": "18188"
+									"posy": "18388"
 								}
 							],
 							"posx": "21660",
-							"posy": "18188"
+							"posy": "18388"
 						}
 					],
 					"uiname": "qc_btn_setupmode",
@@ -16234,7 +16385,7 @@
 					],
 					"compid": "820365",
 					"posx": "20770",
-					"posy": "17632"
+					"posy": "17832"
 				},
 				{
 					"compname": "xywh",
@@ -16269,17 +16420,17 @@
 									"stable": "0",
 									"compid": "820373",
 									"posx": "22550",
-									"posy": "18584"
+									"posy": "18784"
 								}
 							],
 							"compid": "820372",
 							"posx": "21660",
-							"posy": "18584"
+							"posy": "18784"
 						}
 					],
 					"compid": "820371",
 					"posx": "20770",
-					"posy": "18584"
+					"posy": "18784"
 				},
 				{
 					"compname": "xywh",
@@ -16334,22 +16485,22 @@
 											],
 											"compid": "830068",
 											"posx": "23440",
-											"posy": "18820"
+											"posy": "19020"
 										}
 									],
 									"compid": "830067",
 									"posx": "22550",
-									"posy": "18820"
+									"posy": "19020"
 								}
 							],
 							"compid": "830066",
 							"posx": "21660",
-							"posy": "18820"
+							"posy": "19020"
 						}
 					],
 					"compid": "830065",
 					"posx": "20770",
-					"posy": "18820"
+					"posy": "19020"
 				},
 				{
 					"compname": "xywh",
@@ -16414,20 +16565,20 @@
 												"endif"
 											],
 											"posx": "23440",
-											"posy": "19096"
+											"posy": "19296"
 										}
 									],
 									"posx": "22550",
-									"posy": "19096"
+									"posy": "19296"
 								}
 							],
 							"posx": "21660",
-							"posy": "19096"
+							"posy": "19296"
 						}
 					],
 					"compid": "820375",
 					"posx": "20770",
-					"posy": "19096"
+					"posy": "19296"
 				},
 				{
 					"compname": "xywh",
@@ -16482,22 +16633,22 @@
 											],
 											"compid": "830061",
 											"posx": "23440",
-											"posy": "19492"
+											"posy": "19692"
 										}
 									],
 									"compid": "830060",
 									"posx": "22550",
-									"posy": "19492"
+									"posy": "19692"
 								}
 							],
 							"compid": "830059",
 							"posx": "21660",
-							"posy": "19492"
+							"posy": "19692"
 						}
 					],
 					"compid": "830058",
 					"posx": "20770",
-					"posy": "19492"
+					"posy": "19692"
 				},
 				{
 					"compname": "xywh",
@@ -16552,22 +16703,22 @@
 											],
 											"compid": "820382",
 											"posx": "23440",
-											"posy": "19768"
+											"posy": "19968"
 										}
 									],
 									"compid": "820381",
 									"posx": "22550",
-									"posy": "19768"
+									"posy": "19968"
 								}
 							],
 							"compid": "820380",
 							"posx": "21660",
-							"posy": "19768"
+							"posy": "19968"
 						}
 					],
 					"compid": "820379",
 					"posx": "20770",
-					"posy": "19768"
+					"posy": "19968"
 				},
 				{
 					"compname": "xywh",
@@ -16625,25 +16776,25 @@
 												]
 											],
 											"posx": "23440",
-											"posy": "20044"
+											"posy": "20244"
 										}
 									],
 									"posx": "22550",
-									"posy": "20044"
+									"posy": "20244"
 								}
 							],
 							"posx": "21660",
-							"posy": "20044"
+							"posy": "20244"
 						}
 					],
 					"posx": "20770",
-					"posy": "20044"
+					"posy": "20244"
 				}
 			],
 			"uiname": "qc_setup",
 			"compid": "820307",
 			"posx": "19880",
-			"posy": "12648"
+			"posy": "12848"
 		},
 		{
 			"compname": "gate",
@@ -16894,7 +17045,7 @@
 						[
 							"0",
 							"43",
-							"738",
+							"372",
 							"56",
 							"true"
 						]
@@ -16955,13 +17106,23 @@
 					"posy": "23080"
 				},
 				{
+					"compname": "jump",
+					"addw": "0",
+					"expanded": "1",
+					"stable": "0",
+					"compid": "879010",
+					"uiname": "qc_targetActions",
+					"posx": "30170",
+					"posy": "23316"
+				},
+				{
 					"compname": "endif",
 					"addw": "0",
 					"expanded": "1",
 					"stable": "0",
 					"compid": "831038",
 					"posx": "30170",
-					"posy": "23316"
+					"posy": "23552"
 				},
 				{
 					"compname": "xywh",
@@ -16986,7 +17147,7 @@
 							"stable": "0",
 							"compid": "855242",
 							"posx": "31060",
-							"posy": "23468"
+							"posy": "23704"
 						},
 						{
 							"compname": "hexcolor",
@@ -17009,7 +17170,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "23620"
+									"posy": "23856"
 								}
 							],
 							"compvalues": [
@@ -17033,7 +17194,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "23620"
+							"posy": "23856"
 						},
 						{
 							"compname": "else",
@@ -17042,7 +17203,7 @@
 							"stable": "0",
 							"compid": "855243",
 							"posx": "31060",
-							"posy": "24176"
+							"posy": "24412"
 						},
 						{
 							"compname": "hexcolor",
@@ -17065,7 +17226,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "24328"
+									"posy": "24564"
 								}
 							],
 							"compvalues": [
@@ -17089,7 +17250,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "24328"
+							"posy": "24564"
 						},
 						{
 							"compname": "endif",
@@ -17098,7 +17259,7 @@
 							"stable": "0",
 							"compid": "855244",
 							"posx": "31060",
-							"posy": "24884"
+							"posy": "25120"
 						},
 						{
 							"compname": "xywh",
@@ -17161,19 +17322,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "25036"
+													"posy": "25272"
 												}
 											],
 											"posx": "32840",
-											"posy": "25036"
+											"posy": "25272"
 										}
 									],
 									"posx": "31950",
-									"posy": "25036"
+									"posy": "25272"
 								}
 							],
 							"posx": "31060",
-							"posy": "25036"
+							"posy": "25272"
 						}
 					],
 					"uiname": "qc_btn_row0",
@@ -17194,7 +17355,7 @@
 					],
 					"compid": "820469",
 					"posx": "30170",
-					"posy": "23468"
+					"posy": "23704"
 				},
 				{
 					"compname": "xywh",
@@ -17219,7 +17380,7 @@
 							"stable": "0",
 							"compid": "855253",
 							"posx": "31060",
-							"posy": "25432"
+							"posy": "25668"
 						},
 						{
 							"compname": "hexcolor",
@@ -17242,7 +17403,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "25584"
+									"posy": "25820"
 								}
 							],
 							"compvalues": [
@@ -17266,7 +17427,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "25584"
+							"posy": "25820"
 						},
 						{
 							"compname": "else",
@@ -17275,7 +17436,7 @@
 							"stable": "0",
 							"compid": "855254",
 							"posx": "31060",
-							"posy": "26140"
+							"posy": "26376"
 						},
 						{
 							"compname": "hexcolor",
@@ -17298,7 +17459,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "26292"
+									"posy": "26528"
 								}
 							],
 							"compvalues": [
@@ -17322,7 +17483,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "26292"
+							"posy": "26528"
 						},
 						{
 							"compname": "endif",
@@ -17331,7 +17492,7 @@
 							"stable": "0",
 							"compid": "855255",
 							"posx": "31060",
-							"posy": "26848"
+							"posy": "27084"
 						},
 						{
 							"compname": "xywh",
@@ -17394,19 +17555,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "27000"
+													"posy": "27236"
 												}
 											],
 											"posx": "32840",
-											"posy": "27000"
+											"posy": "27236"
 										}
 									],
 									"posx": "31950",
-									"posy": "27000"
+									"posy": "27236"
 								}
 							],
 							"posx": "31060",
-							"posy": "27000"
+							"posy": "27236"
 						}
 					],
 					"uiname": "qc_btn_row1",
@@ -17427,7 +17588,7 @@
 					],
 					"compid": "820477",
 					"posx": "30170",
-					"posy": "25432"
+					"posy": "25668"
 				},
 				{
 					"compname": "xywh",
@@ -17452,7 +17613,7 @@
 							"stable": "0",
 							"compid": "855264",
 							"posx": "31060",
-							"posy": "27396"
+							"posy": "27632"
 						},
 						{
 							"compname": "hexcolor",
@@ -17475,7 +17636,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "27548"
+									"posy": "27784"
 								}
 							],
 							"compvalues": [
@@ -17499,7 +17660,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "27548"
+							"posy": "27784"
 						},
 						{
 							"compname": "else",
@@ -17508,7 +17669,7 @@
 							"stable": "0",
 							"compid": "855265",
 							"posx": "31060",
-							"posy": "28104"
+							"posy": "28340"
 						},
 						{
 							"compname": "hexcolor",
@@ -17531,7 +17692,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "28256"
+									"posy": "28492"
 								}
 							],
 							"compvalues": [
@@ -17555,7 +17716,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "28256"
+							"posy": "28492"
 						},
 						{
 							"compname": "endif",
@@ -17564,7 +17725,7 @@
 							"stable": "0",
 							"compid": "855266",
 							"posx": "31060",
-							"posy": "28812"
+							"posy": "29048"
 						},
 						{
 							"compname": "xywh",
@@ -17627,19 +17788,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "28964"
+													"posy": "29200"
 												}
 											],
 											"posx": "32840",
-											"posy": "28964"
+											"posy": "29200"
 										}
 									],
 									"posx": "31950",
-									"posy": "28964"
+									"posy": "29200"
 								}
 							],
 							"posx": "31060",
-							"posy": "28964"
+							"posy": "29200"
 						}
 					],
 					"uiname": "qc_btn_row2",
@@ -17660,7 +17821,7 @@
 					],
 					"compid": "820485",
 					"posx": "30170",
-					"posy": "27396"
+					"posy": "27632"
 				},
 				{
 					"compname": "xywh",
@@ -17685,7 +17846,7 @@
 							"stable": "0",
 							"compid": "855275",
 							"posx": "31060",
-							"posy": "29360"
+							"posy": "29596"
 						},
 						{
 							"compname": "hexcolor",
@@ -17708,7 +17869,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "29512"
+									"posy": "29748"
 								}
 							],
 							"compvalues": [
@@ -17732,7 +17893,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "29512"
+							"posy": "29748"
 						},
 						{
 							"compname": "else",
@@ -17741,7 +17902,7 @@
 							"stable": "0",
 							"compid": "855276",
 							"posx": "31060",
-							"posy": "30068"
+							"posy": "30304"
 						},
 						{
 							"compname": "hexcolor",
@@ -17764,7 +17925,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "30220"
+									"posy": "30456"
 								}
 							],
 							"compvalues": [
@@ -17788,7 +17949,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "30220"
+							"posy": "30456"
 						},
 						{
 							"compname": "endif",
@@ -17797,7 +17958,7 @@
 							"stable": "0",
 							"compid": "855277",
 							"posx": "31060",
-							"posy": "30776"
+							"posy": "31012"
 						},
 						{
 							"compname": "xywh",
@@ -17860,19 +18021,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "30928"
+													"posy": "31164"
 												}
 											],
 											"posx": "32840",
-											"posy": "30928"
+											"posy": "31164"
 										}
 									],
 									"posx": "31950",
-									"posy": "30928"
+									"posy": "31164"
 								}
 							],
 							"posx": "31060",
-							"posy": "30928"
+							"posy": "31164"
 						}
 					],
 					"uiname": "qc_btn_row3",
@@ -17893,7 +18054,7 @@
 					],
 					"compid": "820493",
 					"posx": "30170",
-					"posy": "29360"
+					"posy": "29596"
 				},
 				{
 					"compname": "xywh",
@@ -17918,7 +18079,7 @@
 							"stable": "0",
 							"compid": "855286",
 							"posx": "31060",
-							"posy": "31324"
+							"posy": "31560"
 						},
 						{
 							"compname": "hexcolor",
@@ -17941,7 +18102,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "31476"
+									"posy": "31712"
 								}
 							],
 							"compvalues": [
@@ -17965,7 +18126,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "31476"
+							"posy": "31712"
 						},
 						{
 							"compname": "else",
@@ -17974,7 +18135,7 @@
 							"stable": "0",
 							"compid": "855287",
 							"posx": "31060",
-							"posy": "32032"
+							"posy": "32268"
 						},
 						{
 							"compname": "hexcolor",
@@ -17997,7 +18158,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "32184"
+									"posy": "32420"
 								}
 							],
 							"compvalues": [
@@ -18021,7 +18182,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "32184"
+							"posy": "32420"
 						},
 						{
 							"compname": "endif",
@@ -18030,7 +18191,7 @@
 							"stable": "0",
 							"compid": "855288",
 							"posx": "31060",
-							"posy": "32740"
+							"posy": "32976"
 						},
 						{
 							"compname": "xywh",
@@ -18093,19 +18254,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "32892"
+													"posy": "33128"
 												}
 											],
 											"posx": "32840",
-											"posy": "32892"
+											"posy": "33128"
 										}
 									],
 									"posx": "31950",
-									"posy": "32892"
+									"posy": "33128"
 								}
 							],
 							"posx": "31060",
-							"posy": "32892"
+							"posy": "33128"
 						}
 					],
 					"uiname": "qc_btn_row4",
@@ -18126,7 +18287,7 @@
 					],
 					"compid": "820501",
 					"posx": "30170",
-					"posy": "31324"
+					"posy": "31560"
 				},
 				{
 					"compname": "xywh",
@@ -18151,7 +18312,7 @@
 							"stable": "0",
 							"compid": "855299",
 							"posx": "31060",
-							"posy": "33288"
+							"posy": "33524"
 						},
 						{
 							"compname": "hexcolor",
@@ -18192,15 +18353,15 @@
 												]
 											],
 											"posx": "32840",
-											"posy": "33440"
+											"posy": "33676"
 										}
 									],
 									"posx": "31950",
-									"posy": "33440"
+									"posy": "33676"
 								}
 							],
 							"posx": "31060",
-							"posy": "33440"
+							"posy": "33676"
 						},
 						{
 							"compname": "else",
@@ -18209,7 +18370,7 @@
 							"stable": "0",
 							"compid": "855300",
 							"posx": "31060",
-							"posy": "33676"
+							"posy": "33912"
 						},
 						{
 							"compname": "hexcolor",
@@ -18244,21 +18405,21 @@
 											"compid": "855296",
 											"compvalues": [
 												[
-													"'목록이 비어 있습니다. 테스트할 앱을 열고 대상 선택을 다시 누르세요.'",
+													"'' @ (qc_dict + 'UI_TARGET_EMPTY')",
 													"centermiddle",
 													"right"
 												]
 											],
 											"posx": "32840",
-											"posy": "33828"
+											"posy": "34064"
 										}
 									],
 									"posx": "31950",
-									"posy": "33828"
+									"posy": "34064"
 								}
 							],
 							"posx": "31060",
-							"posy": "33828"
+							"posy": "34064"
 						},
 						{
 							"compname": "endif",
@@ -18267,12 +18428,12 @@
 							"stable": "0",
 							"compid": "855301",
 							"posx": "31060",
-							"posy": "34064"
+							"posy": "34300"
 						}
 					],
 					"compid": "820509",
 					"posx": "30170",
-					"posy": "33288"
+					"posy": "33524"
 				},
 				{
 					"compname": "xywh",
@@ -18310,7 +18471,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "34216"
+									"posy": "34452"
 								}
 							],
 							"compvalues": [
@@ -18334,7 +18495,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "34216"
+							"posy": "34452"
 						},
 						{
 							"compname": "xywh",
@@ -18397,19 +18558,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "34772"
+													"posy": "35008"
 												}
 											],
 											"posx": "32840",
-											"posy": "34772"
+											"posy": "35008"
 										}
 									],
 									"posx": "31950",
-									"posy": "34772"
+									"posy": "35008"
 								}
 							],
 							"posx": "31060",
-							"posy": "34772"
+							"posy": "35008"
 						}
 					],
 					"uiname": "qc_btn_back",
@@ -18430,7 +18591,7 @@
 					],
 					"compid": "820514",
 					"posx": "30170",
-					"posy": "34216"
+					"posy": "34452"
 				},
 				{
 					"compname": "xywh",
@@ -18468,7 +18629,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "35168"
+									"posy": "35404"
 								}
 							],
 							"compvalues": [
@@ -18492,7 +18653,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "35168"
+							"posy": "35404"
 						},
 						{
 							"compname": "xywh",
@@ -18555,19 +18716,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "35724"
+													"posy": "35960"
 												}
 											],
 											"posx": "32840",
-											"posy": "35724"
+											"posy": "35960"
 										}
 									],
 									"posx": "31950",
-									"posy": "35724"
+									"posy": "35960"
 								}
 							],
 							"posx": "31060",
-							"posy": "35724"
+							"posy": "35960"
 						}
 					],
 					"uiname": "qc_btn_prev",
@@ -18588,7 +18749,7 @@
 					],
 					"compid": "820520",
 					"posx": "30170",
-					"posy": "35168"
+					"posy": "35404"
 				},
 				{
 					"compname": "xywh",
@@ -18642,22 +18803,22 @@
 											],
 											"compid": "820529",
 											"posx": "32840",
-											"posy": "36120"
+											"posy": "36356"
 										}
 									],
 									"compid": "820528",
 									"posx": "31950",
-									"posy": "36120"
+									"posy": "36356"
 								}
 							],
 							"compid": "820527",
 							"posx": "31060",
-							"posy": "36120"
+							"posy": "36356"
 						}
 					],
 					"compid": "820526",
 					"posx": "30170",
-					"posy": "36120"
+					"posy": "36356"
 				},
 				{
 					"compname": "xywh",
@@ -18695,7 +18856,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "36356"
+									"posy": "36592"
 								}
 							],
 							"compvalues": [
@@ -18719,7 +18880,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "36356"
+							"posy": "36592"
 						},
 						{
 							"compname": "xywh",
@@ -18782,19 +18943,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "36912"
+													"posy": "37148"
 												}
 											],
 											"posx": "32840",
-											"posy": "36912"
+											"posy": "37148"
 										}
 									],
 									"posx": "31950",
-									"posy": "36912"
+									"posy": "37148"
 								}
 							],
 							"posx": "31060",
-							"posy": "36912"
+							"posy": "37148"
 						}
 					],
 					"uiname": "qc_btn_next",
@@ -18815,7 +18976,7 @@
 					],
 					"compid": "820530",
 					"posx": "30170",
-					"posy": "36356"
+					"posy": "36592"
 				},
 				{
 					"compname": "xywh",
@@ -18854,7 +19015,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "37308"
+									"posy": "37544"
 								}
 							],
 							"compvalues": [
@@ -18878,7 +19039,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "37308"
+							"posy": "37544"
 						},
 						{
 							"compname": "xywh",
@@ -18941,19 +19102,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "37864"
+													"posy": "38100"
 												}
 											],
 											"posx": "32840",
-											"posy": "37864"
+											"posy": "38100"
 										}
 									],
 									"posx": "31950",
-									"posy": "37864"
+									"posy": "38100"
 								}
 							],
 							"posx": "31060",
-							"posy": "37864"
+							"posy": "38100"
 						}
 					],
 					"uiname": "qc_btn_scope",
@@ -18974,7 +19135,7 @@
 					],
 					"compid": "857002",
 					"posx": "30170",
-					"posy": "37308"
+					"posy": "37544"
 				},
 				{
 					"compname": "xywh",
@@ -19013,7 +19174,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "38260"
+									"posy": "38496"
 								}
 							],
 							"compvalues": [
@@ -19037,7 +19198,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "38260"
+							"posy": "38496"
 						},
 						{
 							"compname": "xywh",
@@ -19100,19 +19261,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "38816"
+													"posy": "39052"
 												}
 											],
 											"posx": "32840",
-											"posy": "38816"
+											"posy": "39052"
 										}
 									],
 									"posx": "31950",
-									"posy": "38816"
+									"posy": "39052"
 								}
 							],
 							"posx": "31060",
-							"posy": "38816"
+							"posy": "39052"
 						}
 					],
 					"uiname": "qc_btn_folder",
@@ -19133,7 +19294,7 @@
 					],
 					"compid": "857011",
 					"posx": "30170",
-					"posy": "38260"
+					"posy": "38496"
 				},
 				{
 					"compname": "xywh",
@@ -19172,7 +19333,7 @@
 										]
 									],
 									"posx": "31950",
-									"posy": "39212"
+									"posy": "39448"
 								}
 							],
 							"compvalues": [
@@ -19191,7 +19352,7 @@
 								"endif"
 							],
 							"posx": "31060",
-							"posy": "39212"
+							"posy": "39448"
 						},
 						{
 							"compname": "xywh",
@@ -19248,19 +19409,19 @@
 														]
 													],
 													"posx": "33730",
-													"posy": "39688"
+													"posy": "39924"
 												}
 											],
 											"posx": "32840",
-											"posy": "39688"
+											"posy": "39924"
 										}
 									],
 									"posx": "31950",
-									"posy": "39688"
+									"posy": "39924"
 								}
 							],
 							"posx": "31060",
-							"posy": "39688"
+							"posy": "39924"
 						}
 					],
 					"uiname": "qc_btn_deselect",
@@ -19280,7 +19441,7 @@
 					],
 					"compid": "868009",
 					"posx": "30170",
-					"posy": "39212"
+					"posy": "39448"
 				}
 			],
 			"uiname": "qc_rows",
@@ -20133,22 +20294,22 @@
 											],
 											"compid": "820580",
 											"posx": "4640",
-											"posy": "22804"
+											"posy": "23004"
 										}
 									],
 									"compid": "820579",
 									"posx": "3750",
-									"posy": "22804"
+									"posy": "23004"
 								}
 							],
 							"compid": "820578",
 							"posx": "2860",
-							"posy": "22804"
+							"posy": "23004"
 						}
 					],
 					"compid": "820577",
 					"posx": "1970",
-					"posy": "22804"
+					"posy": "23004"
 				},
 				{
 					"compname": "xywh",
@@ -20202,22 +20363,22 @@
 											],
 											"compid": "820584",
 											"posx": "4640",
-											"posy": "23040"
+											"posy": "23240"
 										}
 									],
 									"compid": "820583",
 									"posx": "3750",
-									"posy": "23040"
+									"posy": "23240"
 								}
 							],
 							"compid": "820582",
 							"posx": "2860",
-							"posy": "23040"
+							"posy": "23240"
 						}
 					],
 					"compid": "820581",
 					"posx": "1970",
-					"posy": "23040"
+					"posy": "23240"
 				},
 				{
 					"compname": "xywh",
@@ -20252,17 +20413,17 @@
 									"stable": "0",
 									"compid": "820587",
 									"posx": "3750",
-									"posy": "23276"
+									"posy": "23476"
 								}
 							],
 							"compid": "820586",
 							"posx": "2860",
-							"posy": "23276"
+							"posy": "23476"
 						}
 					],
 					"compid": "820585",
 					"posx": "1970",
-					"posy": "23276"
+					"posy": "23476"
 				},
 				{
 					"compname": "xywh",
@@ -20316,22 +20477,22 @@
 											],
 											"compid": "820591",
 											"posx": "4640",
-											"posy": "23512"
+											"posy": "23712"
 										}
 									],
 									"compid": "820590",
 									"posx": "3750",
-									"posy": "23512"
+									"posy": "23712"
 								}
 							],
 							"compid": "820589",
 							"posx": "2860",
-							"posy": "23512"
+							"posy": "23712"
 						}
 					],
 					"compid": "820588",
 					"posx": "1970",
-					"posy": "23512"
+					"posy": "23712"
 				},
 				{
 					"compname": "xywh",
@@ -20385,22 +20546,22 @@
 											],
 											"compid": "820643",
 											"posx": "4640",
-											"posy": "23748"
+											"posy": "23948"
 										}
 									],
 									"compid": "820642",
 									"posx": "3750",
-									"posy": "23748"
+									"posy": "23948"
 								}
 							],
 							"compid": "820641",
 							"posx": "2860",
-							"posy": "23748"
+							"posy": "23948"
 						}
 					],
 					"compid": "820640",
 					"posx": "1970",
-					"posy": "23748"
+					"posy": "23948"
 				},
 				{
 					"compname": "xywh",
@@ -20454,22 +20615,22 @@
 											],
 											"compid": "820647",
 											"posx": "4640",
-											"posy": "23984"
+											"posy": "24184"
 										}
 									],
 									"compid": "820646",
 									"posx": "3750",
-									"posy": "23984"
+									"posy": "24184"
 								}
 							],
 							"compid": "820645",
 							"posx": "2860",
-							"posy": "23984"
+							"posy": "24184"
 						}
 					],
 					"compid": "820644",
 					"posx": "1970",
-					"posy": "23984"
+					"posy": "24184"
 				},
 				{
 					"compname": "xywh",
@@ -20523,28 +20684,28 @@
 											],
 											"compid": "820652",
 											"posx": "4640",
-											"posy": "24220"
+											"posy": "24420"
 										}
 									],
 									"compid": "820651",
 									"posx": "3750",
-									"posy": "24220"
+									"posy": "24420"
 								}
 							],
 							"compid": "820650",
 							"posx": "2860",
-							"posy": "24220"
+							"posy": "24420"
 						}
 					],
 					"compid": "820649",
 					"posx": "1970",
-					"posy": "24220"
+					"posy": "24420"
 				}
 			],
 			"uiname": "qc_live",
 			"compid": "820576",
 			"posx": "1080",
-			"posy": "22804"
+			"posy": "23004"
 		},
 		{
 			"compname": "gate",
@@ -20559,7 +20720,7 @@
 					"stable": "0",
 					"compid": "842003",
 					"posx": "1970",
-					"posy": "24896"
+					"posy": "25096"
 				},
 				{
 					"compname": "erase",
@@ -20573,7 +20734,7 @@
 						]
 					],
 					"posx": "1970",
-					"posy": "25048"
+					"posy": "25248"
 				},
 				{
 					"compname": "code",
@@ -20596,7 +20757,7 @@
 						"endif"
 					],
 					"posx": "1970",
-					"posy": "25284"
+					"posy": "25484"
 				},
 				{
 					"compname": "elif((qc_cap == 1) [and] (qc_tab == 'glass'))",
@@ -20605,7 +20766,7 @@
 					"stable": "0",
 					"compid": "841035",
 					"posx": "1970",
-					"posy": "25760"
+					"posy": "25960"
 				},
 				{
 					"compname": "jump",
@@ -20615,7 +20776,7 @@
 					"compid": "841036",
 					"uiname": "qc_glass",
 					"posx": "1970",
-					"posy": "25912"
+					"posy": "26112"
 				},
 				{
 					"compname": "else",
@@ -20624,7 +20785,7 @@
 					"stable": "0",
 					"compid": "841037",
 					"posx": "1970",
-					"posy": "26148"
+					"posy": "26348"
 				},
 				{
 					"compname": "erase",
@@ -20638,7 +20799,7 @@
 						]
 					],
 					"posx": "1970",
-					"posy": "26300"
+					"posy": "26500"
 				},
 				{
 					"compname": "hexcolor",
@@ -20659,12 +20820,12 @@
 							"stable": "0",
 							"compid": "820655",
 							"posx": "2860",
-							"posy": "26536"
+							"posy": "26736"
 						}
 					],
 					"compid": "820654",
 					"posx": "1970",
-					"posy": "26536"
+					"posy": "26736"
 				},
 				{
 					"compname": "xywh",
@@ -20688,7 +20849,7 @@
 							"stable": "0",
 							"compid": "855011",
 							"posx": "2860",
-							"posy": "26772"
+							"posy": "26972"
 						},
 						{
 							"compname": "xywh",
@@ -20745,19 +20906,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "26924"
+													"posy": "27124"
 												}
 											],
 											"posx": "4640",
-											"posy": "26924"
+											"posy": "27124"
 										}
 									],
 									"posx": "3750",
-									"posy": "26924"
+									"posy": "27124"
 								}
 							],
 							"posx": "2860",
-							"posy": "26924"
+							"posy": "27124"
 						},
 						{
 							"compname": "xywh",
@@ -20814,19 +20975,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "27160"
+													"posy": "27360"
 												}
 											],
 											"posx": "4640",
-											"posy": "27160"
+											"posy": "27360"
 										}
 									],
 									"posx": "3750",
-									"posy": "27160"
+									"posy": "27360"
 								}
 							],
 							"posx": "2860",
-							"posy": "27160"
+							"posy": "27360"
 						},
 						{
 							"compname": "xywh",
@@ -20883,19 +21044,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "27396"
+													"posy": "27596"
 												}
 											],
 											"posx": "4640",
-											"posy": "27396"
+											"posy": "27596"
 										}
 									],
 									"posx": "3750",
-									"posy": "27396"
+									"posy": "27596"
 								}
 							],
 							"posx": "2860",
-							"posy": "27396"
+							"posy": "27596"
 						},
 						{
 							"compname": "xywh",
@@ -20952,19 +21113,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "27632"
+													"posy": "27832"
 												}
 											],
 											"posx": "4640",
-											"posy": "27632"
+											"posy": "27832"
 										}
 									],
 									"posx": "3750",
-									"posy": "27632"
+									"posy": "27832"
 								}
 							],
 							"posx": "2860",
-							"posy": "27632"
+							"posy": "27832"
 						},
 						{
 							"compname": "elif(qc_tab == 'setup')",
@@ -20973,7 +21134,7 @@
 							"stable": "0",
 							"compid": "820662",
 							"posx": "2860",
-							"posy": "27868"
+							"posy": "28068"
 						},
 						{
 							"compname": "jump",
@@ -20983,7 +21144,7 @@
 							"uiname": "qc_setup",
 							"compid": "820663",
 							"posx": "2860",
-							"posy": "28020"
+							"posy": "28220"
 						},
 						{
 							"compname": "elif(qc_tab == 'live')",
@@ -20992,7 +21153,7 @@
 							"stable": "0",
 							"compid": "820666",
 							"posx": "2860",
-							"posy": "28256"
+							"posy": "28456"
 						},
 						{
 							"compname": "jump",
@@ -21002,7 +21163,7 @@
 							"uiname": "qc_live",
 							"compid": "820667",
 							"posx": "2860",
-							"posy": "28408"
+							"posy": "28608"
 						},
 						{
 							"compname": "elif(qc_tab == 'details')",
@@ -21011,7 +21172,7 @@
 							"stable": "0",
 							"compid": "820668",
 							"posx": "2860",
-							"posy": "28644"
+							"posy": "28844"
 						},
 						{
 							"compname": "jump",
@@ -21021,7 +21182,7 @@
 							"uiname": "qc_details",
 							"compid": "820669",
 							"posx": "2860",
-							"posy": "28796"
+							"posy": "28996"
 						},
 						{
 							"compname": "else",
@@ -21030,7 +21191,7 @@
 							"stable": "0",
 							"compid": "820670",
 							"posx": "2860",
-							"posy": "29032"
+							"posy": "29232"
 						},
 						{
 							"compname": "jump",
@@ -21040,7 +21201,7 @@
 							"uiname": "qc_rows",
 							"compid": "820671",
 							"posx": "2860",
-							"posy": "29184"
+							"posy": "29384"
 						},
 						{
 							"compname": "endif",
@@ -21049,12 +21210,12 @@
 							"stable": "0",
 							"compid": "820672",
 							"posx": "2860",
-							"posy": "29420"
+							"posy": "29620"
 						}
 					],
 					"compid": "820656",
 					"posx": "1970",
-					"posy": "26772"
+					"posy": "26972"
 				},
 				{
 					"compname": "endif",
@@ -21063,13 +21224,13 @@
 					"stable": "0",
 					"compid": "841038",
 					"posx": "1970",
-					"posy": "29572"
+					"posy": "29772"
 				}
 			],
 			"uiname": "qc_body",
 			"compid": "820653",
 			"posx": "1080",
-			"posy": "24896"
+			"posy": "25096"
 		},
 		{
 			"compname": "gate",
@@ -25126,11 +25287,11 @@
 									"stable": "0",
 									"compid": "866020",
 									"posx": "3750",
-									"posy": "30164"
+									"posy": "30364"
 								}
 							],
 							"posx": "2860",
-							"posy": "30164"
+							"posy": "30364"
 						}
 					],
 					"uiname": "qc_btn_scenarioScrim",
@@ -25149,7 +25310,7 @@
 						"endif"
 					],
 					"posx": "1970",
-					"posy": "30164"
+					"posy": "30364"
 				},
 				{
 					"compname": "xywh",
@@ -25186,11 +25347,11 @@
 									"stable": "0",
 									"compid": "866023",
 									"posx": "3750",
-									"posy": "30720"
+									"posy": "30920"
 								}
 							],
 							"posx": "2860",
-							"posy": "30720"
+							"posy": "30920"
 						},
 						{
 							"compname": "hexcolor",
@@ -25216,11 +25377,11 @@
 										]
 									],
 									"posx": "3750",
-									"posy": "30956"
+									"posy": "31156"
 								}
 							],
 							"posx": "2860",
-							"posy": "30956"
+							"posy": "31156"
 						},
 						{
 							"compname": "xywh",
@@ -25257,15 +25418,15 @@
 											"stable": "0",
 											"compid": "866027",
 											"posx": "4640",
-											"posy": "31192"
+											"posy": "31392"
 										}
 									],
 									"posx": "3750",
-									"posy": "31192"
+									"posy": "31392"
 								}
 							],
 							"posx": "2860",
-							"posy": "31192"
+							"posy": "31392"
 						},
 						{
 							"compname": "xywh",
@@ -25322,19 +25483,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "31428"
+													"posy": "31628"
 												}
 											],
 											"posx": "4640",
-											"posy": "31428"
+											"posy": "31628"
 										}
 									],
 									"posx": "3750",
-									"posy": "31428"
+									"posy": "31628"
 								}
 							],
 							"posx": "2860",
-							"posy": "31428"
+							"posy": "31628"
 						},
 						{
 							"compname": "xywh",
@@ -25399,19 +25560,19 @@
 														"endif"
 													],
 													"posx": "5530",
-													"posy": "31664"
+													"posy": "31864"
 												}
 											],
 											"posx": "4640",
-											"posy": "31664"
+											"posy": "31864"
 										}
 									],
 									"posx": "3750",
-									"posy": "31664"
+									"posy": "31864"
 								}
 							],
 							"posx": "2860",
-							"posy": "31664"
+							"posy": "31864"
 						},
 						{
 							"compname": "xywh",
@@ -25458,11 +25619,11 @@
 											"stable": "0",
 											"compid": "866038",
 											"posx": "4640",
-											"posy": "32060"
+											"posy": "32260"
 										}
 									],
 									"posx": "3750",
-									"posy": "32060"
+									"posy": "32260"
 								},
 								{
 									"compname": "hexcolor",
@@ -25488,11 +25649,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "32536"
+											"posy": "32736"
 										}
 									],
 									"posx": "3750",
-									"posy": "32536"
+									"posy": "32736"
 								},
 								{
 									"compname": "hexcolor",
@@ -25533,15 +25694,15 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "32772"
+													"posy": "32972"
 												}
 											],
 											"posx": "4640",
-											"posy": "32772"
+											"posy": "32972"
 										}
 									],
 									"posx": "3750",
-									"posy": "32772"
+									"posy": "32972"
 								}
 							],
 							"uiname": "qc_btn_scenarioClose",
@@ -25560,7 +25721,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "32060"
+							"posy": "32260"
 						},
 						{
 							"compname": "xywh",
@@ -25597,15 +25758,15 @@
 											"stable": "0",
 											"compid": "866046",
 											"posx": "4640",
-											"posy": "33008"
+											"posy": "33208"
 										}
 									],
 									"posx": "3750",
-									"posy": "33008"
+									"posy": "33208"
 								}
 							],
 							"posx": "2860",
-							"posy": "33008"
+							"posy": "33208"
 						},
 						{
 							"compname": "xywh",
@@ -25662,19 +25823,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "33244"
+													"posy": "33444"
 												}
 											],
 											"posx": "4640",
-											"posy": "33244"
+											"posy": "33444"
 										}
 									],
 									"posx": "3750",
-									"posy": "33244"
+									"posy": "33444"
 								}
 							],
 							"posx": "2860",
-							"posy": "33244"
+							"posy": "33444"
 						},
 						{
 							"compname": "xywh",
@@ -25725,11 +25886,11 @@
 											"stable": "0",
 											"compid": "866053",
 											"posx": "4640",
-											"posy": "33480"
+											"posy": "33680"
 										}
 									],
 									"posx": "3750",
-									"posy": "33480"
+									"posy": "33680"
 								},
 								{
 									"compname": "hexcolor",
@@ -25761,11 +25922,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "34036"
+											"posy": "34236"
 										}
 									],
 									"posx": "3750",
-									"posy": "34036"
+									"posy": "34236"
 								},
 								{
 									"compname": "hexcolor",
@@ -25812,15 +25973,15 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "34432"
+													"posy": "34632"
 												}
 											],
 											"posx": "4640",
-											"posy": "34432"
+											"posy": "34632"
 										}
 									],
 									"posx": "3750",
-									"posy": "34432"
+									"posy": "34632"
 								}
 							],
 							"uiname": "qc_btn_scenarioAll",
@@ -25840,7 +26001,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "33480"
+							"posy": "33680"
 						},
 						{
 							"compname": "xywh",
@@ -25891,11 +26052,11 @@
 											"stable": "0",
 											"compid": "866061",
 											"posx": "4640",
-											"posy": "34828"
+											"posy": "35028"
 										}
 									],
 									"posx": "3750",
-									"posy": "34828"
+									"posy": "35028"
 								},
 								{
 									"compname": "hexcolor",
@@ -25927,11 +26088,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "35384"
+											"posy": "35584"
 										}
 									],
 									"posx": "3750",
-									"posy": "35384"
+									"posy": "35584"
 								},
 								{
 									"compname": "hexcolor",
@@ -25978,15 +26139,15 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "35780"
+													"posy": "35980"
 												}
 											],
 											"posx": "4640",
-											"posy": "35780"
+											"posy": "35980"
 										}
 									],
 									"posx": "3750",
-									"posy": "35780"
+									"posy": "35980"
 								}
 							],
 							"uiname": "qc_btn_scenarioClear",
@@ -26006,7 +26167,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "34828"
+							"posy": "35028"
 						},
 						{
 							"compname": "if(qc_scenarioCount == 0)",
@@ -26015,7 +26176,7 @@
 							"stable": "0",
 							"compid": "866069",
 							"posx": "2860",
-							"posy": "36176"
+							"posy": "36376"
 						},
 						{
 							"compname": "xywh",
@@ -26072,19 +26233,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "36328"
+													"posy": "36528"
 												}
 											],
 											"posx": "4640",
-											"posy": "36328"
+											"posy": "36528"
 										}
 									],
 									"posx": "3750",
-									"posy": "36328"
+									"posy": "36528"
 								}
 							],
 							"posx": "2860",
-							"posy": "36328"
+							"posy": "36528"
 						},
 						{
 							"compname": "xywh",
@@ -26141,19 +26302,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "36564"
+													"posy": "36764"
 												}
 											],
 											"posx": "4640",
-											"posy": "36564"
+											"posy": "36764"
 										}
 									],
 									"posx": "3750",
-									"posy": "36564"
+									"posy": "36764"
 								}
 							],
 							"posx": "2860",
-							"posy": "36564"
+							"posy": "36764"
 						},
 						{
 							"compname": "endif",
@@ -26162,7 +26323,7 @@
 							"stable": "0",
 							"compid": "866078",
 							"posx": "2860",
-							"posy": "36800"
+							"posy": "37000"
 						},
 						{
 							"compname": "xywh",
@@ -26214,11 +26375,11 @@
 											"stable": "0",
 											"compid": "866079",
 											"posx": "4640",
-											"posy": "36952"
+											"posy": "37152"
 										}
 									],
 									"posx": "3750",
-									"posy": "36952"
+									"posy": "37152"
 								},
 								{
 									"compname": "hexcolor",
@@ -26250,11 +26411,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "37508"
+											"posy": "37708"
 										}
 									],
 									"posx": "3750",
-									"posy": "37508"
+									"posy": "37708"
 								},
 								{
 									"compname": "xywh",
@@ -26297,11 +26458,11 @@
 													"stable": "0",
 													"compid": "866083",
 													"posx": "5530",
-													"posy": "37904"
+													"posy": "38104"
 												}
 											],
 											"posx": "4640",
-											"posy": "37904"
+											"posy": "38104"
 										},
 										{
 											"compname": "hexcolor",
@@ -26333,11 +26494,11 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "38300"
+													"posy": "38500"
 												}
 											],
 											"posx": "4640",
-											"posy": "38300"
+											"posy": "38500"
 										},
 										{
 											"compname": "hexcolor",
@@ -26386,19 +26547,19 @@
 																"endif"
 															],
 															"posx": "6420",
-															"posy": "38696"
+															"posy": "38896"
 														}
 													],
 													"posx": "5530",
-													"posy": "38696"
+													"posy": "38896"
 												}
 											],
 											"posx": "4640",
-											"posy": "38696"
+											"posy": "38896"
 										}
 									],
 									"posx": "3750",
-									"posy": "37904"
+									"posy": "38104"
 								},
 								{
 									"compname": "xywh",
@@ -26461,19 +26622,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "39092"
+															"posy": "39292"
 														}
 													],
 													"posx": "5530",
-													"posy": "39092"
+													"posy": "39292"
 												}
 											],
 											"posx": "4640",
-											"posy": "39092"
+											"posy": "39292"
 										}
 									],
 									"posx": "3750",
-									"posy": "39092"
+									"posy": "39292"
 								},
 								{
 									"compname": "xywh",
@@ -26530,19 +26691,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "39488"
+															"posy": "39688"
 														}
 													],
 													"posx": "5530",
-													"posy": "39488"
+													"posy": "39688"
 												}
 											],
 											"posx": "4640",
-											"posy": "39488"
+											"posy": "39688"
 										}
 									],
 									"posx": "3750",
-									"posy": "39488"
+									"posy": "39688"
 								}
 							],
 							"uiname": "qc_btn_scenario0",
@@ -26562,7 +26723,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "36952"
+							"posy": "37152"
 						},
 						{
 							"compname": "xywh",
@@ -26614,11 +26775,11 @@
 											"stable": "0",
 											"compid": "866102",
 											"posx": "4640",
-											"posy": "39724"
+											"posy": "39924"
 										}
 									],
 									"posx": "3750",
-									"posy": "39724"
+									"posy": "39924"
 								},
 								{
 									"compname": "hexcolor",
@@ -26650,11 +26811,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "40280"
+											"posy": "40480"
 										}
 									],
 									"posx": "3750",
-									"posy": "40280"
+									"posy": "40480"
 								},
 								{
 									"compname": "xywh",
@@ -26697,11 +26858,11 @@
 													"stable": "0",
 													"compid": "866106",
 													"posx": "5530",
-													"posy": "40676"
+													"posy": "40876"
 												}
 											],
 											"posx": "4640",
-											"posy": "40676"
+											"posy": "40876"
 										},
 										{
 											"compname": "hexcolor",
@@ -26733,11 +26894,11 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "41072"
+													"posy": "41272"
 												}
 											],
 											"posx": "4640",
-											"posy": "41072"
+											"posy": "41272"
 										},
 										{
 											"compname": "hexcolor",
@@ -26786,19 +26947,19 @@
 																"endif"
 															],
 															"posx": "6420",
-															"posy": "41468"
+															"posy": "41668"
 														}
 													],
 													"posx": "5530",
-													"posy": "41468"
+													"posy": "41668"
 												}
 											],
 											"posx": "4640",
-											"posy": "41468"
+											"posy": "41668"
 										}
 									],
 									"posx": "3750",
-									"posy": "40676"
+									"posy": "40876"
 								},
 								{
 									"compname": "xywh",
@@ -26861,19 +27022,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "41864"
+															"posy": "42064"
 														}
 													],
 													"posx": "5530",
-													"posy": "41864"
+													"posy": "42064"
 												}
 											],
 											"posx": "4640",
-											"posy": "41864"
+											"posy": "42064"
 										}
 									],
 									"posx": "3750",
-									"posy": "41864"
+									"posy": "42064"
 								},
 								{
 									"compname": "xywh",
@@ -26930,19 +27091,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "42260"
+															"posy": "42460"
 														}
 													],
 													"posx": "5530",
-													"posy": "42260"
+													"posy": "42460"
 												}
 											],
 											"posx": "4640",
-											"posy": "42260"
+											"posy": "42460"
 										}
 									],
 									"posx": "3750",
-									"posy": "42260"
+									"posy": "42460"
 								}
 							],
 							"uiname": "qc_btn_scenario1",
@@ -26962,7 +27123,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "39724"
+							"posy": "39924"
 						},
 						{
 							"compname": "xywh",
@@ -27014,11 +27175,11 @@
 											"stable": "0",
 											"compid": "866125",
 											"posx": "4640",
-											"posy": "42496"
+											"posy": "42696"
 										}
 									],
 									"posx": "3750",
-									"posy": "42496"
+									"posy": "42696"
 								},
 								{
 									"compname": "hexcolor",
@@ -27050,11 +27211,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "43052"
+											"posy": "43252"
 										}
 									],
 									"posx": "3750",
-									"posy": "43052"
+									"posy": "43252"
 								},
 								{
 									"compname": "xywh",
@@ -27097,11 +27258,11 @@
 													"stable": "0",
 													"compid": "866129",
 													"posx": "5530",
-													"posy": "43448"
+													"posy": "43648"
 												}
 											],
 											"posx": "4640",
-											"posy": "43448"
+											"posy": "43648"
 										},
 										{
 											"compname": "hexcolor",
@@ -27133,11 +27294,11 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "43844"
+													"posy": "44044"
 												}
 											],
 											"posx": "4640",
-											"posy": "43844"
+											"posy": "44044"
 										},
 										{
 											"compname": "hexcolor",
@@ -27186,19 +27347,19 @@
 																"endif"
 															],
 															"posx": "6420",
-															"posy": "44240"
+															"posy": "44440"
 														}
 													],
 													"posx": "5530",
-													"posy": "44240"
+													"posy": "44440"
 												}
 											],
 											"posx": "4640",
-											"posy": "44240"
+											"posy": "44440"
 										}
 									],
 									"posx": "3750",
-									"posy": "43448"
+									"posy": "43648"
 								},
 								{
 									"compname": "xywh",
@@ -27261,19 +27422,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "44636"
+															"posy": "44836"
 														}
 													],
 													"posx": "5530",
-													"posy": "44636"
+													"posy": "44836"
 												}
 											],
 											"posx": "4640",
-											"posy": "44636"
+											"posy": "44836"
 										}
 									],
 									"posx": "3750",
-									"posy": "44636"
+									"posy": "44836"
 								},
 								{
 									"compname": "xywh",
@@ -27330,19 +27491,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "45032"
+															"posy": "45232"
 														}
 													],
 													"posx": "5530",
-													"posy": "45032"
+													"posy": "45232"
 												}
 											],
 											"posx": "4640",
-											"posy": "45032"
+											"posy": "45232"
 										}
 									],
 									"posx": "3750",
-									"posy": "45032"
+									"posy": "45232"
 								}
 							],
 							"uiname": "qc_btn_scenario2",
@@ -27362,7 +27523,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "42496"
+							"posy": "42696"
 						},
 						{
 							"compname": "xywh",
@@ -27414,11 +27575,11 @@
 											"stable": "0",
 											"compid": "866148",
 											"posx": "4640",
-											"posy": "45268"
+											"posy": "45468"
 										}
 									],
 									"posx": "3750",
-									"posy": "45268"
+									"posy": "45468"
 								},
 								{
 									"compname": "hexcolor",
@@ -27450,11 +27611,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "45824"
+											"posy": "46024"
 										}
 									],
 									"posx": "3750",
-									"posy": "45824"
+									"posy": "46024"
 								},
 								{
 									"compname": "xywh",
@@ -27497,11 +27658,11 @@
 													"stable": "0",
 													"compid": "866152",
 													"posx": "5530",
-													"posy": "46220"
+													"posy": "46420"
 												}
 											],
 											"posx": "4640",
-											"posy": "46220"
+											"posy": "46420"
 										},
 										{
 											"compname": "hexcolor",
@@ -27533,11 +27694,11 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "46616"
+													"posy": "46816"
 												}
 											],
 											"posx": "4640",
-											"posy": "46616"
+											"posy": "46816"
 										},
 										{
 											"compname": "hexcolor",
@@ -27586,19 +27747,19 @@
 																"endif"
 															],
 															"posx": "6420",
-															"posy": "47012"
+															"posy": "47212"
 														}
 													],
 													"posx": "5530",
-													"posy": "47012"
+													"posy": "47212"
 												}
 											],
 											"posx": "4640",
-											"posy": "47012"
+											"posy": "47212"
 										}
 									],
 									"posx": "3750",
-									"posy": "46220"
+									"posy": "46420"
 								},
 								{
 									"compname": "xywh",
@@ -27661,19 +27822,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "47408"
+															"posy": "47608"
 														}
 													],
 													"posx": "5530",
-													"posy": "47408"
+													"posy": "47608"
 												}
 											],
 											"posx": "4640",
-											"posy": "47408"
+											"posy": "47608"
 										}
 									],
 									"posx": "3750",
-									"posy": "47408"
+									"posy": "47608"
 								},
 								{
 									"compname": "xywh",
@@ -27730,19 +27891,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "47804"
+															"posy": "48004"
 														}
 													],
 													"posx": "5530",
-													"posy": "47804"
+													"posy": "48004"
 												}
 											],
 											"posx": "4640",
-											"posy": "47804"
+											"posy": "48004"
 										}
 									],
 									"posx": "3750",
-									"posy": "47804"
+									"posy": "48004"
 								}
 							],
 							"uiname": "qc_btn_scenario3",
@@ -27762,7 +27923,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "45268"
+							"posy": "45468"
 						},
 						{
 							"compname": "xywh",
@@ -27814,11 +27975,11 @@
 											"stable": "0",
 											"compid": "866171",
 											"posx": "4640",
-											"posy": "48040"
+											"posy": "48240"
 										}
 									],
 									"posx": "3750",
-									"posy": "48040"
+									"posy": "48240"
 								},
 								{
 									"compname": "hexcolor",
@@ -27850,11 +28011,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "48596"
+											"posy": "48796"
 										}
 									],
 									"posx": "3750",
-									"posy": "48596"
+									"posy": "48796"
 								},
 								{
 									"compname": "xywh",
@@ -27897,11 +28058,11 @@
 													"stable": "0",
 													"compid": "866175",
 													"posx": "5530",
-													"posy": "48992"
+													"posy": "49192"
 												}
 											],
 											"posx": "4640",
-											"posy": "48992"
+											"posy": "49192"
 										},
 										{
 											"compname": "hexcolor",
@@ -27933,11 +28094,11 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "49388"
+													"posy": "49588"
 												}
 											],
 											"posx": "4640",
-											"posy": "49388"
+											"posy": "49588"
 										},
 										{
 											"compname": "hexcolor",
@@ -27986,19 +28147,19 @@
 																"endif"
 															],
 															"posx": "6420",
-															"posy": "49784"
+															"posy": "49984"
 														}
 													],
 													"posx": "5530",
-													"posy": "49784"
+													"posy": "49984"
 												}
 											],
 											"posx": "4640",
-											"posy": "49784"
+											"posy": "49984"
 										}
 									],
 									"posx": "3750",
-									"posy": "48992"
+									"posy": "49192"
 								},
 								{
 									"compname": "xywh",
@@ -28061,19 +28222,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "50180"
+															"posy": "50380"
 														}
 													],
 													"posx": "5530",
-													"posy": "50180"
+													"posy": "50380"
 												}
 											],
 											"posx": "4640",
-											"posy": "50180"
+											"posy": "50380"
 										}
 									],
 									"posx": "3750",
-									"posy": "50180"
+									"posy": "50380"
 								},
 								{
 									"compname": "xywh",
@@ -28130,19 +28291,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "50576"
+															"posy": "50776"
 														}
 													],
 													"posx": "5530",
-													"posy": "50576"
+													"posy": "50776"
 												}
 											],
 											"posx": "4640",
-											"posy": "50576"
+											"posy": "50776"
 										}
 									],
 									"posx": "3750",
-									"posy": "50576"
+									"posy": "50776"
 								}
 							],
 							"uiname": "qc_btn_scenario4",
@@ -28162,7 +28323,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "48040"
+							"posy": "48240"
 						},
 						{
 							"compname": "xywh",
@@ -28199,15 +28360,15 @@
 											"stable": "0",
 											"compid": "866194",
 											"posx": "4640",
-											"posy": "50812"
+											"posy": "51012"
 										}
 									],
 									"posx": "3750",
-									"posy": "50812"
+									"posy": "51012"
 								}
 							],
 							"posx": "2860",
-							"posy": "50812"
+							"posy": "51012"
 						},
 						{
 							"compname": "xywh",
@@ -28265,11 +28426,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "51048"
+											"posy": "51248"
 										}
 									],
 									"posx": "3750",
-									"posy": "51048"
+									"posy": "51248"
 								},
 								{
 									"compname": "xywh",
@@ -28332,19 +28493,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "51604"
+															"posy": "51804"
 														}
 													],
 													"posx": "5530",
-													"posy": "51604"
+													"posy": "51804"
 												}
 											],
 											"posx": "4640",
-											"posy": "51604"
+											"posy": "51804"
 										}
 									],
 									"posx": "3750",
-									"posy": "51604"
+									"posy": "51804"
 								}
 							],
 							"uiname": "qc_btn_scenarioPrev",
@@ -28364,7 +28525,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "51048"
+							"posy": "51248"
 						},
 						{
 							"compname": "xywh",
@@ -28421,19 +28582,19 @@
 														]
 													],
 													"posx": "5530",
-													"posy": "52000"
+													"posy": "52200"
 												}
 											],
 											"posx": "4640",
-											"posy": "52000"
+											"posy": "52200"
 										}
 									],
 									"posx": "3750",
-									"posy": "52000"
+									"posy": "52200"
 								}
 							],
 							"posx": "2860",
-							"posy": "52000"
+							"posy": "52200"
 						},
 						{
 							"compname": "xywh",
@@ -28491,11 +28652,11 @@
 												]
 											],
 											"posx": "4640",
-											"posy": "52236"
+											"posy": "52436"
 										}
 									],
 									"posx": "3750",
-									"posy": "52236"
+									"posy": "52436"
 								},
 								{
 									"compname": "xywh",
@@ -28558,19 +28719,19 @@
 																]
 															],
 															"posx": "6420",
-															"posy": "52792"
+															"posy": "52992"
 														}
 													],
 													"posx": "5530",
-													"posy": "52792"
+													"posy": "52992"
 												}
 											],
 											"posx": "4640",
-											"posy": "52792"
+											"posy": "52992"
 										}
 									],
 									"posx": "3750",
-									"posy": "52792"
+									"posy": "52992"
 								}
 							],
 							"uiname": "qc_btn_scenarioNext",
@@ -28590,7 +28751,7 @@
 								"endif"
 							],
 							"posx": "2860",
-							"posy": "52236"
+							"posy": "52436"
 						}
 					],
 					"uiname": "qc_btn_scenarioSurface",
@@ -28602,12 +28763,12 @@
 						"endif"
 					],
 					"posx": "1970",
-					"posy": "30720"
+					"posy": "30920"
 				}
 			],
 			"uiname": "qc_scenario",
 			"posx": "1080",
-			"posy": "30164"
+			"posy": "30364"
 		},
 		{
 			"compname": "gate",
@@ -29212,7 +29373,7 @@
 					"compvalues": [
 						[
 							"qc_sizeX + ((qc_sizeW - 268) [divide] 2)",
-							"45 + (17 * (qc_scale < 0.69))",
+							"45 + (17 * (qc_lowerSizer == 1))",
 							"268",
 							"qc_sizeH",
 							"true"
@@ -29258,7 +29419,7 @@
 					"compvalues": [
 						[
 							"qc_sizeX + ((qc_sizeW - 268) [divide] 2)",
-							"42 + (17 * (qc_scale < 0.69))",
+							"42 + (17 * (qc_lowerSizer == 1))",
 							"268",
 							"qc_sizeH",
 							"true"
@@ -31367,6 +31528,1344 @@
 			"uiname": "qc_sizeMenu",
 			"posx": "19880",
 			"posy": "44600"
+		},
+		{
+			"compname": "gate",
+			"addw": "0",
+			"expanded": "1",
+			"stable": "0",
+			"compid": "879063",
+			"uiname": "qc_targetActions",
+			"ui": [
+				{
+					"compname": "xywh",
+					"addw": "0",
+					"expanded": "1",
+					"stable": "0",
+					"compid": "879023",
+					"compvalues": [
+						"if(qc_refreshAllowed == 1)",
+						[
+							"600 - (214 * (qc_cap == 1))",
+							"49",
+							"138",
+							"44",
+							"true"
+						]
+					],
+					"uiname": "qc_btn_refreshTargets",
+					"onclick": [
+						"ifoutreleased",
+						"elifcancelreleased",
+						"elif(qc_refreshAllowed == 0)",
+						"else",
+						"clearcapture()",
+						{
+							"qc_op": "'windows'"
+						},
+						{
+							"qc_next": "0"
+						},
+						"update(0.8)",
+						"endif"
+					],
+					"ui": [
+						{
+							"compname": "hexcolor",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879012",
+							"compvalues": [
+								"ifpressed(qc_btn_refreshTargets)",
+								[
+									"#466673"
+								],
+								"eliffocused(qc_btn_refreshTargets)",
+								[
+									"#57958F"
+								],
+								"else",
+								[
+									"#405367"
+								],
+								"endif"
+							],
+							"ui": [
+								{
+									"compname": "jump",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879011",
+									"uiname": "qc_sizeRound",
+									"posx": "31950",
+									"posy": "58000"
+								}
+							],
+							"posx": "31060",
+							"posy": "58000"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879015",
+							"compvalues": [
+								[
+									"1",
+									"1",
+									"pW - 2",
+									"pH - 2",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879014",
+									"compvalues": [
+										"ifpressed(qc_btn_refreshTargets)",
+										[
+											"#16242D"
+										],
+										"eliffocused(qc_btn_refreshTargets)",
+										[
+											"#304254"
+										],
+										"else",
+										[
+											"#222F3F"
+										],
+										"endif"
+									],
+									"ui": [
+										{
+											"compname": "jump",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879013",
+											"uiname": "qc_sizeRound",
+											"posx": "32840",
+											"posy": "58476"
+										}
+									],
+									"posx": "31950",
+									"posy": "58476"
+								}
+							],
+							"posx": "31060",
+							"posy": "58476"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879018",
+							"compvalues": [
+								[
+									"14",
+									"12",
+									"20",
+									"20",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879017",
+									"compvalues": [
+										[
+											"#70E5CD"
+										]
+									],
+									"ui": [
+										{
+											"compname": "line",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879016",
+											"compvalues": [
+												[
+													"18",
+													"9",
+													"17",
+													"6",
+													"1.8"
+												],
+												[
+													"17",
+													"6",
+													"15",
+													"3.7",
+													"1.8"
+												],
+												[
+													"15",
+													"3.7",
+													"12.5",
+													"2.4",
+													"1.8"
+												],
+												[
+													"12.5",
+													"2.4",
+													"10",
+													"2",
+													"1.8"
+												],
+												[
+													"10",
+													"2",
+													"7.4",
+													"2.4",
+													"1.8"
+												],
+												[
+													"7.4",
+													"2.4",
+													"5",
+													"3.6",
+													"1.8"
+												],
+												[
+													"5",
+													"3.6",
+													"2",
+													"7",
+													"1.8"
+												],
+												[
+													"2",
+													"2.3",
+													"2",
+													"7",
+													"1.8"
+												],
+												[
+													"2",
+													"7",
+													"6.7",
+													"7",
+													"1.8"
+												],
+												[
+													"2",
+													"11",
+													"3",
+													"14",
+													"1.8"
+												],
+												[
+													"3",
+													"14",
+													"5",
+													"16.3",
+													"1.8"
+												],
+												[
+													"5",
+													"16.3",
+													"7.5",
+													"17.6",
+													"1.8"
+												],
+												[
+													"7.5",
+													"17.6",
+													"10",
+													"18",
+													"1.8"
+												],
+												[
+													"10",
+													"18",
+													"12.6",
+													"17.6",
+													"1.8"
+												],
+												[
+													"12.6",
+													"17.6",
+													"15",
+													"16.4",
+													"1.8"
+												],
+												[
+													"15",
+													"16.4",
+													"18",
+													"13",
+													"1.8"
+												],
+												[
+													"18",
+													"17.7",
+													"18",
+													"13",
+													"1.8"
+												],
+												[
+													"18",
+													"13",
+													"13.3",
+													"13",
+													"1.8"
+												]
+											],
+											"posx": "32840",
+											"posy": "58952"
+										}
+									],
+									"posx": "31950",
+									"posy": "58952"
+								}
+							],
+							"posx": "31060",
+							"posy": "58952"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879022",
+							"compvalues": [
+								[
+									"38",
+									"0",
+									"pW - 48",
+									"pH",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879021",
+									"compvalues": [
+										[
+											"#E1EDF7"
+										]
+									],
+									"ui": [
+										{
+											"compname": "font",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879020",
+											"compvalues": [
+												[
+													"1.333",
+													"'SUIT.SemiBold'"
+												]
+											],
+											"ui": [
+												{
+													"compname": "text",
+													"addw": "0",
+													"expanded": "1",
+													"stable": "0",
+													"compid": "879019",
+													"compvalues": [
+														[
+															"'' @ (qc_dict + 'UI_TARGET_REFRESH')",
+															"centermiddle",
+															"right"
+														]
+													],
+													"posx": "33730",
+													"posy": "59868"
+												}
+											],
+											"posx": "32840",
+											"posy": "59868"
+										}
+									],
+									"posx": "31950",
+									"posy": "59868"
+								}
+							],
+							"posx": "31060",
+							"posy": "59868"
+						}
+					],
+					"posx": "30170",
+					"posy": "58000"
+				},
+				{
+					"compname": "xywh",
+					"addw": "0",
+					"expanded": "1",
+					"stable": "0",
+					"compid": "879036",
+					"compvalues": [
+						"if(qc_refreshAllowed == 0)",
+						[
+							"600 - (214 * (qc_cap == 1))",
+							"49",
+							"138",
+							"44",
+							"true"
+						]
+					],
+					"ui": [
+						{
+							"compname": "hexcolor",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879025",
+							"compvalues": [
+								[
+									"#323C48"
+								]
+							],
+							"ui": [
+								{
+									"compname": "jump",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879024",
+									"uiname": "qc_sizeRound",
+									"posx": "31950",
+									"posy": "60104"
+								}
+							],
+							"posx": "31060",
+							"posy": "60104"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879028",
+							"compvalues": [
+								[
+									"1",
+									"1",
+									"pW - 2",
+									"pH - 2",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879027",
+									"compvalues": [
+										[
+											"#1E2834"
+										]
+									],
+									"ui": [
+										{
+											"compname": "jump",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879026",
+											"uiname": "qc_sizeRound",
+											"posx": "32840",
+											"posy": "60340"
+										}
+									],
+									"posx": "31950",
+									"posy": "60340"
+								}
+							],
+							"posx": "31060",
+							"posy": "60340"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879031",
+							"compvalues": [
+								[
+									"14",
+									"12",
+									"20",
+									"20",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879030",
+									"compvalues": [
+										[
+											"#667285"
+										]
+									],
+									"ui": [
+										{
+											"compname": "line",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879029",
+											"compvalues": [
+												[
+													"18",
+													"9",
+													"17",
+													"6",
+													"1.8"
+												],
+												[
+													"17",
+													"6",
+													"15",
+													"3.7",
+													"1.8"
+												],
+												[
+													"15",
+													"3.7",
+													"12.5",
+													"2.4",
+													"1.8"
+												],
+												[
+													"12.5",
+													"2.4",
+													"10",
+													"2",
+													"1.8"
+												],
+												[
+													"10",
+													"2",
+													"7.4",
+													"2.4",
+													"1.8"
+												],
+												[
+													"7.4",
+													"2.4",
+													"5",
+													"3.6",
+													"1.8"
+												],
+												[
+													"5",
+													"3.6",
+													"2",
+													"7",
+													"1.8"
+												],
+												[
+													"2",
+													"2.3",
+													"2",
+													"7",
+													"1.8"
+												],
+												[
+													"2",
+													"7",
+													"6.7",
+													"7",
+													"1.8"
+												],
+												[
+													"2",
+													"11",
+													"3",
+													"14",
+													"1.8"
+												],
+												[
+													"3",
+													"14",
+													"5",
+													"16.3",
+													"1.8"
+												],
+												[
+													"5",
+													"16.3",
+													"7.5",
+													"17.6",
+													"1.8"
+												],
+												[
+													"7.5",
+													"17.6",
+													"10",
+													"18",
+													"1.8"
+												],
+												[
+													"10",
+													"18",
+													"12.6",
+													"17.6",
+													"1.8"
+												],
+												[
+													"12.6",
+													"17.6",
+													"15",
+													"16.4",
+													"1.8"
+												],
+												[
+													"15",
+													"16.4",
+													"18",
+													"13",
+													"1.8"
+												],
+												[
+													"18",
+													"17.7",
+													"18",
+													"13",
+													"1.8"
+												],
+												[
+													"18",
+													"13",
+													"13.3",
+													"13",
+													"1.8"
+												]
+											],
+											"posx": "32840",
+											"posy": "60576"
+										}
+									],
+									"posx": "31950",
+									"posy": "60576"
+								}
+							],
+							"posx": "31060",
+							"posy": "60576"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879035",
+							"compvalues": [
+								[
+									"38",
+									"0",
+									"pW - 48",
+									"pH",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879034",
+									"compvalues": [
+										[
+											"#778597"
+										]
+									],
+									"ui": [
+										{
+											"compname": "font",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879033",
+											"compvalues": [
+												[
+													"1.333",
+													"'SUIT.SemiBold'"
+												]
+											],
+											"ui": [
+												{
+													"compname": "text",
+													"addw": "0",
+													"expanded": "1",
+													"stable": "0",
+													"compid": "879032",
+													"compvalues": [
+														[
+															"'' @ (qc_dict + 'UI_TARGET_REFRESH')",
+															"centermiddle",
+															"right"
+														]
+													],
+													"posx": "33730",
+													"posy": "61492"
+												}
+											],
+											"posx": "32840",
+											"posy": "61492"
+										}
+									],
+									"posx": "31950",
+									"posy": "61492"
+								}
+							],
+							"posx": "31060",
+							"posy": "61492"
+						}
+					],
+					"posx": "30170",
+					"posy": "60104"
+				},
+				{
+					"compname": "xywh",
+					"addw": "0",
+					"expanded": "1",
+					"stable": "0",
+					"compid": "879049",
+					"compvalues": [
+						"if((qc_cap == 1) [and] (qc_relaunchAllowed == 1))",
+						[
+							"534",
+							"49",
+							"204",
+							"44",
+							"true"
+						]
+					],
+					"uiname": "qc_btn_relaunchAdmin",
+					"onclick": [
+						"ifoutreleased",
+						"elifcancelreleased",
+						"elif(qc_relaunchAllowed == 0)",
+						"else",
+						"clearcapture()",
+						"window_relaunch_admin()",
+						{
+							"qc_next": "0"
+						},
+						"update(0.8)",
+						"endif"
+					],
+					"ui": [
+						{
+							"compname": "hexcolor",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879038",
+							"compvalues": [
+								"ifpressed(qc_btn_relaunchAdmin)",
+								[
+									"#827050"
+								],
+								"eliffocused(qc_btn_relaunchAdmin)",
+								[
+									"#BA9458"
+								],
+								"else",
+								[
+									"#695738"
+								],
+								"endif"
+							],
+							"ui": [
+								{
+									"compname": "jump",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879037",
+									"uiname": "qc_sizeRound",
+									"posx": "31950",
+									"posy": "61728"
+								}
+							],
+							"posx": "31060",
+							"posy": "61728"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879041",
+							"compvalues": [
+								[
+									"1",
+									"1",
+									"pW - 2",
+									"pH - 2",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879040",
+									"compvalues": [
+										"ifpressed(qc_btn_relaunchAdmin)",
+										[
+											"#24221F"
+										],
+										"eliffocused(qc_btn_relaunchAdmin)",
+										[
+											"#39332B"
+										],
+										"else",
+										[
+											"#292823"
+										],
+										"endif"
+									],
+									"ui": [
+										{
+											"compname": "jump",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879039",
+											"uiname": "qc_sizeRound",
+											"posx": "32840",
+											"posy": "62204"
+										}
+									],
+									"posx": "31950",
+									"posy": "62204"
+								}
+							],
+							"posx": "31060",
+							"posy": "62204"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879044",
+							"compvalues": [
+								[
+									"14",
+									"12",
+									"20",
+									"20",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879043",
+									"compvalues": [
+										[
+											"#FFD18A"
+										]
+									],
+									"ui": [
+										{
+											"compname": "line",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879042",
+											"compvalues": [
+												[
+													"10",
+													"1",
+													"18",
+													"4",
+													"1.8"
+												],
+												[
+													"18",
+													"4",
+													"18",
+													"10",
+													"1.8"
+												],
+												[
+													"18",
+													"10",
+													"17",
+													"13",
+													"1.8"
+												],
+												[
+													"17",
+													"13",
+													"15",
+													"16",
+													"1.8"
+												],
+												[
+													"15",
+													"16",
+													"10",
+													"19",
+													"1.8"
+												],
+												[
+													"10",
+													"19",
+													"5",
+													"16",
+													"1.8"
+												],
+												[
+													"5",
+													"16",
+													"3",
+													"13",
+													"1.8"
+												],
+												[
+													"3",
+													"13",
+													"2",
+													"10",
+													"1.8"
+												],
+												[
+													"2",
+													"10",
+													"2",
+													"4",
+													"1.8"
+												],
+												[
+													"2",
+													"4",
+													"10",
+													"1",
+													"1.8"
+												],
+												[
+													"6",
+													"10",
+													"9",
+													"13",
+													"1.8"
+												],
+												[
+													"9",
+													"13",
+													"14",
+													"7",
+													"1.8"
+												]
+											],
+											"posx": "32840",
+											"posy": "62680"
+										}
+									],
+									"posx": "31950",
+									"posy": "62680"
+								}
+							],
+							"posx": "31060",
+							"posy": "62680"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879048",
+							"compvalues": [
+								[
+									"38",
+									"0",
+									"pW - 48",
+									"pH",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879047",
+									"compvalues": [
+										[
+											"#FFE0AC"
+										]
+									],
+									"ui": [
+										{
+											"compname": "font",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879046",
+											"compvalues": [
+												[
+													"1.333",
+													"'SUIT.SemiBold'"
+												]
+											],
+											"ui": [
+												{
+													"compname": "text",
+													"addw": "0",
+													"expanded": "1",
+													"stable": "0",
+													"compid": "879045",
+													"compvalues": [
+														[
+															"'' @ (qc_dict + 'UI_TARGET_RELAUNCH')",
+															"centermiddle",
+															"right"
+														]
+													],
+													"posx": "33730",
+													"posy": "63356"
+												}
+											],
+											"posx": "32840",
+											"posy": "63356"
+										}
+									],
+									"posx": "31950",
+									"posy": "63356"
+								}
+							],
+							"posx": "31060",
+							"posy": "63356"
+						}
+					],
+					"posx": "30170",
+					"posy": "61728"
+				},
+				{
+					"compname": "xywh",
+					"addw": "0",
+					"expanded": "1",
+					"stable": "0",
+					"compid": "879062",
+					"compvalues": [
+						"if((qc_cap == 1) [and] (qc_relaunchAllowed == 0))",
+						[
+							"534",
+							"49",
+							"204",
+							"44",
+							"true"
+						]
+					],
+					"ui": [
+						{
+							"compname": "hexcolor",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879051",
+							"compvalues": [
+								[
+									"#323C48"
+								]
+							],
+							"ui": [
+								{
+									"compname": "jump",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879050",
+									"uiname": "qc_sizeRound",
+									"posx": "31950",
+									"posy": "63592"
+								}
+							],
+							"posx": "31060",
+							"posy": "63592"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879054",
+							"compvalues": [
+								[
+									"1",
+									"1",
+									"pW - 2",
+									"pH - 2",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879053",
+									"compvalues": [
+										[
+											"#1E2834"
+										]
+									],
+									"ui": [
+										{
+											"compname": "jump",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879052",
+											"uiname": "qc_sizeRound",
+											"posx": "32840",
+											"posy": "63828"
+										}
+									],
+									"posx": "31950",
+									"posy": "63828"
+								}
+							],
+							"posx": "31060",
+							"posy": "63828"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879057",
+							"compvalues": [
+								[
+									"14",
+									"12",
+									"20",
+									"20",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879056",
+									"compvalues": [
+										[
+											"#667285"
+										]
+									],
+									"ui": [
+										{
+											"compname": "line",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879055",
+											"compvalues": [
+												[
+													"10",
+													"1",
+													"18",
+													"4",
+													"1.8"
+												],
+												[
+													"18",
+													"4",
+													"18",
+													"10",
+													"1.8"
+												],
+												[
+													"18",
+													"10",
+													"17",
+													"13",
+													"1.8"
+												],
+												[
+													"17",
+													"13",
+													"15",
+													"16",
+													"1.8"
+												],
+												[
+													"15",
+													"16",
+													"10",
+													"19",
+													"1.8"
+												],
+												[
+													"10",
+													"19",
+													"5",
+													"16",
+													"1.8"
+												],
+												[
+													"5",
+													"16",
+													"3",
+													"13",
+													"1.8"
+												],
+												[
+													"3",
+													"13",
+													"2",
+													"10",
+													"1.8"
+												],
+												[
+													"2",
+													"10",
+													"2",
+													"4",
+													"1.8"
+												],
+												[
+													"2",
+													"4",
+													"10",
+													"1",
+													"1.8"
+												],
+												[
+													"6",
+													"10",
+													"9",
+													"13",
+													"1.8"
+												],
+												[
+													"9",
+													"13",
+													"14",
+													"7",
+													"1.8"
+												]
+											],
+											"posx": "32840",
+											"posy": "64064"
+										}
+									],
+									"posx": "31950",
+									"posy": "64064"
+								}
+							],
+							"posx": "31060",
+							"posy": "64064"
+						},
+						{
+							"compname": "xywh",
+							"addw": "0",
+							"expanded": "1",
+							"stable": "0",
+							"compid": "879061",
+							"compvalues": [
+								[
+									"38",
+									"0",
+									"pW - 48",
+									"pH",
+									"true"
+								]
+							],
+							"ui": [
+								{
+									"compname": "hexcolor",
+									"addw": "0",
+									"expanded": "1",
+									"stable": "0",
+									"compid": "879060",
+									"compvalues": [
+										[
+											"#778597"
+										]
+									],
+									"ui": [
+										{
+											"compname": "font",
+											"addw": "0",
+											"expanded": "1",
+											"stable": "0",
+											"compid": "879059",
+											"compvalues": [
+												[
+													"1.333",
+													"'SUIT.SemiBold'"
+												]
+											],
+											"ui": [
+												{
+													"compname": "text",
+													"addw": "0",
+													"expanded": "1",
+													"stable": "0",
+													"compid": "879058",
+													"compvalues": [
+														[
+															"'' @ (qc_dict + 'UI_TARGET_RELAUNCH')",
+															"centermiddle",
+															"right"
+														]
+													],
+													"posx": "33730",
+													"posy": "64740"
+												}
+											],
+											"posx": "32840",
+											"posy": "64740"
+										}
+									],
+									"posx": "31950",
+									"posy": "64740"
+								}
+							],
+							"posx": "31060",
+							"posy": "64740"
+						}
+					],
+					"posx": "30170",
+					"posy": "63592"
+				}
+			],
+			"posx": "29280",
+			"posy": "58000"
 		}
 	],
 	"ui": [
@@ -31507,7 +33006,10 @@
 				{
 					"qc_scenarioInfo4": "'' @ 'd.k1qc.automation.scenarioInfo4'"
 				},
-				"endif"
+				"endif",
+				{
+					"qc_elevated": "-1 @ 'd.k1qc.automation.elevated'"
+				}
 			],
 			"posx": "1970",
 			"posy": "1144"
@@ -31552,11 +33054,14 @@
 				{
 					"qc_show": "0"
 				},
-				"endif"
+				"endif",
+				{
+					"qc_admin": "(qc_cap == 1) [and] (qc_elevated == 1)"
+				}
 			],
 			"compid": "843001",
 			"posx": "1970",
-			"posy": "2500"
+			"posy": "2540"
 		},
 		{
 			"compname": "code",
@@ -31615,11 +33120,14 @@
 				{
 					"qc_buttons": "0 @ 'd.k1qc.automation.buttons'"
 				},
-				"endif"
+				"endif",
+				{
+					"qc_lowerSizer": "(qc_scale < 0.69) [or] ((qc_admin == 1) [and] (qc_w < 1208))"
+				}
 			],
 			"compid": "862006",
 			"posx": "1970",
-			"posy": "3416"
+			"posy": "3496"
 		},
 		{
 			"compname": "code",
@@ -31720,7 +33228,7 @@
 			],
 			"compid": "862007",
 			"posx": "1970",
-			"posy": "4532"
+			"posy": "4652"
 		},
 		{
 			"compname": "code",
@@ -31757,14 +33265,17 @@
 					"qc_sizeEnabled": "(qc_uiLocked == 0) [and] (qc_show == 1) [and] (qc_sizeReady == 1) [and] (qc_extent != '') [and] (qc_review == 0) [and] (qc_scenarioOpen == 0)"
 				},
 				{
-					"qc_sizeX": "((qc_w - qc_sizeW) [divide] 2) [min] (qc_w - 510 - qc_sizeW)"
+					"qc_sizeX": "((qc_w - qc_sizeW) [divide] 2) [min] (qc_w - 510 - qc_sizeW - (108 * qc_admin * (qc_lowerSizer == 0)))"
 				},
 				{
 					"qc_sizeRows": "((qc_sizeCount - (5 * qc_sizePage)) [max] 1) [min] 5"
+				},
+				{
+					"qc_refreshAllowed": "(qc_tab == 'windows') [and] (qc_cap > 0) [and] (qc_uiLocked == 0) [and] (qc_paused == 0) [and] (qc_scenarioOpen == 0) [and] (qc_review == 0)"
 				}
 			],
 			"posx": "1970",
-			"posy": "6368"
+			"posy": "6488"
 		},
 		{
 			"compname": "code",
@@ -31795,10 +33306,13 @@
 				"endif",
 				{
 					"qc_sizeH": "54 + (46 * qc_sizeRows) + (56 * (qc_sizePages > 1))"
+				},
+				{
+					"qc_relaunchAllowed": "(qc_refreshAllowed == 1) [and] (qc_cap == 1) [and] (qc_elevated == 0)"
 				}
 			],
 			"posx": "1970",
-			"posy": "7044"
+			"posy": "7204"
 		},
 		{
 			"compname": "code",
@@ -31836,7 +33350,7 @@
 				"endif"
 			],
 			"posx": "1970",
-			"posy": "7800"
+			"posy": "8000"
 		},
 		{
 			"compname": "zoom",
@@ -31871,7 +33385,7 @@
 							"stable": "0",
 							"compid": "860042",
 							"posx": "3750",
-							"posy": "8636"
+							"posy": "8836"
 						},
 						{
 							"compname": "jump",
@@ -31881,7 +33395,7 @@
 							"compid": "860043",
 							"uiname": "qc_review_prompt",
 							"posx": "3750",
-							"posy": "8788"
+							"posy": "8988"
 						},
 						{
 							"compname": "else",
@@ -31890,7 +33404,7 @@
 							"stable": "0",
 							"compid": "860044",
 							"posx": "3750",
-							"posy": "9024"
+							"posy": "9224"
 						},
 						{
 							"compname": "xywh",
@@ -31915,12 +33429,12 @@
 									"uiname": "qc_top",
 									"compid": "820009",
 									"posx": "4640",
-									"posy": "9176"
+									"posy": "9376"
 								}
 							],
 							"compid": "820008",
 							"posx": "3750",
-							"posy": "9176"
+							"posy": "9376"
 						},
 						{
 							"compname": "xywh",
@@ -31945,12 +33459,12 @@
 									"uiname": "qc_left",
 									"compid": "820011",
 									"posx": "4640",
-									"posy": "9412"
+									"posy": "9612"
 								}
 							],
 							"compid": "820010",
 							"posx": "3750",
-							"posy": "9412"
+							"posy": "9612"
 						},
 						{
 							"compname": "xywh",
@@ -31975,12 +33489,12 @@
 									"uiname": "qc_right",
 									"compid": "820013",
 									"posx": "4640",
-									"posy": "9648"
+									"posy": "9848"
 								}
 							],
 							"compid": "820012",
 							"posx": "3750",
-							"posy": "9648"
+							"posy": "9848"
 						},
 						{
 							"compname": "xywh",
@@ -32005,12 +33519,12 @@
 									"uiname": "qc_bottom",
 									"compid": "820015",
 									"posx": "4640",
-									"posy": "9884"
+									"posy": "10084"
 								}
 							],
 							"compid": "820014",
 							"posx": "3750",
-							"posy": "9884"
+							"posy": "10084"
 						},
 						{
 							"compname": "xywh",
@@ -32035,12 +33549,12 @@
 									"uiname": "qc_body",
 									"compid": "820017",
 									"posx": "4640",
-									"posy": "10120"
+									"posy": "10320"
 								}
 							],
 							"compid": "820016",
 							"posx": "3750",
-							"posy": "10120"
+							"posy": "10320"
 						},
 						{
 							"compname": "endif",
@@ -32049,7 +33563,7 @@
 							"stable": "0",
 							"compid": "860045",
 							"posx": "3750",
-							"posy": "10356"
+							"posy": "10556"
 						},
 						{
 							"compname": "if((qc_review == 0) [and] (qc_cap == 1) [and] ((qc_live == 1) [or] (qc_finishstate == 'done')) [and] (qc_real == 1) [and] (qc_paused == 0) [and] (qc_flash > 0))",
@@ -32058,7 +33572,7 @@
 							"stable": "0",
 							"compid": "841021",
 							"posx": "3750",
-							"posy": "10508"
+							"posy": "10708"
 						},
 						{
 							"compname": "jump",
@@ -32068,7 +33582,7 @@
 							"compid": "841022",
 							"uiname": "qc_rim",
 							"posx": "3750",
-							"posy": "10660"
+							"posy": "10860"
 						},
 						{
 							"compname": "endif",
@@ -32077,7 +33591,7 @@
 							"stable": "0",
 							"compid": "841023",
 							"posx": "3750",
-							"posy": "10896"
+							"posy": "11096"
 						},
 						{
 							"compname": "if((qc_scenarioOpen == 1) [and] (qc_qaCanChoose == 1))",
@@ -32086,7 +33600,7 @@
 							"stable": "0",
 							"compid": "866217",
 							"posx": "3750",
-							"posy": "11048"
+							"posy": "11248"
 						},
 						{
 							"compname": "jump",
@@ -32096,7 +33610,7 @@
 							"compid": "866218",
 							"uiname": "qc_scenario",
 							"posx": "3750",
-							"posy": "11200"
+							"posy": "11400"
 						},
 						{
 							"compname": "endif",
@@ -32105,7 +33619,7 @@
 							"stable": "0",
 							"compid": "866219",
 							"posx": "3750",
-							"posy": "11436"
+							"posy": "11636"
 						},
 						{
 							"compname": "if((qc_sizeOpen == 1) [and] (qc_show == 1) [and] (qc_uiLocked == 0) [and] (qc_scenarioOpen == 0) [and] (qc_review == 0))",
@@ -32114,7 +33628,7 @@
 							"stable": "0",
 							"compid": "878030",
 							"posx": "3750",
-							"posy": "11588"
+							"posy": "11788"
 						},
 						{
 							"compname": "jump",
@@ -32124,7 +33638,7 @@
 							"compid": "878029",
 							"uiname": "qc_sizeMenu",
 							"posx": "3750",
-							"posy": "11740"
+							"posy": "11940"
 						},
 						{
 							"compname": "endif",
@@ -32133,17 +33647,17 @@
 							"stable": "0",
 							"compid": "878031",
 							"posx": "3750",
-							"posy": "11976"
+							"posy": "12176"
 						}
 					],
 					"compid": "820005",
 					"posx": "2860",
-					"posy": "8636"
+					"posy": "8836"
 				}
 			],
 			"compid": "820004",
 			"posx": "1970",
-			"posy": "8636"
+			"posy": "8836"
 		}
 	],
 	"oncreate": [
@@ -32660,6 +34174,21 @@
 		},
 		{
 			"qc_sizeRow4": "''"
+		},
+		{
+			"qc_elevated": "-1"
+		},
+		{
+			"qc_admin": "0"
+		},
+		{
+			"qc_lowerSizer": "0"
+		},
+		{
+			"qc_refreshAllowed": "0"
+		},
+		{
+			"qc_relaunchAllowed": "0"
 		}
 	]
 }
